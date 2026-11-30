@@ -2,6 +2,7 @@
   "$schema": "https://schemas.wp.org/trunk/wp-env.json",
   "core": null,
   "phpVersion": "8.2",
+  "testsEnvironment": false,
   "themes": [ "./wp-content/themes/amour" ],
   "plugins": [
     "./wp-content/plugins/amour-core",

@@ -49,6 +49,9 @@ jobs:
         run: npx wp-env start
       - name: Fill the site
         run: npm run wp:seed
+      # The same site as guests will see it on the live site, for tests/e2e/live.spec.js (port 8889).
+      - name: Start the live copy
+        run: npm run wp:live
       - run: npx playwright test
       - uses: actions/upload-artifact@v7
         if: ${{ !cancelled() }}

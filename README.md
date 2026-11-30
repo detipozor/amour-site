@@ -74,9 +74,11 @@ npm install && composer install
 npm run wp:start
 ```
 
-Первый запуск занимает несколько минут. Сайт: http://localhost:8888, админка: http://localhost:8888/wp-admin (стандартный вход wp-env: `admin` / `password`, только для копии на своем Mac). Команда сама создает страницы, меню, языки EN/DE и загружает фото с alt из `assets/manifest.csv`.
+Первый запуск занимает несколько минут. Сайт: http://localhost:8888, админка: http://localhost:8888/wp-admin (стандартный вход wp-env: `admin` / `password`, только для копии на своем Mac). Команда сама создает страницы, меню, языки EN/DE/PL и загружает фото с alt из `assets/manifest.csv`.
 
 - `npm run check` — все проверки: код (PHP, JS, CSS и правила бренда) и тесты сайта.
+- `npm run wp:live` — вторая копия на http://localhost:8889, такой сайт увидят гости на боевом: пустые поля не видны, бронь без движка ведет на контакты. Ее проверяет `tests/e2e/live.spec.js`.
+- Перед запуском: `LAUNCH=1 npx playwright test live` — список всех заглушек в скобках, которые еще не заполнены.
 - `npm run wp:stop` — остановить; `npm run wp:reset` — начать с чистой базы.
 
 ## Если меняется дизайн
