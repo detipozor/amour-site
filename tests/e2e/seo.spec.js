@@ -89,4 +89,29 @@ test.describe( 'Search and sharing (HANDOFF, section 13)', () => {
 		await page.goto( '/checkout-page/' );
 		await expect( page ).toHaveURL( /\/book\/$/ );
 	} );
+
+	// What Google knows from the old site's sitemap (amourrelaxhotel.com, 30.11.2026): the same addresses open the
+	// new pages, the old sitemaps lead to the new one.
+	test( 'every address of the old site opens the same address on the new one', async ( { page } ) => {
+		const same = [
+			'/',
+			'/contacts/',
+			'/about-us/',
+			'/privacy-policy/',
+			'/thank-you/',
+			'/rooms/standard-queen-room/',
+			'/rooms/deluxe-queen-room/',
+			'/rooms/superior-queen-room/',
+			'/de/',
+		];
+		for ( const path of same ) {
+			const response = await page.request.get( path, { maxRedirects: 0 } );
+			expect( response.status(), path ).toBe( 200 );
+		}
+		for ( const path of [ '/sitemap_index.xml', '/page-sitemap.xml', '/rooms-sitemap.xml' ] ) {
+			const response = await page.request.get( path, { maxRedirects: 0 } );
+			expect( response.status(), path ).toBe( 301 );
+			expect( response.headers().location, path ).toMatch( /\/wp-sitemap\.xml$/ );
+		}
+	} );
 } );

@@ -1626,6 +1626,19 @@ class Amour_Seed_Command {
 						'field_amour_redirect_from' => '/checkout-page/',
 						'field_amour_redirect_to'   => '/book/',
 					),
+					// The old site's sitemaps (Yoast), as Search Console may still know them.
+					array(
+						'field_amour_redirect_from' => '/sitemap_index.xml',
+						'field_amour_redirect_to'   => '/wp-sitemap.xml',
+					),
+					array(
+						'field_amour_redirect_from' => '/page-sitemap.xml',
+						'field_amour_redirect_to'   => '/wp-sitemap.xml',
+					),
+					array(
+						'field_amour_redirect_from' => '/rooms-sitemap.xml',
+						'field_amour_redirect_to'   => '/wp-sitemap.xml',
+					),
 				),
 				'option'
 			);
