@@ -61,7 +61,7 @@
   },
   {
    "label": "Kitchen",
-   "value": "Full kitchen, [dishwasher, oven]"
+   "value": "Full kitchen: hob, oven, dishwasher, microwave"
   },
   {
    "label": "Outside",
@@ -69,7 +69,7 @@
   },
   {
    "label": "Bathrooms",
-   "value": "[…]"
+   "value": "6: one with every bedroom, plus a guest WC"
   },
   {
    "label": "Beds",
@@ -77,7 +77,7 @@
   },
   {
    "label": "Pool",
-   "value": "Private, [size]"
+   "value": "Private, 38 m²"
   },
   {
    "label": "Sea",
@@ -85,19 +85,19 @@
   },
   {
    "label": "Air conditioning",
-   "value": "[In every bedroom]"
+   "value": "In every bedroom"
   },
   {
    "label": "Wi-Fi",
-   "value": "[Free]"
+   "value": "Free"
   },
   {
    "label": "Parking",
-   "value": "[Free, on site]"
+   "value": "On site, for one car"
   },
   {
    "label": "Pets",
-   "value": "[On request]"
+   "value": "On request, no extra charge"
   },
   {
    "label": "Hotel court and pool",
@@ -105,11 +105,11 @@
   },
   {
    "label": "Check-in",
-   "value": "[From 16:00]"
+   "value": "From 14:00"
   },
   {
    "label": "Check-out",
-   "value": "[By 10:00]"
+   "value": "By 11:00"
   },
   {
    "label": "Minimum stay",
@@ -117,7 +117,7 @@
   },
   {
    "label": "Linen and cleaning",
-   "value": "[Included]"
+   "value": "Included: cleaning and fresh towels twice a week, bed linen once a week"
   },
   {
    "label": "Breakfast basket",
@@ -129,31 +129,31 @@
   }
  ],
  "beds_title": "Five bedrooms",
- "beds_text": "Room for up to 11 guests: [two bedrooms with their own bathrooms] and three more for children or friends.",
+ "beds_text": "Room for up to 11 guests. Every bedroom has its own bathroom; three open onto a balcony with views of the sea and the mountains.",
  "bedrooms": [
   {
    "name": "Bedroom 1",
-   "text": "[King bed] · [own bathroom] · [sea view]",
+   "text": "[King bed] · Own bathroom · Door to the terrace",
    "blob": "2b59c90b2750bdb3ac2476355da8d974"
   },
   {
    "name": "Bedroom 2",
-   "text": "[King bed] · [own bathroom]",
+   "text": "[King bed] · Own bathroom · [Sea-view balcony]",
    "blob": "80e77fe1010b549279e89e9a35d5b698"
   },
   {
    "name": "Bedroom 3",
-   "text": "[Double bed] · [balcony]",
+   "text": "[Double bed] · Own bathroom · [Sea-view balcony]",
    "blob": "1c8b6c14e093b7b1da7fc5f2887bcb7c"
   },
   {
    "name": "Bedroom 4",
-   "text": "[Two singles]",
+   "text": "[Two singles] · Own bathroom · [Sea-view balcony]",
    "blob": "fd095be6630808380801bf1a11f4b2b1"
   },
   {
    "name": "Bedroom 5",
-   "text": "[Two singles] · [garden side]",
+   "text": "[Two singles] · Own bathroom",
    "blob": "32e28806b605d17f5d198c1110f270d3"
   }
  ],
@@ -162,15 +162,15 @@
  "floors": [
   {
    "name": "Ground floor",
-   "text": "[Living room], kitchen and dining room opening onto the terrace; [bedroom 1 with its own bathroom]."
+   "text": "Open-plan living room, kitchen and dining room opening onto the terrace; bedroom 1 with its own bathroom, a guest WC and a storage room."
   },
   {
    "name": "Upper floor",
-   "text": "[Bedrooms 2 to 5], [… bathrooms], [balconies with a sea view]."
+   "text": "Bedrooms 2 to 5, each with its own bathroom; three open onto a balcony with views of the sea and the mountains."
   },
   {
    "name": "Outside",
-   "text": "Private pool with sunbeds, the long table [under a pergola], [barbecue], olive trees and parking."
+   "text": "Private pool with sunbeds, a barbecue area, a wooden pergola, an outdoor oven, a lawn and parking. A stone wall runs round the whole plot."
   }
  ],
  "floors_caption": "[Schematic. The floor plan from the architect comes here.]",
@@ -195,7 +195,7 @@
   },
   {
    "place": "Chania airport",
-   "value": "[… min]"
+   "value": "45 min"
   }
  ],
  "others_title": "Or stay at the hotel"

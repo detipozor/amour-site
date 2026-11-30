@@ -11,7 +11,7 @@ test.describe( 'footer (HANDOFF, section 5; boards About and Villa-v2-b)', () =>
 		await expect( f.getByRole( 'link', { name: 'Almyrida, Crete' } ) ).toHaveAttribute( 'href', /\/contacts\/$/ );
 		await expect( f.locator( '.am-footer__social a' ) ).toHaveCount( 3 );
 		await expect( f.locator( '.am-footer__social a' ).first() ).toHaveAttribute( 'target', '_blank' );
-		await expect( f.locator( '.am-footer__legal-text p' ).first() ).toHaveText( '[Company name] · [Address] · MHTE [MHTE number]' );
+		await expect( f.locator( '.am-footer__legal-text p' ).first() ).toHaveText( '[Company name] · Epar.Od. Kalivon-Kefalas, Almyrida 730 08, Crete, Greece · MHTE 1359042' );
 		await expect( f.locator( '.am-footer__legal-text p' ).nth( 1 ) ).toContainText( 'GEMI' );
 		await expect( f.getByRole( 'navigation', { name: 'Legal' } ).getByRole( 'link' ) ).toHaveText( [ 'Privacy', 'Cookies', 'Terms' ] );
 		await expect( f.getByRole( 'link', { name: 'Amour Relax Hotel, home' } ) ).toBeVisible();
