@@ -34,6 +34,22 @@ function amour_or_placeholder( $value, $placeholder ) {
 }
 
 /**
+ * An admin text with a {token} for a value, e.g. "We reply by email within {reply}.". Without the value (an empty
+ * field on the live site) the sentence with the token goes, so no guest reads "within .".
+ *
+ * @param string $text  Text with the token.
+ * @param string $token Token, e.g. "{reply}".
+ * @param string $value Value, may be empty.
+ * @return string
+ */
+function amour_fill( $text, $token, $value ) {
+	if ( '' !== $value ) {
+		return str_replace( $token, $value, $text );
+	}
+	return trim( (string) preg_replace( '/[^.!?]*' . preg_quote( $token, '/' ) . '[^.!?]*[.!?]?\s*/u', '', $text ) );
+}
+
+/**
  * Contacts for guests as links: phone, WhatsApp, email. Empty ones become placeholders (or disappear on the live site).
  *
  * @return array<string, array{label: string, url: string}> Keyed by phone, whatsapp, email; url is empty for placeholders.

@@ -138,10 +138,10 @@
       "bg": "var(--surface)"
      },
      {
-      "n": "[cookie_consent]",
+      "n": "amour-consent",
       "p": "This site",
       "u": "Remembers your cookie choice",
-      "d": "[12 months]",
+      "d": "12 months",
       "hd": "400",
       "bg": "transparent"
      },
@@ -166,14 +166,6 @@
       "p": "Meta",
       "u": "Measures ads, after consent",
       "d": "[3 months]",
-      "hd": "400",
-      "bg": "transparent"
-     },
-     {
-      "n": "[name]",
-      "p": "Google Maps",
-      "u": "Shows the map, after consent",
-      "d": "[…]",
       "hd": "400",
       "bg": "transparent"
      }

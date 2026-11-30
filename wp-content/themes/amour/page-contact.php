@@ -11,11 +11,12 @@
 defined( 'ABSPATH' ) || exit;
 
 get_header();
-$amour_f       = static fn( $name ) => amour_page_field( 'ct_' . $name );
-$amour_c       = amour_contacts();
-$amour_reply   = amour_or_placeholder( (string) $amour_f( 'reply' ), '24 hours' );
-$amour_hosts   = array_values( array_filter( (array) $amour_f( 'hosts' ), static fn( $h ) => ! empty( $h['name'] ) ) );
-$amour_names   = $amour_hosts ? wp_list_pluck( $amour_hosts, 'name' ) : array_fill( 0, 2, amour_or_placeholder( '', 'Name' ) );
+$amour_f     = static fn( $name ) => amour_page_field( 'ct_' . $name );
+$amour_c     = amour_contacts();
+$amour_reply = amour_or_placeholder( (string) $amour_f( 'reply' ), '24 hours' );
+$amour_hosts = array_values( array_filter( (array) $amour_f( 'hosts' ), static fn( $h ) => ! empty( $h['name'] ) ) );
+// Without the hosts in the admin a test copy shows two placeholders, the live site leaves the hosts out.
+$amour_names   = $amour_hosts ? wp_list_pluck( $amour_hosts, 'name' ) : array_filter( array_fill( 0, 2, amour_or_placeholder( '', 'Name' ) ) );
 $amour_routes  = array_values( array_filter( (array) $amour_f( 'routes' ), static fn( $r ) => ! empty( $r['from'] ) ) );
 $amour_wa_raw  = (string) amour_option( 'amour_whatsapp' );
 $amour_tel_raw = (string) amour_option( 'amour_phone' );
@@ -23,6 +24,8 @@ $amour_mail    = (string) amour_option( 'amour_email' );
 $amour_maps    = (string) amour_option( 'amour_maps_url' );
 $amour_sent    = isset( $_GET['sent'] ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- only shows a line.
 $amour_failed  = isset( $_GET['error'] ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- only shows a line.
+/* translators: %s: how soon the hosts reply, for example 24 hours. */
+$amour_thanks = '' !== $amour_reply ? sprintf( __( 'Thank you. We reply by email within %s.', 'amour' ), $amour_reply ) : __( 'Thank you. We reply by email.', 'amour' );
 
 // Rows of the contact list: what, the text, the link (empty for a placeholder or plain text).
 $amour_rows = array_filter(
@@ -56,6 +59,7 @@ $amour_pins = array(
 				</nav>
 				<h1 id="am-ct-title"><?php echo esc_html( $amour_f( 'title' ) ? $amour_f( 'title' ) : get_the_title() ); ?></h1>
 
+				<?php if ( $amour_names ) : ?>
 				<div class="am-ct-hosts">
 					<span class="am-ct-hosts__pics" aria-hidden="true">
 						<?php for ( $amour_i = 0; $amour_i < 2; $amour_i++ ) : ?>
@@ -72,12 +76,13 @@ $amour_pins = array(
 					</span>
 					<span class="am-ct-hosts__text">
 						<?php /* translators: 1: first host, 2: second host. */ ?>
-						<strong><?php echo esc_html( sprintf( __( '%1$s and %2$s, your hosts', 'amour' ), $amour_names[0], $amour_names[1] ?? '' ) ); ?></strong>
+						<strong><?php echo esc_html( isset( $amour_names[1] ) ? sprintf( __( '%1$s and %2$s, your hosts', 'amour' ), $amour_names[0], $amour_names[1] ) : $amour_names[0] ); ?></strong>
 						<?php if ( $amour_f( 'hosts_line' ) ) : ?>
 							<span><?php echo esc_html( $amour_f( 'hosts_line' ) ); ?></span>
 						<?php endif; ?>
 					</span>
 				</div>
+				<?php endif; ?>
 
 				<?php if ( $amour_f( 'text' ) ) : ?>
 					<p><?php echo esc_html( $amour_f( 'text' ) ); ?></p>
@@ -140,7 +145,7 @@ $amour_pins = array(
 		<div class="am-pg-in am-ct-write__grid">
 			<div class="am-ct-write__text">
 				<h2 id="am-ct-write" class="am-ct-h2"><?php echo esc_html( $amour_f( 'form_title' ) ); ?></h2>
-				<p><?php echo esc_html( str_replace( '{reply}', $amour_reply, (string) $amour_f( 'form_text' ) ) ); ?></p>
+				<p><?php echo esc_html( amour_fill( (string) $amour_f( 'form_text' ), '{reply}', $amour_reply ) ); ?></p>
 			</div>
 			<form class="am-form" data-contact-form action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" method="post" novalidate>
 				<input type="hidden" name="action" value="amour_contact">
@@ -174,14 +179,12 @@ $amour_pins = array(
 				<div class="am-form__end">
 					<p class="am-form__status" role="status" data-contact-status>
 						<?php if ( $amour_sent ) : ?>
-							<?php /* translators: %s: how soon the hosts reply, for example 24 hours. */ ?>
-							<?php echo esc_html( sprintf( __( 'Thank you. We reply by email within %s.', 'amour' ), $amour_reply ) ); ?>
+							<?php echo esc_html( $amour_thanks ); ?>
 						<?php elseif ( $amour_failed ) : ?>
 							<?php esc_html_e( 'The message did not go through. Please check the fields, or write to us on WhatsApp.', 'amour' ); ?>
 						<?php endif; ?>
 					</p>
-					<?php /* translators: %s: how soon the hosts reply, for example 24 hours. */ ?>
-					<button type="submit" class="am-btn" data-sent="<?php echo esc_attr( sprintf( __( 'Thank you. We reply by email within %s.', 'amour' ), $amour_reply ) ); ?>" data-failed="<?php esc_attr_e( 'The message did not go through. Please write to us on WhatsApp.', 'amour' ); ?>"><?php esc_html_e( 'Send', 'amour' ); ?></button>
+					<button type="submit" class="am-btn" data-sent="<?php echo esc_attr( $amour_thanks ); ?>" data-failed="<?php esc_attr_e( 'The message did not go through. Please write to us on WhatsApp.', 'amour' ); ?>"><?php esc_html_e( 'Send', 'amour' ); ?></button>
 				</div>
 				<p class="am-form__privacy">
 					<?php /* translators: %s: link to the privacy policy. */ ?>

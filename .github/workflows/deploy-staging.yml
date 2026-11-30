@@ -1,0 +1,84 @@
+# HANDOFF, section 18: a merge into staging puts the theme and the plugin on the test subdomain over SSH (rsync).
+# The access lives in the GitHub secrets (docs/test-copy.md); until it is there, a run only says so.
+# Run it by hand (Actions → Deploy to the test copy → Run workflow) with "fill" ticked the first time.
+name: Deploy to the test copy
+
+on:
+  push:
+    branches: [staging]
+  workflow_dispatch:
+    inputs:
+      fill:
+        description: 'Also fill the site: plugins, languages, pages, menus and photos (only adds what is missing)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-staging
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Theme and plugin to the test subdomain
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SSH_HOST: ${{ secrets.STAGING_SSH_HOST }}
+      SSH_USER: ${{ secrets.STAGING_SSH_USER }}
+      SSH_PORT: ${{ secrets.STAGING_SSH_PORT || '22' }}
+      SITE_DIR: ${{ secrets.STAGING_PATH }}
+    steps:
+      - name: Check the access
+        id: access
+        run: |
+          if [ -z "$SSH_HOST" ] || [ -z "$SSH_USER" ] || [ -z "$SITE_DIR" ]; then
+            echo "::notice::No access to the test subdomain in the GitHub secrets yet (docs/test-copy.md): nothing to upload."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v7
+        if: steps.access.outputs.ready == 'true'
+
+      - name: Prepare the key
+        if: steps.access.outputs.ready == 'true'
+        env:
+          SSH_KEY: ${{ secrets.STAGING_SSH_KEY }}
+          SSH_KNOWN_HOSTS: ${{ secrets.STAGING_SSH_KNOWN_HOSTS }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy
+          chmod 600 ~/.ssh/deploy
+          printf '%s\n' "$SSH_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          printf 'Host test-copy\n  HostName %s\n  User %s\n  Port %s\n  IdentityFile ~/.ssh/deploy\n  StrictHostKeyChecking yes\n' \
+            "$SSH_HOST" "$SSH_USER" "$SSH_PORT" > ~/.ssh/config
+          # Only into a WordPress that says it is a test copy: never the live site by mistake.
+          ssh test-copy "test -f '$SITE_DIR/wp-config.php'" || { echo "::error::No WordPress in STAGING_PATH on the host."; exit 1; }
+          ssh test-copy "grep -q 'WP_ENVIRONMENT_TYPE.*staging' '$SITE_DIR/wp-config.php'" \
+            || { echo "::error::wp-config.php in STAGING_PATH has no WP_ENVIRONMENT_TYPE 'staging' (docs/test-copy.md, step 3)."; exit 1; }
+
+      - name: Upload the theme and the plugin
+        if: steps.access.outputs.ready == 'true'
+        run: |
+          for part in themes/amour plugins/amour-core; do
+            rsync -rltz --delete --chmod=D755,F644 --exclude='.DS_Store' "wp-content/$part/" "test-copy:$SITE_DIR/wp-content/$part/"
+          done
+
+      # The fill command (wp amour seed) needs WP-CLI on the host; the photos go up for it and are removed after.
+      - name: Fill the site
+        if: steps.access.outputs.ready == 'true' && inputs.fill
+        run: |
+          rsync -rltz --delete --chmod=D755,F644 assets/images/ "test-copy:$SITE_DIR/wp-content/amour-media/images/"
+          rsync -tz --chmod=F644 assets/manifest.csv "test-copy:$SITE_DIR/wp-content/amour-media/manifest.csv"
+          ssh test-copy "cd '$SITE_DIR' \
+            && command -v wp >/dev/null \
+            && wp plugin install secure-custom-fields polylang --activate \
+            && wp plugin activate amour-core \
+            && wp theme activate amour \
+            && wp amour seed --media='$SITE_DIR/wp-content/amour-media/images'; \
+            status=\$?; rm -rf '$SITE_DIR/wp-content/amour-media'; exit \$status" \
+            || { echo "::error::The fill did not finish: is WP-CLI (wp) on the host? See the lines above."; exit 1; }

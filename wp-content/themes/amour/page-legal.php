@@ -71,14 +71,17 @@ $amour_privacy = (string) amour_option( 'amour_privacy_email' );
 			<?php if ( amour_page_field( 'lg_lead' ) ) : ?>
 				<p class="am-lg-top__lead"<?php echo $amour_lang; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- a fixed attribute. ?>><?php echo esc_html( amour_page_field( 'lg_lead' ) ); ?></p>
 			<?php endif; ?>
-			<p class="am-lg-top__date">
-				<?php
-				/* translators: %s: date. */
-				echo esc_html( sprintf( __( 'Last updated %s', 'amour' ), $amour_updated ? date_i18n( _x( 'j F Y', 'date format, see php.net/date', 'amour' ), strtotime( $amour_updated ) ) : amour_or_placeholder( '', 'date' ) ) );
-				// A test copy says the text is a draft; the lawyer checks it before launch.
-				echo esc_html( 'production' !== wp_get_environment_type() ? ' · [' . __( 'Draft: the lawyer checks it before launch', 'amour' ) . ']' : '' );
-				?>
-			</p>
+			<?php $amour_date = $amour_updated ? date_i18n( _x( 'j F Y', 'date format, see php.net/date', 'amour' ), strtotime( $amour_updated ) ) : amour_or_placeholder( '', 'date' ); ?>
+			<?php if ( '' !== $amour_date ) : // The live site hides the line until the page has its date. ?>
+				<p class="am-lg-top__date">
+					<?php
+					/* translators: %s: date. */
+					echo esc_html( sprintf( __( 'Last updated %s', 'amour' ), $amour_date ) );
+					// A test copy says the text is a draft; the lawyer checks it before launch.
+					echo esc_html( 'production' !== wp_get_environment_type() ? ' · [' . __( 'Draft: the lawyer checks it before launch', 'amour' ) . ']' : '' );
+					?>
+				</p>
+			<?php endif; ?>
 			<nav class="am-lg-docs" aria-label="<?php esc_attr_e( 'Documents', 'amour' ); ?>">
 				<?php foreach ( $amour_docs as $amour_slug => $amour_label ) : ?>
 					<?php $amour_current = amour_is_page( $amour_slug ); ?>

@@ -33,20 +33,20 @@ msgid "Name"
 msgstr ""
 
 #: inc/contact-form.php:57
-#: page-contact.php:32
-#: page-contact.php:157
+#: page-contact.php:35
+#: page-contact.php:162
 msgid "Email"
 msgstr "E-mail"
 
 #: inc/contact-form.php:58
 #: page-book.php:19
-#: page-contact.php:162
+#: page-contact.php:167
 msgid "Dates"
 msgstr "Daty"
 
 #: inc/contact-form.php:59
 #: page-book.php:56
-#: page-contact.php:166
+#: page-contact.php:171
 #: page-thanks.php:21
 #: template-parts/date-search.php:27
 msgid "Guests"
@@ -269,67 +269,67 @@ msgstr "zamknięte"
 msgid "%s by card"
 msgstr "%s kartą"
 
-#: inc/content.php:232
+#: inc/content.php:249
 msgid "Villa licence"
 msgstr "Licencja willi"
 
-#: inc/content.php:254
+#: inc/content.php:271
 msgid "Villa Eudora licence"
 msgstr "Licencja Villa Eudora"
 
 #. translators: %s: price, e.g. 95
 #. translators: %s: price in euros.
-#: inc/content.php:337
+#: inc/content.php:354
 #: page-rooms.php:73
 #, php-format
 msgid "from €%s a night"
 msgstr "od %s € za noc"
 
 #. translators: %s: time, for example 14:00.
-#: inc/content.php:536
+#: inc/content.php:553
 msgid "Check-in"
 msgstr "Zameldowanie"
 
 #. translators: %s: time, for example 14:00.
-#: inc/content.php:536
+#: inc/content.php:553
 #, php-format
 msgid "From %s"
 msgstr "Od %s"
 
 #. translators: %s: time, for example 11:00.
-#: inc/content.php:538
+#: inc/content.php:555
 msgid "Check-out"
 msgstr "Wymeldowanie"
 
 #. translators: %s: time, for example 11:00.
-#: inc/content.php:538
+#: inc/content.php:555
 #, php-format
 msgid "By %s"
 msgstr "Do %s"
 
-#: inc/content.php:610
+#: inc/content.php:627
 msgid "Relief map of Apokoronas: the villa and the hotel above Almyrida bay, Chania and the airport to the north-west"
 msgstr "Mapa reliefowa Apokoronas: willa i hotel nad zatoką Almyrida, Chania i lotnisko na północnym zachodzie"
 
-#: inc/content.php:611
+#: inc/content.php:628
 msgid "Relief map of Apokoronas: the hotel above Almyrida bay, Chania and the airport to the north-west"
 msgstr "Mapa reliefowa Apokoronas: hotel nad zatoką Almyrida, Chania i lotnisko na północnym zachodzie"
 
-#: inc/content.php:687
+#: inc/content.php:704
 msgid "Amour · Villa Eudora"
 msgstr ""
 
-#: inc/content.php:696
+#: inc/content.php:713
 msgid "to Xyloskalo"
 msgstr "do Xyloskalo"
 
-#: inc/content.php:696
+#: inc/content.php:713
 msgid "by car"
 msgstr "samochodem"
 
 #: page-about.php:22
 #: page-book.php:26
-#: page-contact.php:54
+#: page-contact.php:57
 #: page-estate.php:70
 #: page-faq.php:23
 #: page-guide.php:33
@@ -340,7 +340,7 @@ msgstr "Ścieżka nawigacji"
 
 #: page-about.php:23
 #: page-book.php:27
-#: page-contact.php:55
+#: page-contact.php:58
 #: page-estate.php:71
 #: page-faq.php:24
 #: page-guide.php:34
@@ -435,10 +435,10 @@ msgstr "Pytania?"
 
 #: page-book.php:135
 #: page-book.php:137
-#: page-contact.php:103
+#: page-contact.php:108
 #: page-faq.php:68
 #: page-faq.php:70
-#: page-thanks.php:83
+#: page-thanks.php:88
 #: template-parts/villa-events.php:60
 #: template-parts/villa-events.php:62
 msgid "Write on WhatsApp"
@@ -448,112 +448,109 @@ msgstr "Napisz na WhatsApp"
 msgid "Booking terms"
 msgstr "Warunki rezerwacji"
 
-#: page-contact.php:30
+#: page-contact.php:33
 msgid "WhatsApp"
 msgstr "WhatsApp"
 
-#: page-contact.php:31
+#: page-contact.php:34
 msgid "Phone"
 msgstr "Telefon"
 
-#: page-contact.php:33
+#: page-contact.php:36
 msgid "Address"
 msgstr "Adres"
 
-#: page-contact.php:34
+#: page-contact.php:37
 msgid "Hosts on site"
 msgstr "Gospodarze na miejscu"
 
-#: page-contact.php:42
+#: page-contact.php:45
 msgid "Amour Relax Hotel"
 msgstr ""
 
 #. translators: the villa is about 4 minutes by car from the hotel.
-#: page-contact.php:44
+#: page-contact.php:47
 msgid "Villa Eudora · 4 min"
 msgstr "Villa Eudora · 4 min"
 
-#: page-contact.php:45
+#: page-contact.php:48
 msgid "Chania"
 msgstr ""
 
-#: page-contact.php:46
+#: page-contact.php:49
 msgid "Chania airport"
 msgstr "Lotnisko Chania"
 
 #. translators: 1: first host, 2: second host.
-#: page-contact.php:75
+#: page-contact.php:79
 #, php-format
 msgid "%1$s and %2$s, your hosts"
 msgstr "%1$s i %2$s, Państwa gospodarze"
 
-#: page-contact.php:106
+#: page-contact.php:111
 #: template-parts/location.php:71
 #: template-parts/location.php:73
 msgid "Open in Google Maps"
 msgstr "Otwórz w Mapach Google"
 
-#: page-contact.php:112
+#: page-contact.php:117
 msgid "Relief map of Apokoronas: the hotel and the villa in Almyrida, Chania and the airport to the north-west"
 msgstr "Mapa reliefowa Apokoronas: hotel i willa w Almyridzie, Chania i lotnisko na północnym zachodzie"
 
-#: page-contact.php:152
+#: page-contact.php:157
 msgid "Your name"
 msgstr "Imię"
 
-#: page-contact.php:154
+#: page-contact.php:159
 msgid "Please add your name."
 msgstr "Prosimy podać imię."
 
-#: page-contact.php:159
+#: page-contact.php:164
 msgid "Please add an email like name@example.com, so we can reply."
 msgstr "Prosimy podać adres e-mail, np. imie@example.com, abyśmy mogli odpowiedzieć."
 
-#: page-contact.php:163
+#: page-contact.php:168
 msgid "e.g. 14 – 21 May"
 msgstr "np. 14–21 maja"
 
-#: page-contact.php:167
+#: page-contact.php:172
 msgid "e.g. 2 adults"
 msgstr "np. 2 osoby dorosłe"
 
-#: page-contact.php:170
+#: page-contact.php:175
 msgid "Message"
 msgstr "Wiadomość"
 
-#: page-contact.php:172
+#: page-contact.php:177
 msgid "Please write a few words."
 msgstr "Prosimy napisać kilka słów."
 
 #. translators: %s: how soon the hosts reply, for example 24 hours.
-#: page-contact.php:178
-#: page-contact.php:184
+#: page-contact.php:28
 #, php-format
 msgid "Thank you. We reply by email within %s."
 msgstr "Dziękujemy. Odpowiemy e-mailem w ciągu %s."
 
-#: page-contact.php:180
+#: page-contact.php:184
 msgid "The message did not go through. Please check the fields, or write to us on WhatsApp."
 msgstr "Wiadomość nie została wysłana. Prosimy sprawdzić pola lub napisać do nas na WhatsApp."
 
-#. translators: %s: how soon the hosts reply, for example 24 hours.
-#: page-contact.php:184
+#: page-contact.php:187
 msgid "The message did not go through. Please write to us on WhatsApp."
 msgstr "Wiadomość nie została wysłana. Prosimy napisać do nas na WhatsApp."
 
-#. translators: %s: how soon the hosts reply, for example 24 hours.
-#: page-contact.php:184
+#: page-contact.php:187
 msgid "Send"
 msgstr "Wyślij"
 
 #. translators: %s: link to the privacy policy.
-#: page-contact.php:188
+#: page-contact.php:191
 #, php-format
 msgid "We use your details only to answer you. %s"
 msgstr "Używamy Państwa danych wyłącznie po to, aby odpowiedzieć. %s"
 
 #. translators: %s: link to the privacy policy.
-#: page-contact.php:188
+#: page-contact.php:191
 msgid "Privacy policy"
 msgstr "Polityka prywatności"
 
@@ -640,42 +637,41 @@ msgid "This page is only in English for now."
 msgstr "Ta strona jest na razie dostępna tylko po angielsku."
 
 #. translators: %s: date.
-#: page-legal.php:77
+#: page-legal.php:79
 #, php-format
 msgid "Last updated %s"
 msgstr "Ostatnia aktualizacja: %s"
 
-#. translators: %s: date.
-#: page-legal.php:77
+#: page-legal.php:74
 msgctxt "date format, see php.net/date"
 msgid "j F Y"
 msgstr "j F Y"
 
-#: page-legal.php:79
+#: page-legal.php:81
 msgid "Draft: the lawyer checks it before launch"
 msgstr "Wersja robocza: prawnik sprawdzi tekst przed startem"
 
-#: page-legal.php:82
+#: page-legal.php:85
 msgid "Documents"
 msgstr "Dokumenty"
 
-#: page-legal.php:90
+#: page-legal.php:93
 #: template-parts/cookie-banner.php:21
 msgid "Cookie settings"
 msgstr "Ustawienia cookies"
 
-#: page-legal.php:98
+#: page-legal.php:101
 msgid "On this page"
 msgstr "Na tej stronie"
 
 #. translators: 1: email address, 2: link to the contact page.
-#: page-legal.php:113
+#: page-legal.php:116
 #, php-format
 msgid "Questions about this page? Write to %1$s or %2$s."
 msgstr "Pytania dotyczące tej strony? Prosimy pisać na %1$s lub %2$s."
 
 #. translators: 1: email address, 2: link to the contact page.
-#: page-legal.php:113
+#: page-legal.php:116
 msgid "contact us"
 msgstr "skorzystać z formularza kontaktowego"
 
@@ -767,16 +763,16 @@ msgid "Check-in from %1$s, check-out by %2$s."
 msgstr "Zameldowanie od %1$s, wymeldowanie do %2$s."
 
 #. translators: %s: guest's first name.
-#: page-thanks.php:46
+#: page-thanks.php:49
 #, php-format
 msgid "Thank you, %s"
 msgstr "Dziękujemy, %s"
 
-#: page-thanks.php:85
+#: page-thanks.php:90
 msgid "Plan your days"
 msgstr "Zaplanuj dni"
 
-#: page-thanks.php:86
+#: page-thanks.php:91
 msgid "Add to calendar"
 msgstr "Dodaj do kalendarza"
 
@@ -853,31 +849,31 @@ msgstr "Widoki mapy"
 msgid "Scroll to come closer"
 msgstr "Przewiń, aby przybliżyć"
 
-#: template-parts/home/reviews.php:22
+#: template-parts/home/reviews.php:24
 msgid "Read all reviews on Booking.com"
 msgstr "Przeczytaj wszystkie opinie na Booking.com"
 
 #. translators: 1: heading of the block, 2: score out of 10.
-#: template-parts/home/reviews.php:30
+#: template-parts/home/reviews.php:32
 #, php-format
 msgid "%1$s: %2$s out of 10 on Booking.com"
 msgstr "%1$s: %2$s na 10 na Booking.com"
 
 #. translators: 1: score out of 10, 2: number of reviews.
-#: template-parts/home/reviews.php:52
+#: template-parts/home/reviews.php:54
 #, php-format
 msgid "<strong>%1$s out of 10</strong> on Booking.com · %2$s reviews"
 msgstr "<strong>%1$s na 10</strong> na Booking.com · opinie: %2$s"
 
-#: template-parts/home/reviews.php:66
+#: template-parts/home/reviews.php:68
 msgid "Pause reviews"
 msgstr "Zatrzymaj opinie"
 
-#: template-parts/home/reviews.php:66
+#: template-parts/home/reviews.php:68
 msgid "Play reviews"
 msgstr "Odtwórz opinie"
 
-#: template-parts/home/reviews.php:71
+#: template-parts/home/reviews.php:73
 msgid "Review cards: arrow keys move them"
 msgstr "Karty opinii: przesuwaj strzałkami"
 
@@ -922,3 +918,12 @@ msgstr "Sypialnie"
 #: template-parts/villa-house.php:78
 msgid "Drawing of the villa: ground floor, upper floor and the garden with the pool"
 msgstr "Rysunek willi: parter, piętro i ogród z basenem"
+
+#: page-thanks.php:51
+msgid "Thank you"
+msgstr "Dziękujemy"
+
+#. translators: %s: how soon the hosts reply, for example 24 hours.
+#: page-contact.php:28
+msgid "Thank you. We reply by email."
+msgstr "Dziękujemy. Odpowiemy e-mailem."
