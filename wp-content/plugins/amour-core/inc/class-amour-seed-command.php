@@ -775,23 +775,30 @@ class Amour_Seed_Command {
 
 	/**
 	 * "Hotel" settings page: only what is already public — the social links of the old site and the Booking.com
-	 * score (docs/09, section 2), the place name and the villa score from the boards. Phone, WhatsApp, email,
-	 * company details and licences stay empty: they are filled in at the content stage. Never overwrites a value.
+	 * score (docs/09, section 2), the place name and the villa score from the boards, contacts, address and the hotel
+	 * licence from public pages. Company details and the villa licence stay empty until the hosts give them.
+	 * Never overwrites a value.
 	 */
 	private function hotel_settings() {
 		if ( ! function_exists( 'update_field' ) ) {
 			return;
 		}
 
-		// Phone, email and the map link as on the old site (amourrelaxhotel.com, 25.11): for now, until the hosts
-		// confirm them in the questionnaire (open questions 21 and 31).
+		// Phone, email and the map link as on the old site (amourrelaxhotel.com, 25.11); the address as on Google Maps,
+		// the licence number and the Booking.com pages as Booking.com lists them (30.11); WhatsApp on the same mobile
+		// number. For now, until the hosts confirm them in the questionnaire (open questions 21, 22 and 31).
 		$simple = array(
 			'field_amour_place'               => array( 'amour_place', 'Almyrida, Crete' ),
 			'field_amour_booking_score'       => array( 'amour_booking_score', '9.1' ),
 			'field_amour_villa_booking_score' => array( 'amour_villa_booking_score', '9.5' ),
 			'field_amour_phone'               => array( 'amour_phone', '+30 697 333 8667' ),
+			'field_amour_whatsapp'            => array( 'amour_whatsapp', '+30 697 333 8667' ),
 			'field_amour_email'               => array( 'amour_email', 'info.amourhotel@gmail.com' ),
+			'field_amour_address'             => array( 'amour_address', 'Epar.Od. Kalivon-Kefalas, Almyrida 730 08, Crete, Greece' ),
 			'field_amour_maps_url'            => array( 'amour_maps_url', 'https://maps.app.goo.gl/wmRV75BGYVUVA2f88' ),
+			'field_amour_mhte_hotel'          => array( 'amour_mhte_hotel', '1359042' ),
+			'field_amour_booking_url'         => array( 'amour_booking_url', 'https://www.booking.com/hotel/gr/amour-relax.html' ),
+			'field_amour_villa_booking_url'   => array( 'amour_villa_booking_url', 'https://www.booking.com/hotel/gr/eudora-luxury-stone-villa-close-to-beach.html' ),
 		);
 		foreach ( $simple as $key => $field ) {
 			if ( ! get_field( $field[0], 'option' ) ) {

@@ -282,7 +282,7 @@
     },
     {
      "blob": "old-site-superior-bathroom",
-     "caption": "Bathroom",
+     "caption": "Bathroom with a shower",
      "shape": "wide"
     }
    ],
@@ -317,7 +317,7 @@
     },
     {
      "label": "Bathroom",
-     "value": "[Bath or shower]"
+     "value": "Shower"
     },
     {
      "label": "Air conditioning",

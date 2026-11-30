@@ -24,7 +24,7 @@ test.describe( 'villa page (HANDOFF, section 6 "Вилла"; boards Villa-v2, Vi
 		await more.click();
 		const all = page.locator( '#am-room-all' );
 		await expect( all.locator( '.am-room__fact', { hasText: 'Minimum stay' } ) ).toBeVisible();
-		await expect( all.locator( '.am-room__fact', { hasText: 'Check-in' } ).locator( 'dd' ) ).toHaveText( '[From 16:00]' ); // the villa's, not the hotel's 14:00
+		await expect( all.locator( '.am-room__fact', { hasText: 'Check-in' } ).locator( 'dd' ) ).toHaveText( 'From 14:00' ); // the villa's own field
 		await expect( page.locator( '.am-dock__price' ) ).toHaveText( 'From €[price] a night for the whole villa' );
 	} );
 
@@ -54,7 +54,8 @@ test.describe( 'villa page (HANDOFF, section 6 "Вилла"; boards Villa-v2, Vi
 		await expect( events ).toHaveClass( /is-ready/ );
 		await expect( events.getByRole( 'heading', { level: 2 } ) ).toHaveText( /Long tables,\s*long evenings/ );
 		await expect( events.getByRole( 'link', { name: 'Plan a gathering' } ) ).toHaveAttribute( 'href', /\/contacts\/$/ );
-		await expect( events.locator( '.am-villa-events__wa' ) ).toHaveText( '[Write on WhatsApp]' ); // no number yet: a placeholder on the test copy
+		await expect( events.locator( '.am-villa-events__wa' ) ).toHaveText( 'Write on WhatsApp' );
+		await expect( events.locator( '.am-villa-events__wa' ) ).toHaveAttribute( 'href', /^https:\/\/wa\.me\/306973338667/ );
 		await events.scrollIntoViewIfNeeded();
 		await expect( events ).toHaveClass( /is-in/ );
 	} );

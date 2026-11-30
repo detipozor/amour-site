@@ -30,11 +30,11 @@ test.describe( 'Questions (board FAQ)', () => {
 		await expect( page.locator( '[data-faq-link="booking"]' ) ).not.toHaveClass( /is-on/ );
 	} );
 
-	test( 'the box at the bottom leads to WhatsApp and email (the contact page while there is no WhatsApp number)', async ( { page } ) => {
+	test( 'the box at the bottom leads to WhatsApp and email', async ( { page } ) => {
 		await page.goto( '/questions/' );
 		const box = page.locator( '.am-faq-cta' );
 		await expect( box.getByRole( 'heading', { level: 2 } ) ).toHaveText( 'Still wondering about something?' );
-		await expect( box.getByRole( 'link', { name: 'Write on WhatsApp' } ) ).toHaveAttribute( 'href', /\/contacts\/$/ );
+		await expect( box.getByRole( 'link', { name: 'Write on WhatsApp' } ) ).toHaveAttribute( 'href', 'https://wa.me/306973338667' );
 		await expect( box.getByRole( 'link', { name: 'Email us' } ) ).toHaveAttribute( 'href', /^mailto:/ );
 	} );
 
@@ -55,7 +55,7 @@ test.describe( 'Contact (board Contact)', () => {
 		await expect( page.locator( 'h1' ) ).toHaveText( 'Find us in Almyrida' );
 		await expect( page.locator( '.am-ct-hosts strong' ) ).toHaveText( '[Name] and [Name], your hosts' );
 		await expect( page.locator( '.am-ct-list dt' ) ).toHaveText( [ 'WhatsApp', 'Phone', 'Email', 'Address', 'Hosts on site' ] );
-		await expect( page.locator( '.am-ct-list dd' ).first() ).toHaveText( '[+30 …]' );
+		await expect( page.locator( '.am-ct-list dd' ).first() ).toHaveText( '+30 697 333 8667' ); // WhatsApp: the hotel mobile for now
 		await expect( page.locator( '.am-ct-pin__label' ) ).toHaveText( [ 'Amour Relax Hotel', 'Villa Eudora · 4 min', 'Chania', 'Chania airport' ] );
 		await expect( page.getByRole( 'img', { name: /Relief map of Apokoronas/ } ) ).toBeVisible();
 		await expect( page.locator( '.am-ct-route h3' ) ).toHaveText( [ 'Chania airport', 'Heraklion airport', 'Souda port' ] );
