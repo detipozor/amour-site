@@ -42,8 +42,13 @@ $amour_cal = array(
 				<?php if ( $amour_f( 'label' ) ) : ?>
 					<p class="am-eyebrow"><?php echo esc_html( $amour_f( 'label' ) ); ?></p>
 				<?php endif; ?>
-				<?php /* translators: %s: guest's first name. */ ?>
-				<h1 id="am-th-title" data-thanks-title data-with-name="<?php echo esc_attr( __( 'Thank you, %s', 'amour' ) ); ?>"><?php echo esc_html( sprintf( __( 'Thank you, %s', 'amour' ), amour_or_placeholder( '', 'name' ) ) ); ?></h1>
+				<?php
+				// Without the guest's name (the live site before the engine passes it) the heading is a plain thank you.
+				$amour_name = amour_or_placeholder( '', 'name' );
+				/* translators: %s: guest's first name. */
+				$amour_with_name = __( 'Thank you, %s', 'amour' );
+				?>
+				<h1 id="am-th-title" data-thanks-title data-with-name="<?php echo esc_attr( $amour_with_name ); ?>"><?php echo esc_html( '' !== $amour_name ? sprintf( $amour_with_name, $amour_name ) : __( 'Thank you', 'amour' ) ); ?></h1>
 				<?php if ( $amour_f( 'text' ) ) : ?>
 					<p class="am-th-top__lead"><?php echo esc_html( $amour_f( 'text' ) ); ?></p>
 				<?php endif; ?>
