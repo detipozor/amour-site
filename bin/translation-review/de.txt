@@ -1,0 +1,68 @@
+AMOUR RELAX HOTEL + VILLA EUDORA
+Deutsche Texte der neuen Website: Bitte um Korrekturlesen
+{COUNT} Texte, etwa {WORDS} Wörter
+
+------------------------------------------------------------------------
+NACHRICHT ZUM WEITERLEITEN
+------------------------------------------------------------------------
+Hallo,
+
+wir bauen gerade die neue Website für das Amour Relax Hotel und die Villa Eudora in Almyrida auf Kreta. Die deutschen Texte sind übersetzt, aber noch hat sie niemand gelesen, dessen Muttersprache Deutsch ist. Könnten Sie die Datei durchsehen und alles korrigieren, was falsch, holprig oder nicht nach Deutsch klingt? Wie das geht, steht gleich unten. Es genügt, die Datei zurückzuschicken.
+
+Vielen Dank!
+
+------------------------------------------------------------------------
+WORUM ES GEHT
+------------------------------------------------------------------------
+Das Amour Relax Hotel ist ein kleines Familienhotel auf Steinterrassen über der Bucht von Almyrida (Apokoronas, Westkreta). Es hat 9 Zimmer in drei Kategorien: Standard, Deluxe und Superior. Jedes Zimmer hat eine Küche und eine Terrasse, dazu gibt es einen Tennisplatz und einen Pool. Vier Minuten entfernt liegt die Villa Eudora: 5 Schlafzimmer, bis zu 11 Gäste, eigener Pool.
+
+Unsere Gäste sind Paare, Freunde und Familien, viele aus Deutschland, Großbritannien und Polen.
+
+So sollen die Texte klingen: wie ein aufmerksamer Gastgeber. Ruhig, konkret und herzlich, ohne Werbesprache und Superlative. Die Gäste werden durchgehend mit „Sie“ angesprochen. Buttons und kurze Beschriftungen sind knapp.
+
+------------------------------------------------------------------------
+WAS WIR BRAUCHEN
+------------------------------------------------------------------------
+1. Klingt der Satz natürlich, so wie ein deutscher Gastgeber schreiben würde? Grammatik, Rechtschreibung, Wortwahl, Ton.
+2. Stimmt der Sinn mit dem englischen Original (EN) überein?
+3. Buttons und Überschriften bitte kurz halten: Auf dem Handy ist wenig Platz.
+
+------------------------------------------------------------------------
+BITTE NICHT ÄNDERN
+------------------------------------------------------------------------
+- Namen: Amour Relax Hotel, Villa Eudora, Almyrida, Apokoronas, Chania und andere Orte.
+- Zahlen und Fakten, z. B. 1,2 km zum Strand von Almyrida oder 23 km nach Chania. Kommt Ihnen eine Zahl falsch vor, schreiben Sie es bitte als Kommentar.
+- Text in eckigen Klammern, z. B. [Phone] oder [price]. Das sind Platzhalter, die wir später füllen.
+- Codes wie %s, %d oder %1$s. Dort setzt die Website eine Zahl, ein Datum oder einen Namen ein. Der Code muss bleiben, darf aber an eine andere Stelle im Satz.
+- Diese Wörter verwenden wir bewusst nicht: „Luxus“, „Paradies“, „Geheimtipp“, „nur für Erwachsene“, „Frühstück inklusive“. Das Hotel nimmt alle Gäste auf und empfiehlt die Zimmer ab 12 Jahren. Frühstück gibt es nicht: Jedes Zimmer hat eine Küche, dazu gibt es einen Korb von der Bäckerei.
+
+------------------------------------------------------------------------
+SO GEHT'S
+------------------------------------------------------------------------
+Jeder Text hat eine Nummer, das englische Original (EN) und die deutsche Fassung (DE):
+
+    DE-001
+    EN: About Amour
+    DE: Über Amour
+
+- Ändern Sie direkt die Zeile „DE:“. Die Zeilen „EN:“ und die Nummern bitte nicht ändern.
+- Für eine Frage oder einen Kommentar schreiben Sie unter den Text eine neue Zeile, die mit >> beginnt:
+      >> Klingt steif, besser: ...
+- Passt alles, lassen Sie den Text einfach stehen.
+- Danach schicken Sie die Datei zurück. Sie können auch einfach eine Nachricht schreiben, etwa „DE-123: neuer Text“.
+
+Die Texte sind nach Seiten geordnet, in der Reihenfolge, in der man sie liest. Hinter „SEITE“ steht die Adresse der Seite. Am Ende folgen Meldungen und Kleinteile, die nicht zu einer bestimmten Seite gehören: Buchungskalender, Kontaktformular, Cookie-Hinweis. Jeder Text kommt nur einmal vor, auch wenn er auf mehreren Seiten steht.
+
+Kennzeichnungen in Klammern hinter der Nummer:
+- Button: Schaltfläche oder Link, bitte kurz halten.
+- Überschrift.
+- Bildbeschreibung: wird vorgelesen, wenn jemand die Seite nicht sehen kann. Beschreibt das Foto sachlich.
+- Vorlesetext: unsichtbare Beschriftung für Vorleseprogramme.
+- Google: der kurze Text unter dem Link in den Google-Ergebnissen, höchstens etwa 155 Zeichen.
+- Seitentitel: steht im Tab des Browsers.
+- Karte oder Kalender: erscheint auf der interaktiven Karte oder im Kalender.
+- Mehrzahl: Text mit Zahl in zwei Formen, getrennt durch |, z. B. „%d Nacht | %d Nächte“ (1 Nacht, 2 Nächte).
+
+Daten zeigt die Website so: „Mo., 1. März“. Die Monatsnamen kommen aus dem deutschen WordPress und stehen nicht in dieser Datei.
+
+Ebenfalls nicht in dieser Datei: Datenschutz, AGB und Cookie-Richtlinie. Sie bleiben auf Englisch, bis ein Anwalt sie geprüft hat.

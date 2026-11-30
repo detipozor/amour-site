@@ -1,0 +1,68 @@
+AMOUR RELAX HOTEL + VILLA EUDORA
+Polskie teksty nowej strony: prośba o korektę
+{COUNT} tekstów, około {WORDS} słów
+
+------------------------------------------------------------------------
+WIADOMOŚĆ DO PRZEKAZANIA
+------------------------------------------------------------------------
+Dzień dobry,
+
+budujemy nową stronę internetową Amour Relax Hotel i Villa Eudora w Almyridzie na Krecie. Polskie teksty są już przetłumaczone, ale nie czytała ich jeszcze żadna osoba, dla której polski jest językiem ojczystym. Prosimy o przejrzenie tego pliku i poprawienie wszystkiego, co brzmi błędnie, sztucznie albo nie po polsku. Jak to zrobić, opisujemy niżej. Wystarczy odesłać poprawiony plik.
+
+Serdecznie dziękujemy!
+
+------------------------------------------------------------------------
+O CO CHODZI
+------------------------------------------------------------------------
+Amour Relax Hotel to mały rodzinny hotel na kamiennych tarasach nad zatoką Almyridy (Apokoronas, zachodnia Kreta). Ma 9 pokoi w trzech kategoriach: Standard, Deluxe i Superior. Każdy pokój ma kuchnię i taras, a w hotelu jest kort tenisowy i basen. Cztery minuty od hotelu stoi Villa Eudora: 5 sypialni, do 11 gości, własny basen.
+
+Nasi goście to pary, przyjaciele i rodziny, wielu z Niemiec, Wielkiej Brytanii i Polski.
+
+Jak mają brzmieć teksty: jak troskliwy gospodarz. Spokojnie, konkretnie i ciepło, bez języka reklamy i superlatyw. W tekstach zwracamy się do gości formą „Państwo”. Przyciski i krótkie napisy są zwięzłe, w trybie rozkazującym, np. „Wybierz”, „Sprawdź”.
+
+------------------------------------------------------------------------
+CZEGO POTRZEBUJEMY
+------------------------------------------------------------------------
+1. Czy zdanie brzmi naturalnie, tak jak napisałby je polski gospodarz? Gramatyka, ortografia, dobór słów, ton.
+2. Czy sens zgadza się z angielskim oryginałem (EN)?
+3. Przyciski i nagłówki powinny zostać krótkie: na telefonie jest mało miejsca.
+
+------------------------------------------------------------------------
+PROSIMY NIE ZMIENIAĆ
+------------------------------------------------------------------------
+- Nazw: Amour Relax Hotel, Villa Eudora, Almyrida, Apokoronas, Chania i innych miejsc.
+- Liczb i faktów, np. 1,2 km do plaży w Almyridzie albo 23 km do Chanii. Jeśli jakaś liczba wydaje się błędna, prosimy napisać to w komentarzu.
+- Tekstu w nawiasach kwadratowych, np. [Phone] albo [price]. To miejsca, które uzupełnimy później.
+- Kodów takich jak %s, %d albo %1$s. W ich miejsce strona wstawia liczbę, datę albo nazwę. Kod musi zostać, ale może stać w innym miejscu zdania.
+- Tych słów celowo nie używamy: „luksus”, „raj”, „ukryta perełka”, „tylko dla dorosłych”, „śniadanie w cenie”. Hotel przyjmuje wszystkich gości, a pokoje poleca osobom od 12 lat. Śniadań nie ma: każdy pokój ma kuchnię, a do tego jest kosz z piekarni.
+
+------------------------------------------------------------------------
+JAK TO ZROBIĆ
+------------------------------------------------------------------------
+Każdy tekst ma numer, angielski oryginał (EN) i polską wersję (PL):
+
+    PL-001
+    EN: About Amour
+    PL: O Amour
+
+- Prosimy poprawiać bezpośrednio wiersz „PL:”. Wierszy „EN:” i numerów prosimy nie zmieniać.
+- Pytanie lub komentarz: nowy wiersz pod tekstem, zaczynający się od >>:
+      >> Brzmi sztywno, lepiej: ...
+- Jeśli tekst jest dobry, wystarczy zostawić go bez zmian.
+- Na koniec prosimy odesłać plik. Można też po prostu napisać wiadomość, np. „PL-123: nowy tekst”.
+
+Teksty są ułożone według stron, w kolejności czytania. Po słowie „STRONA” stoi adres strony. Na końcu są komunikaty i drobne elementy, które nie należą do jednej strony: kalendarz rezerwacji, formularz kontaktowy, baner cookies. Każdy tekst występuje tylko raz, nawet jeśli stoi na kilku stronach.
+
+Oznaczenia w nawiasie za numerem:
+- przycisk: przycisk albo link, powinien być krótki.
+- nagłówek.
+- opis zdjęcia: czytany na głos osobom, które nie widzą strony. Rzeczowo opisuje zdjęcie.
+- tekst dla czytnika ekranu: niewidoczny napis dla programów czytających stronę na głos.
+- Google: krótki tekst pod linkiem w wynikach Google, najwyżej około 155 znaków.
+- tytuł strony: widoczny na karcie przeglądarki.
+- mapa lub kalendarz: pojawia się na interaktywnej mapie albo w kalendarzu.
+- liczba mnoga: tekst z liczbą w trzech formach, rozdzielonych |, np. „%d noc | %d noce | %d nocy” (1 noc, 2 noce, 5 nocy).
+
+Daty strona pokazuje tak: „sob., 15 maja”. Nazwy miesięcy pochodzą z polskiej wersji WordPressa i nie ma ich w tym pliku.
+
+Nie ma tu też polityki prywatności, warunków rezerwacji i polityki cookies. Zostają po angielsku, dopóki nie sprawdzi ich prawnik.
