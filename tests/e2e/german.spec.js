@@ -7,6 +7,7 @@ import { PAGES, PAGES_DE } from './pages.js';
 
 test.describe( 'German pages', () => {
 	test( 'every page and its German pair point at each other: hreflang and the language switch', async ( { page } ) => {
+		test.slow(); // 32 page loads in a row: more time when the whole suite runs at once
 		expect( PAGES_DE ).toHaveLength( PAGES.length );
 		for ( const [ i, en ] of PAGES.entries() ) {
 			const de = PAGES_DE[ i ];
@@ -32,7 +33,7 @@ test.describe( 'German pages', () => {
 		await page.keyboard.press( 'Escape' );
 		const footer = page.locator( 'footer' );
 		// The footer columns are named after the German menus (decision 25.11).
-		await expect( footer.getByText( 'Wohnen', { exact: true } ) ).toBeVisible();
+		await expect( footer.getByText( 'Übernachten', { exact: true } ) ).toBeVisible();
 		await expect( footer.getByText( 'Entdecken', { exact: true } ) ).toBeVisible();
 		const legal = footer.getByRole( 'navigation', { name: 'Rechtliches' } ).getByRole( 'link' );
 		await expect( legal ).toHaveText( [ 'Datenschutz', 'Cookies', 'AGB' ] );
@@ -44,7 +45,7 @@ test.describe( 'German pages', () => {
 	test( 'German pages speak German: texts, titles, questions, map places, settings, photo descriptions', async ( { page } ) => {
 		await page.goto( '/de/' );
 		await expect( page.locator( 'h1' ) ).toHaveText( 'Ein Hotel mit neun Zimmern und eigenem Tennisplatz, zwischen Olivenhainen über der Bucht von Almyrida auf Kreta.' );
-		await expect( page.locator( '.am-hero__poster' ) ).toHaveAttribute( 'alt', /^Drohnenblick/ );
+		await expect( page.locator( '.am-hero__poster' ) ).toHaveAttribute( 'alt', /^Drohnenaufnahme/ );
 		await expect( page.locator( 'meta[name="description"]' ) ).toHaveAttribute( 'content', /^Ein Hotel mit neun Zimmern/ );
 		await expect( page.locator( '.am-test-note' ) ).toHaveCount( 0 );
 
@@ -92,7 +93,7 @@ test.describe( 'German pages', () => {
 		await page.locator( `[data-day="${ Date.UTC( 2027, 4, 22 ) }"]` ).click();
 		await page.locator( '[data-bk-unit]:visible' ).first().getByRole( 'button', { name: 'Auswählen' } ).click();
 		await page.waitForURL( /\/de\/danke\/$/ );
-		await expect( page.locator( '[data-booking="room"]' ) ).toHaveText( 'Zimmer Standard Queen' );
+		await expect( page.locator( '[data-booking="room"]' ) ).toHaveText( 'Doppelzimmer Standard' ); // the room names of decision 01.12
 		await expect( page.locator( 'h1' ) ).toContainText( 'Vielen Dank' );
 	} );
 } );

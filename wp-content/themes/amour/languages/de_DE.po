@@ -183,7 +183,7 @@ msgstr "Für mehr als zwei Gäste: die Villa oder mehrere Zimmer, einzeln gebuch
 
 #: inc/booking.php:152
 msgid "Nothing free for these dates. Try other dates or write to us."
-msgstr "Für diese Daten ist nichts frei. Versuchen Sie andere Daten oder schreiben Sie uns."
+msgstr "Für diesen Zeitraum ist nichts frei. Versuchen Sie andere Termine oder schreiben Sie uns."
 
 #. translators: 1: first night of the season, 2: last night, e.g. 1 March and 31 October 2027.
 #: inc/booking.php:154
@@ -207,11 +207,11 @@ msgstr "%s per Karte"
 
 #: inc/content.php:249
 msgid "Villa licence"
-msgstr "Lizenz der Villa"
+msgstr "Lizenznummer der Villa"
 
 #: inc/content.php:271
 msgid "Villa Eudora licence"
-msgstr "Lizenz der Villa Eudora"
+msgstr "Lizenznummer der Villa Eudora"
 
 #. translators: %s: price, e.g. 95
 #. translators: %s: price in euros.
@@ -296,13 +296,13 @@ msgstr "Ihren Aufenthalt buchen"
 #: page-about.php:94
 #: page-estate.php:175
 msgid "See the rooms"
-msgstr "Die Zimmer ansehen"
+msgstr "Zimmer ansehen"
 
 #: inc/contact-form.php:58
 #: page-book.php:19
 #: page-contact.php:167
 msgid "Dates"
-msgstr "Daten"
+msgstr "Reisedaten"
 
 #: page-book.php:19
 #: page-thanks.php:20
@@ -356,7 +356,7 @@ msgstr "Suchen"
 
 #: page-book.php:66
 msgid "Choose your dates"
-msgstr "Wählen Sie Ihre Daten"
+msgstr "Reisezeitraum wählen"
 
 #: page-book.php:68
 msgid "Previous month"
@@ -368,7 +368,7 @@ msgstr "Nächster Monat"
 
 #: page-book.php:84
 msgid "The search needs JavaScript. Write to us and we book for you."
-msgstr "Die Suche braucht JavaScript. Schreiben Sie uns, und wir buchen für Sie."
+msgstr "Die Suche funktioniert nur mit JavaScript. Schreiben Sie uns, dann buchen wir für Sie."
 
 #: page-book.php:120
 msgid "Select"
@@ -515,12 +515,12 @@ msgstr "Datenschutzerklärung"
 #: template-parts/date-search.php:29
 #: template-parts/home/hero.php:28
 msgid "Check dates"
-msgstr "Daten prüfen"
+msgstr "Verfügbarkeit prüfen"
 
 #: page-estate.php:85
 #: page-estate.php:87
 msgid "Book a court slot on WhatsApp"
-msgstr "Platzzeit auf WhatsApp buchen"
+msgstr "Platz per WhatsApp reservieren"
 
 #: page-estate.php:94
 #: template-parts/home/hero.php:59
@@ -555,11 +555,11 @@ msgstr "E-Mail schreiben"
 
 #: page-guide.php:46
 msgid "Map of Crete with day trips from the hotel"
-msgstr "Karte von Kreta mit Tagesausflügen ab dem Hotel"
+msgstr "Karte von Kreta mit Ausflugszielen rund um das Hotel"
 
 #: page-guide.php:49
 msgid "Relief map of Crete with the hotel in Almyrida and day trips around it"
-msgstr "Reliefkarte von Kreta mit dem Hotel in Almyrida und Tagesausflügen in der Umgebung"
+msgstr "Reliefkarte von Kreta mit dem Hotel in Almyrida und Ausflugszielen in der Umgebung"
 
 #: page-guide.php:104
 msgid "Open the map"
@@ -581,11 +581,11 @@ msgstr "Mit zwei Fingern zoomen, auf einen Ort tippen"
 #: page-guide.php:201
 #, php-format
 msgid "%1$s: %2$s, %3$s. Point at it or focus it to see the road from the hotel."
-msgstr "%1$s: %2$s, %3$s. Zeigen Sie darauf oder wählen Sie es aus, um den Weg vom Hotel zu sehen."
+msgstr "%1$s: %2$s, %3$s. Zeigen Sie darauf oder wählen Sie es aus, um die Route ab dem Hotel zu sehen."
 
 #: page-guide.php:214
 msgid "The road from the hotel"
-msgstr "Der Weg vom Hotel"
+msgstr "Die Route ab dem Hotel"
 
 #. translators: %s: date.
 #: page-legal.php:79
@@ -716,7 +716,7 @@ msgstr "Vielen Dank, %s"
 
 #: page-thanks.php:90
 msgid "Plan your days"
-msgstr "Ihre Tage planen"
+msgstr "Ausflüge planen"
 
 #: page-thanks.php:91
 msgid "Add to calendar"
@@ -780,11 +780,11 @@ msgstr "Den Kreta-Reiseführer öffnen"
 
 #: template-parts/home/map.php:62
 msgid "Relief map of Crete with Amour Relax Hotel and Villa Eudora in Almyrida and day trips around them"
-msgstr "Reliefkarte von Kreta mit dem Amour Relax Hotel und der Villa Eudora in Almyrida und Tagesausflügen in der Umgebung"
+msgstr "Reliefkarte von Kreta mit dem Amour Relax Hotel und der Villa Eudora in Almyrida und Ausflugszielen in der Umgebung"
 
 #: template-parts/home/map.php:65
 msgid "Where we are: the hotel, the villa and day trips on a map of Crete"
-msgstr "Wo wir sind: das Hotel, die Villa und Tagesausflüge auf einer Karte von Kreta"
+msgstr "Wo wir sind: das Hotel, die Villa und Ausflugsziele auf einer Karte von Kreta"
 
 #: template-parts/home/map.php:172
 msgid "Map views"
@@ -817,7 +817,7 @@ msgstr "Bewertungen anhalten"
 
 #: template-parts/home/reviews.php:68
 msgid "Play reviews"
-msgstr "Bewertungen abspielen"
+msgstr "Bewertungen fortsetzen"
 
 #: template-parts/home/reviews.php:73
 msgid "Review cards: arrow keys move them"

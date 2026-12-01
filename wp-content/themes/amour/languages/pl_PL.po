@@ -42,7 +42,7 @@ msgstr "E-mail"
 #: page-book.php:19
 #: page-contact.php:167
 msgid "Dates"
-msgstr "Daty"
+msgstr "Termin pobytu"
 
 #: inc/contact-form.php:59
 #: page-book.php:56
@@ -243,7 +243,7 @@ msgstr "Wolne: %1$s – %2$s, %3$s."
 
 #: inc/booking.php:151
 msgid "For more than two guests: the villa, or several rooms booked one by one."
-msgstr "Dla więcej niż dwóch osób: willa albo kilka pokoi rezerwowanych osobno."
+msgstr "Dla ponad dwóch osób: willa albo kilka pokoi rezerwowanych osobno."
 
 #: inc/booking.php:152
 msgid "Nothing free for these dates. Try other dates or write to us."
@@ -257,7 +257,7 @@ msgstr "Jesteśmy otwarci od %1$s do %2$s."
 
 #: inc/booking.php:155
 msgid "Now the day you leave."
-msgstr "Teraz dzień wyjazdu."
+msgstr "Teraz wybierz dzień wyjazdu."
 
 #: inc/booking.php:156
 msgid "closed"
@@ -271,11 +271,11 @@ msgstr "%s kartą"
 
 #: inc/content.php:249
 msgid "Villa licence"
-msgstr "Licencja willi"
+msgstr "Numer licencji willi"
 
 #: inc/content.php:271
 msgid "Villa Eudora licence"
-msgstr "Licencja Villa Eudora"
+msgstr "Numer licencji Villa Eudora"
 
 #. translators: %s: price, e.g. 95
 #. translators: %s: price in euros.
@@ -309,11 +309,11 @@ msgstr "Do %s"
 
 #: inc/content.php:627
 msgid "Relief map of Apokoronas: the villa and the hotel above Almyrida bay, Chania and the airport to the north-west"
-msgstr "Mapa reliefowa Apokoronas: willa i hotel nad zatoką Almyrida, Chania i lotnisko na północnym zachodzie"
+msgstr "Mapa reliefowa regionu Apokoronas: willa i hotel nad zatoką Almyrida, Chania i lotnisko na północnym zachodzie"
 
 #: inc/content.php:628
 msgid "Relief map of Apokoronas: the hotel above Almyrida bay, Chania and the airport to the north-west"
-msgstr "Mapa reliefowa Apokoronas: hotel nad zatoką Almyrida, Chania i lotnisko na północnym zachodzie"
+msgstr "Mapa reliefowa regionu Apokoronas: hotel nad zatoką Almyrida, Chania i lotnisko na północnym zachodzie"
 
 #: inc/content.php:704
 msgid "Amour · Villa Eudora"
@@ -495,7 +495,7 @@ msgstr "Otwórz w Mapach Google"
 
 #: page-contact.php:117
 msgid "Relief map of Apokoronas: the hotel and the villa in Almyrida, Chania and the airport to the north-west"
-msgstr "Mapa reliefowa Apokoronas: hotel i willa w Almyridzie, Chania i lotnisko na północnym zachodzie"
+msgstr "Mapa reliefowa regionu Apokoronas: hotel i willa w Almyridzie, Chania i lotnisko na północnym zachodzie"
 
 #: page-contact.php:157
 msgid "Your name"
@@ -565,12 +565,12 @@ msgstr "Sprawdź terminy"
 #: page-estate.php:85
 #: page-estate.php:87
 msgid "Book a court slot on WhatsApp"
-msgstr "Zarezerwuj kort na WhatsApp"
+msgstr "Zarezerwuj kort przez WhatsApp"
 
 #: page-estate.php:94
 #: template-parts/home/hero.php:59
 msgid "Pause video"
-msgstr "Zatrzymaj wideo"
+msgstr "Wstrzymaj wideo"
 
 #: page-estate.php:94
 #: template-parts/home/hero.php:59
@@ -600,11 +600,11 @@ msgstr "Napisz e-mail"
 
 #: page-guide.php:46
 msgid "Map of Crete with day trips from the hotel"
-msgstr "Mapa Krety z wycieczkami z hotelu"
+msgstr "Mapa Krety z celami wycieczek z hotelu"
 
 #: page-guide.php:49
 msgid "Relief map of Crete with the hotel in Almyrida and day trips around it"
-msgstr "Mapa reliefowa Krety z hotelem w Almyridzie i wycieczkami w okolicy"
+msgstr "Mapa reliefowa Krety z hotelem w Almyridzie i celami wycieczek w okolicy"
 
 #: page-guide.php:104
 msgid "Open the map"
@@ -673,11 +673,11 @@ msgstr "Pytania dotyczące tej strony? Prosimy pisać na %1$s lub %2$s."
 #. translators: 1: email address, 2: link to the contact page.
 #: page-legal.php:116
 msgid "contact us"
-msgstr "skorzystać z formularza kontaktowego"
+msgstr "skontaktować się z nami"
 
 #: page-room.php:84
 msgid "Key facts"
-msgstr "Najważniejsze"
+msgstr "Najważniejsze informacje"
 
 #: page-room.php:99
 msgid "Fewer details"
@@ -731,7 +731,7 @@ msgstr "Poznaj willę"
 
 #: page-rooms.php:170
 msgid "All questions and house rules"
-msgstr "Wszystkie pytania i zasady"
+msgstr "Wszystkie pytania i zasady pobytu"
 
 #: page-thanks.php:18
 msgid "Booking number"
@@ -739,11 +739,11 @@ msgstr "Numer rezerwacji"
 
 #: page-thanks.php:19
 msgid "Stay"
-msgstr "Pobyt"
+msgstr "Noclegi"
 
 #: page-thanks.php:22
 msgid "Paid"
-msgstr "Zapłacono"
+msgstr "Opłacono"
 
 #. translators: %s: the climate resilience fee for one night, paid at the hotel.
 #: page-thanks.php:24
@@ -770,7 +770,7 @@ msgstr "Dziękujemy, %s"
 
 #: page-thanks.php:90
 msgid "Plan your days"
-msgstr "Zaplanuj dni"
+msgstr "Zaplanuj wycieczki"
 
 #: page-thanks.php:91
 msgid "Add to calendar"
@@ -818,7 +818,7 @@ msgstr "2 osoby dorosłe"
 
 #: template-parts/estate-plan.php:39
 msgid "The hotel from above: the tennis court in the middle, the pool and sun terrace above it, the daybeds between them, rooms on terraces on both sides, lawns, a barbecue corner and an olive grove below"
-msgstr "Hotel z góry: kort tenisowy pośrodku, nad nim basen z tarasem słonecznym, między nimi łóżka dzienne, pokoje na tarasach po obu stronach, trawniki, kącik grillowy, a poniżej gaj oliwny"
+msgstr "Hotel z góry: kort tenisowy pośrodku, nad nim basen z tarasem słonecznym, między nimi leżanki z zasłonami, pokoje na tarasach po obu stronach, trawniki, kącik grillowy, a poniżej gaj oliwny"
 
 #: template-parts/estate-plan.php:105
 msgid "Places on the photo"
@@ -834,7 +834,7 @@ msgstr "Otwórz przewodnik po Krecie"
 
 #: template-parts/home/map.php:62
 msgid "Relief map of Crete with Amour Relax Hotel and Villa Eudora in Almyrida and day trips around them"
-msgstr "Mapa reliefowa Krety z Amour Relax Hotel i Villa Eudora w Almyridzie oraz wycieczkami w okolicy"
+msgstr "Mapa reliefowa Krety z Amour Relax Hotel i Villa Eudora w Almyridzie oraz celami wycieczek w okolicy"
 
 #: template-parts/home/map.php:65
 msgid "Where we are: the hotel, the villa and day trips on a map of Crete"
@@ -857,21 +857,21 @@ msgstr "Przeczytaj wszystkie opinie na Booking.com"
 #: template-parts/home/reviews.php:32
 #, php-format
 msgid "%1$s: %2$s out of 10 on Booking.com"
-msgstr "%1$s: %2$s na 10 na Booking.com"
+msgstr "%1$s: %2$s/10 na Booking.com"
 
 #. translators: 1: score out of 10, 2: number of reviews.
 #: template-parts/home/reviews.php:54
 #, php-format
 msgid "<strong>%1$s out of 10</strong> on Booking.com · %2$s reviews"
-msgstr "<strong>%1$s na 10</strong> na Booking.com · opinie: %2$s"
+msgstr "%1$s/10 na Booking.com · opinie: %2$s"
 
 #: template-parts/home/reviews.php:68
 msgid "Pause reviews"
-msgstr "Zatrzymaj opinie"
+msgstr "Wstrzymaj opinie"
 
 #: template-parts/home/reviews.php:68
 msgid "Play reviews"
-msgstr "Odtwórz opinie"
+msgstr "Wznów opinie"
 
 #: template-parts/home/reviews.php:73
 msgid "Review cards: arrow keys move them"
@@ -889,7 +889,7 @@ msgstr "od %s €"
 
 #: template-parts/location.php:55
 msgid "Location"
-msgstr "Położenie"
+msgstr "Lokalizacja"
 
 #: template-parts/menu-overlay.php:26
 msgid "Close"

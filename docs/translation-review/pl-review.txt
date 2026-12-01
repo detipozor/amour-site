@@ -1,6 +1,6 @@
 AMOUR RELAX HOTEL + VILLA EUDORA
 Polskie teksty nowej strony: prośba o korektę
-620 tekstów, około 3900 słów
+623 tekstów, około 3900 słów
 
 ------------------------------------------------------------------------
 WIADOMOŚĆ DO PRZEKAZANIA
@@ -186,7 +186,7 @@ PL: Widok z drona na Amour Relax Hotel wśród gajów oliwnych nad zatoką Almyr
 
 PL-029   (tekst dla czytnika ekranu)
 EN: Pause video
-PL: Zatrzymaj wideo
+PL: Wstrzymaj wideo
 
 PL-030
 EN: Arrival
@@ -214,7 +214,7 @@ PL: 2 osoby dorosłe
 
 PL-036
 EN: The estate
-PL: Posiadłość
+PL: Teren hotelu
 
 PL-037   (nagłówek)
 EN: Stone terraces among olive groves
@@ -238,7 +238,7 @@ PL: Serwis pod nisko stojące słońce na hotelowym korcie
 
 PL-042   (opis zdjęcia)
 EN: A daybed with white curtains at sunset
-PL: Łóżko dzienne z białymi zasłonami o zachodzie słońca
+PL: Leżanka z białymi zasłonami o zachodzie słońca
 
 PL-043   (opis zdjęcia)
 EN: Sunbeds along the limestone wall, lit after dark
@@ -282,7 +282,7 @@ PL: Wieczór
 
 PL-053
 EN: The stone wall glows by the pool, and the wine is Cretan.
-PL: Kamienny mur przy basenie świeci w półmroku, a wino jest kreteńskie.
+PL: Kamienny mur przy basenie jaśnieje w półmroku, a w kieliszkach kreteńskie wino.
 
 PL-054
 EN: The villa
@@ -298,7 +298,7 @@ PL: %d noc | %d noce | %d nocy
 
 PL-057   (opis zdjęcia)
 EN: A bright Standard Room with a queen bed and a sitting corner
-PL: Jasny pokój Standard z łóżkiem queen size i kącikiem wypoczynkowym
+PL: Jasny pokój Standard z dużym łóżkiem podwójnym i kącikiem wypoczynkowym
 
 PL-058
 EN: from €%s
@@ -346,7 +346,7 @@ PL: Gdzie jesteśmy: hotel, willa i wycieczki na mapie Krety
 
 PL-069   (opis zdjęcia)
 EN: Relief map of Crete with Amour Relax Hotel and Villa Eudora in Almyrida and day trips around them
-PL: Mapa reliefowa Krety z Amour Relax Hotel i Villa Eudora w Almyridzie oraz wycieczkami w okolicy
+PL: Mapa reliefowa Krety z Amour Relax Hotel i Villa Eudora w Almyridzie oraz celami wycieczek w okolicy
 
 PL-070   (przycisk)
 EN: Seitan Limania · 1 hr
@@ -374,87 +374,87 @@ PL: Klasztor Arkadi
 
 PL-076
 EN: From our door
-PL: Od naszych drzwi
+PL: Prosto z hotelu
 
 PL-077
-EN: From %s
-PL: Od %s
-
-PL-078
 EN: West Crete
 PL: Zachodnia Kreta
 
-PL-079   (opis zdjęcia)
+PL-078   (opis zdjęcia)
 EN: The villa pool at dusk
 PL: Basen willi o zmierzchu
 
-PL-080   (opis zdjęcia)
+PL-079   (opis zdjęcia)
 EN: The turquoise cove of Seitan Limania
 PL: Turkusowa zatoczka Seitan Limania
 
-PL-081   (opis zdjęcia)
+PL-080   (opis zdjęcia)
 EN: Waterfront houses and tavernas lit at dusk
 PL: Domy i tawerny nad wodą, oświetlone o zmierzchu
 
-PL-082   (opis zdjęcia)
+PL-081   (opis zdjęcia)
 EN: Two walkers on a stone path with a wooden rail among pines
 PL: Dwoje wędrowców na kamiennej ścieżce z drewnianą poręczą wśród sosen
 
-PL-083   (opis zdjęcia)
+PL-082   (opis zdjęcia)
 EN: Two friends on a bench above a green valley
 PL: Dwoje przyjaciół na ławce nad zieloną doliną
 
-PL-084   (opis zdjęcia)
+PL-083   (opis zdjęcia)
 EN: Friends under an old stone arch
 PL: Przyjaciele pod starym kamiennym łukiem
 
-PL-085   (opis zdjęcia)
+PL-084   (opis zdjęcia)
 EN: Arkadi Monastery through a stone arch
 PL: Klasztor Arkadi widziany przez kamienny łuk
 
-PL-086
+PL-085
 EN: Where we are
 PL: Gdzie jesteśmy
 
-PL-087   (nagłówek)
+PL-086   (nagłówek)
 EN: Above Almyrida bay
 PL: Nad zatoką Almyrida
 
-PL-088
+PL-087
 EN: Chania 40 min · Rethymno 55 min by car
 PL: Chania 40 min · Rethymno 55 min samochodem
 
-PL-089
+PL-088
 EN: Nine rooms and a villa among olive groves, a 15-minute walk from the village beach.
-PL: Dziewięć pokoi i willa wśród gajów oliwnych, 15 minut pieszo od plaży we wsi.
+PL: Dziewięć pokoi i willa wśród gajów oliwnych, 15 minut pieszo od wiejskiej plaży.
 
-PL-090
+PL-089
 EN: Open the Crete guide
 PL: Otwórz przewodnik po Krecie
 
-PL-091   (tekst dla czytnika ekranu)
+PL-090   (tekst dla czytnika ekranu)
 EN: Map views
 PL: Widoki mapy
 
-PL-092   (przycisk)
+PL-091   (przycisk)
 EN: The hotel
 PL: Hotel
 
-PL-093   (przycisk)
+PL-092   (przycisk)
 EN: Day trips
 PL: Wycieczki jednodniowe
 
-PL-094
+PL-093
 EN: Scroll to come closer
 PL: Przewiń, aby przybliżyć
 
-PL-095   (nagłówek)
+PL-094   (nagłówek)
 EN: %1$s: %2$s out of 10 on Booking.com
-PL: %1$s: %2$s na 10 na Booking.com
+PL: %1$s: %2$s/10 na Booking.com
 
-PL-096
+PL-095
 EN: Guest reviews
 PL: Opinie gości
+
+PL-096
+EN: %1$s out of 10 on Booking.com · %2$s reviews
+PL: %1$s/10 na Booking.com · opinie: %2$s
 
 PL-097
 EN: Read all reviews on Booking.com
@@ -462,293 +462,305 @@ PL: Przeczytaj wszystkie opinie na Booking.com
 
 PL-098   (przycisk)
 EN: Pause reviews
-PL: Zatrzymaj opinie
+PL: Wstrzymaj opinie
 
 PL-099   (tekst dla czytnika ekranu)
 EN: Review cards: arrow keys move them
 PL: Karty opinii: przesuwaj strzałkami
 
-PL-100   (opis zdjęcia)
+PL-100
+EN: superior-queen-room
+PL: Pokój dwuosobowy Superior
+
+PL-101
+EN: Superior Queen
+PL: Pokój dwuosobowy Superior
+
+PL-102
+EN: Superior Queen Room
+PL: Pokój dwuosobowy Superior
+
+PL-103
+EN: standard-queen-room
+PL: Pokój dwuosobowy Standard
+
+PL-104
+EN: Standard Queen
+PL: Pokój dwuosobowy Standard
+
+PL-105
+EN: Standard Queen Room
+PL: Pokój dwuosobowy Standard
+
+PL-106   (opis zdjęcia)
 EN: Late sun and the shadow of an olive tree on a closed wooden door
 PL: Późne słońce i cień drzewa oliwnego na zamkniętych drewnianych drzwiach
 
-PL-101
+PL-107
 EN: Book direct
 PL: Rezerwacja bezpośrednia
 
-PL-102   (nagłówek)
+PL-108   (nagłówek)
 EN: Same price, straight to us
 PL: Ta sama cena, bezpośrednio u nas
 
-PL-103
+PL-109
 EN: The same price as on Booking.com, with the hosts a message away.
-PL: Ta sama cena co na Booking.com, a gospodarze są na wyciągnięcie wiadomości.
+PL: Ta sama cena co na Booking.com, a gospodarze są zawsze pod ręką: wystarczy napisać.
 
-PL-104
+PL-110
 EN: Stay
-PL: Pobyt
+PL: Noclegi
 
-PL-105
+PL-111
 EN: Discover
 PL: Odkrywaj
 
-PL-106
+PL-112
 EN: Almyrida, Crete
 PL: Almyrida, Kreta
 
-PL-107   (tekst dla czytnika ekranu)
+PL-113
+EN: Villa Eudora licence
+PL: Numer licencji Villa Eudora
+
+PL-114   (tekst dla czytnika ekranu)
 EN: Legal
 PL: Informacje prawne
 
-PL-108
+PL-115
 EN: Privacy
 PL: Prywatność
 
-PL-109
+PL-116
 EN: Terms
 PL: Regulamin
 
-PL-110   (tekst dla czytnika ekranu)
+PL-117   (tekst dla czytnika ekranu)
 EN: Cookie settings
 PL: Ustawienia cookies
 
-PL-111
+PL-118
 EN: We use cookies to understand which pages help guests plan their stay. Analytics and ads stay off until you agree.
-PL: Używamy plików cookies, aby wiedzieć, które strony pomagają gościom zaplanować pobyt. Analityka i reklamy pozostają wyłączone, dopóki Państwo się nie zgodzą.
+PL: Używamy plików cookies, aby wiedzieć, które strony pomagają gościom zaplanować pobyt. Analityka i reklamy pozostają wyłączone, dopóki nie wyrażą Państwo zgody.
 
-PL-112
+PL-119
 EN: cookies
 PL: Polityka cookies
 
-PL-113
+PL-120
 EN: Cookie policy
 PL: Polityka cookies
 
-PL-114
+PL-121
 EN: Analytics
 PL: Analityka
 
-PL-115
+PL-122
 EN: Which pages help guests plan their stay (Google Analytics).
 PL: Które strony pomagają gościom zaplanować pobyt (Google Analytics).
 
-PL-116
+PL-123
 EN: Advertising
 PL: Reklama
 
-PL-117
+PL-124
 EN: Our ads on Facebook and Instagram remember your visit (Meta Pixel).
 PL: Nasze reklamy na Facebooku i Instagramie pamiętają Państwa wizytę (Meta Pixel).
 
-PL-118   (przycisk)
+PL-125   (przycisk)
 EN: Settings
 PL: Ustawienia
 
-PL-119   (przycisk)
+PL-126   (przycisk)
 EN: Save choices
 PL: Zapisz wybór
 
-PL-120   (przycisk)
+PL-127   (przycisk)
 EN: Reject all
 PL: Odrzuć wszystkie
 
-PL-121   (przycisk)
+PL-128   (przycisk)
 EN: Accept all
 PL: Akceptuj wszystkie
 
-PL-122   (mapa lub kalendarz)
-EN: standard-queen-room
-PL: Pokój Standard Queen
-
-PL-123   (mapa lub kalendarz)
+PL-129   (mapa lub kalendarz)
 EN: deluxe-queen-room
-PL: Pokój Deluxe Queen
+PL: Pokój dwuosobowy Deluxe
 
-PL-124   (mapa lub kalendarz)
-EN: superior-queen-room
-PL: Pokój Superior Queen
-
-PL-125   (mapa lub kalendarz)
+PL-130   (mapa lub kalendarz)
 EN: Stay like you live here
 PL: Mieszkaj jak u siebie
 
-PL-126   (mapa lub kalendarz)
+PL-131   (mapa lub kalendarz)
 EN: The court
 PL: Kort
 
-PL-127   (mapa lub kalendarz)
+PL-132   (mapa lub kalendarz)
 EN: Days out
 PL: Wycieczki
 
-PL-128   (mapa lub kalendarz)
+PL-133   (mapa lub kalendarz)
 EN: Nine rooms among olive groves. Your own kitchen, your own terrace, your own slow morning.
 PL: Dziewięć pokoi wśród gajów oliwnych. Własna kuchnia, własny taras, własny spokojny poranek.
 
-PL-129   (mapa lub kalendarz)
+PL-134   (mapa lub kalendarz)
 EN: Room for everyone
 PL: Miejsce dla wszystkich
 
-PL-130   (mapa lub kalendarz)
+PL-135   (mapa lub kalendarz)
 EN: Five bedrooms, one long table
 PL: Pięć sypialni, jeden długi stół
 
-PL-131   (mapa lub kalendarz)
+PL-136   (mapa lub kalendarz)
 EN: 9 rooms · pool · our own court
 PL: 9 pokoi · basen · własny kort
 
-PL-132   (mapa lub kalendarz)
+PL-137   (mapa lub kalendarz)
 EN: Stone terraces among olive groves, with the bay of Almyrida below. The beach and tavernas are 1.2 km on foot.
-PL: Kamienne tarasy wśród gajów oliwnych, a poniżej zatoka Almyrida. Plaża i tawerny są 1,2 km pieszo.
+PL: Kamienne tarasy wśród gajów oliwnych, a poniżej zatoka Almyrida. Do plaży i tawern jest 1,2 km pieszo.
 
-PL-133   (mapa lub kalendarz)
+PL-138   (mapa lub kalendarz)
 EN: See the rooms
 PL: Zobacz pokoje
 
-PL-134   (mapa lub kalendarz)
+PL-139   (mapa lub kalendarz)
 EN: 5 bedrooms · own pool · 4 min from the hotel
 PL: 5 sypialni · własny basen · 4 min od hotelu
 
-PL-135   (mapa lub kalendarz)
+PL-140   (mapa lub kalendarz)
 EN: A whole house for a family or friends, up to 11 guests, with a private pool and a long table outside.
 PL: Cały dom dla rodziny lub przyjaciół, do 11 osób, z prywatnym basenem i długim stołem na zewnątrz.
 
-PL-136   (mapa lub kalendarz)
+PL-141   (mapa lub kalendarz)
 EN: A base for west Crete
-PL: Baza na zachodnią Kretę
+PL: Baza wypadowa na zachodnią Kretę
 
-PL-137   (mapa lub kalendarz)
+PL-142   (mapa lub kalendarz)
 EN: Drive times from the hotel
 PL: Czasy dojazdu z hotelu
 
-PL-138   (mapa lub kalendarz)
+PL-143   (mapa lub kalendarz)
 EN: Point at a place on the map to see the road there.
-PL: Wystarczy wskazać miejsce na mapie, aby zobaczyć drogę.
+PL: Wystarczy najechać kursorem na miejsce na mapie, aby zobaczyć trasę.
 
-PL-139   (mapa lub kalendarz)
+PL-144   (mapa lub kalendarz)
 EN: Tap a place on the map to see the road there.
-PL: Wystarczy dotknąć miejsca na mapie, aby zobaczyć drogę.
+PL: Wystarczy dotknąć miejsca na mapie, aby zobaczyć trasę.
 
-PL-140   (mapa lub kalendarz)
+PL-145   (mapa lub kalendarz)
 EN: In every room
 PL: W każdym pokoju
 
-PL-141   (mapa lub kalendarz)
+PL-146   (mapa lub kalendarz)
 EN: The room
 PL: Pokój
 
-PL-142   (mapa lub kalendarz)
+PL-147   (mapa lub kalendarz)
 EN: View
 PL: Widok
 
-PL-143   (mapa lub kalendarz)
+PL-148   (mapa lub kalendarz)
 EN: Five bedrooms
 PL: Pięć sypialni
 
-PL-144   (mapa lub kalendarz)
+PL-149   (mapa lub kalendarz)
 EN: 41 km · 1 hr by car
 PL: 41 km · 1 godz. samochodem
 
-PL-145   (mapa lub kalendarz)
+PL-150   (mapa lub kalendarz)
 EN: A turquoise cove between steep rocks on the Akrotiri peninsula. Go early: there is little shade.
 PL: Turkusowa zatoczka między stromymi skałami na półwyspie Akrotiri. Warto wyjechać wcześnie: cienia jest niewiele.
 
-PL-146   (mapa lub kalendarz)
+PL-151   (mapa lub kalendarz)
 EN: Chania old harbour
 PL: Stary port w Chanii
 
-PL-147   (mapa lub kalendarz)
+PL-152   (mapa lub kalendarz)
 EN: 23 km · 40 min by car
 PL: 23 km · 40 min samochodem
 
-PL-148   (mapa lub kalendarz)
+PL-153   (mapa lub kalendarz)
 EN: The Venetian harbour, the lighthouse and the lanes of the old town.
 PL: Wenecki port, latarnia morska i uliczki starego miasta.
 
-PL-149   (mapa lub kalendarz)
+PL-154   (mapa lub kalendarz)
 EN: Samaria Gorge
 PL: Wąwóz Samaria
 
-PL-150   (mapa lub kalendarz)
+PL-155   (mapa lub kalendarz)
 EN: 65 km · 1 hr 30 min to Xyloskalo
 PL: 65 km · 1 godz. 30 min do Xyloskalo
 
-PL-151   (mapa lub kalendarz)
+PL-156   (mapa lub kalendarz)
 EN: A full day on foot, about 16 km from Xyloskalo down to the Libyan Sea. Usually open from May to October.
 PL: Cały dzień pieszo, około 16 km z Xyloskalo w dół do Morza Libijskiego. Zwykle otwarty od maja do października.
 
-PL-152   (mapa lub kalendarz)
+PL-157   (mapa lub kalendarz)
 EN: Lake Kournas
 PL: Jezioro Kournas
 
-PL-153   (mapa lub kalendarz)
+PL-158   (mapa lub kalendarz)
 EN: 29 km · 40 min by car
 PL: 29 km · 40 min samochodem
 
-PL-154   (mapa lub kalendarz)
+PL-159   (mapa lub kalendarz)
 EN: The only freshwater lake on Crete, with pedal boats and tavernas on the shore.
 PL: Jedyne słodkowodne jezioro na Krecie, z rowerami wodnymi i tawernami na brzegu.
 
-PL-155   (mapa lub kalendarz)
+PL-160   (mapa lub kalendarz)
 EN: Rethymno old town
 PL: Stare miasto w Rethymnie
 
-PL-156   (mapa lub kalendarz)
+PL-161   (mapa lub kalendarz)
 EN: 46 km · 55 min by car
 PL: 46 km · 55 min samochodem
 
-PL-157   (mapa lub kalendarz)
+PL-162   (mapa lub kalendarz)
 EN: A Venetian fortress, old town lanes and a long town beach.
 PL: Wenecka twierdza, uliczki starego miasta i długa miejska plaża.
 
-PL-158   (mapa lub kalendarz)
+PL-163   (mapa lub kalendarz)
 EN: 68 km · 1 hr 20 min by car
 PL: 68 km · 1 godz. 20 min samochodem
 
-PL-159   (mapa lub kalendarz)
+PL-164   (mapa lub kalendarz)
 EN: A 16th-century monastery at the heart of Cretan history.
-PL: Klasztor z XVI wieku, w samym sercu historii Krety.
+PL: Klasztor z XVI wieku, ważne miejsce w historii Krety.
 
-PL-160   (mapa lub kalendarz)
+PL-165   (mapa lub kalendarz)
 EN: 1.2 km on foot
 PL: 1,2 km pieszo
 
-PL-161   (mapa lub kalendarz)
+PL-166   (mapa lub kalendarz)
 EN: Deluxe Queen Room
-PL: Pokój Deluxe Queen
+PL: Pokój dwuosobowy Deluxe
 
-PL-162   (mapa lub kalendarz)
-EN: Standard Queen Room
-PL: Pokój Standard Queen
+PL-167   (mapa lub kalendarz)
+EN: Deluxe Queen
+PL: Pokój dwuosobowy Deluxe
 
-PL-163   (mapa lub kalendarz)
-EN: Superior Queen Room
-PL: Pokój Superior Queen
-
-PL-164   (mapa lub kalendarz)
-EN: Villa Eudora licence
-PL: Licencja Villa Eudora
-
-PL-165   (mapa lub kalendarz)
+PL-168   (mapa lub kalendarz)
 EN: to Xyloskalo
 PL: do Xyloskalo
 
-PL-166   (mapa lub kalendarz)
+PL-169   (mapa lub kalendarz)
 EN: by car
 PL: samochodem
 
-PL-167   (liczba mnoga; mapa lub kalendarz)
+PL-170   (liczba mnoga; mapa lub kalendarz)
 EN: Room | Rooms
 PL: Pokój | Pokoje | Pokoi
 
-PL-168   (mapa lub kalendarz)
+PL-171   (mapa lub kalendarz)
 EN: Select
 PL: Wybierz
 
-PL-169   (mapa lub kalendarz)
+PL-172   (mapa lub kalendarz)
 EN: Day
 PL: Dzień
 
-PL-170   (mapa lub kalendarz)
+PL-173   (mapa lub kalendarz)
 EN: Day trip
 PL: Wycieczka jednodniowa
 
@@ -757,231 +769,231 @@ PL: Wycieczka jednodniowa
 STRONA /pl/pokoje/
 ========================================================================
 
-PL-171   (Google)
+PL-174   (Google)
 EN: Nine rooms in three kinds, each with its own kitchen and terrace, among olive groves above Almyrida bay. The same price as on Booking.com.
 PL: Dziewięć pokoi w trzech kategoriach, każdy z własną kuchnią i tarasem, wśród gajów oliwnych nad zatoką Almyrida. Ta sama cena co na Booking.com.
 
-PL-172   (tekst dla czytnika ekranu)
+PL-175   (tekst dla czytnika ekranu)
 EN: Breadcrumb
 PL: Ścieżka nawigacji
 
-PL-173
+PL-176
 EN: home
 PL: Strona główna
 
-PL-174
+PL-177
 EN: Home
 PL: Strona główna
 
-PL-175   (nagłówek)
+PL-178   (nagłówek)
 EN: Nine rooms, three kinds
 PL: Dziewięć pokoi, trzy kategorie
 
-PL-176
+PL-179
 EN: Every room has its own kitchen and terrace and sleeps two. Choose by size and view; the price is the same as on Booking.com.
 PL: Każdy pokój ma własną kuchnię i taras i jest przeznaczony dla dwóch osób. Wybór zależy od wielkości i widoku; cena jest taka sama jak na Booking.com.
 
-PL-177   (opis zdjęcia)
+PL-180   (opis zdjęcia)
 EN: A queen bed with fresh linen
-PL: Łóżko queen size ze świeżą pościelą
+PL: Duże łóżko podwójne ze świeżą pościelą
 
-PL-178
+PL-181
 EN: Room %s
 PL: Pokój %s
 
-PL-179
+PL-182
 EN: A compact room with a queen bed, a kitchenette for your morning coffee and a terrace for the evening.
-PL: Kompaktowy pokój z łóżkiem queen size, aneksem kuchennym na poranną kawę i tarasem na wieczór.
+PL: Kompaktowy pokój z dużym łóżkiem podwójnym, aneksem kuchennym na poranną kawę i tarasem na wieczór.
 
-PL-180
+PL-183
 EN: Size
-PL: Wielkość
+PL: Powierzchnia
 
-PL-181
+PL-184
 EN: about 20 m²
 PL: około 20 m²
 
-PL-182
+PL-185
 EN: Bed
 PL: Łóżko
 
-PL-183
+PL-186
 EN: Queen
-PL: Queen size
+PL: Duże łóżko podwójne
 
-PL-184
+PL-187
 EN: Kitchen
 PL: Kuchnia
 
-PL-185
+PL-188
 EN: The kitchen
 PL: Kuchnia
 
-PL-186
+PL-189
 EN: Kitchenette
 PL: Aneks kuchenny
 
-PL-187
+PL-190
 EN: Outside
 PL: Na zewnątrz
 
-PL-188
+PL-191
 EN: Terrace, [view]
 PL: Taras, [view]
 
-PL-189
+PL-192
 EN: from €%s a night
 PL: od %s € za noc
 
-PL-190   (przycisk)
+PL-193   (przycisk)
 EN: View room
 PL: Zobacz pokój
 
-PL-191   (opis zdjęcia)
+PL-194   (opis zdjęcia)
 EN: A bedroom with a door to the terrace
 PL: Sypialnia z drzwiami na taras
 
-PL-192
+PL-195
 EN: More room to spread out: 32 m² with a view over the pool, a full kitchen and a terrace.
 PL: Więcej przestrzeni: 32 m² z widokiem na basen, w pełni wyposażoną kuchnią i tarasem.
 
-PL-193
+PL-196
 EN: Terrace, pool view
 PL: Taras, widok na basen
 
-PL-194
+PL-197
 EN: Our rooms with a sea view: a terrace looking over the olive groves to the bay of Almyrida.
-PL: Nasze pokoje z widokiem na morze: taras z widokiem na gaje oliwne i zatokę Almyrida.
+PL: Nasze pokoje z widokiem na morze: z tarasu widać gaje oliwne i zatokę Almyrida.
 
-PL-195
+PL-198
 EN: Terrace, sea view
 PL: Taras, widok na morze
 
-PL-196
+PL-199
 EN: Your own kitchen or kitchenette
 PL: Własna kuchnia lub aneks kuchenny
 
-PL-197
+PL-200
 EN: A private terrace
 PL: Prywatny taras
 
-PL-198
+PL-201
 EN: Private terrace
 PL: Prywatny taras
 
-PL-199
+PL-202
 EN: Queen bed for two
-PL: Łóżko queen size dla dwojga
+PL: Duże łóżko podwójne dla dwojga
 
-PL-200
+PL-203
 EN: Pool and sun terrace
 PL: Basen i taras słoneczny
 
-PL-201
+PL-204
 EN: Free tennis court, lit in the evening
 PL: Bezpłatny kort tenisowy, wieczorem oświetlony
 
-PL-202
+PL-205
 EN: Rackets and balls to borrow
 PL: Rakiety i piłki do wypożyczenia
 
-PL-203   (nagłówek)
+PL-206   (nagłówek)
 EN: Travelling as a family or a group?
 PL: Podróż z rodziną lub w grupie?
 
-PL-204
+PL-207
 EN: Take the whole villa: five bedrooms, its own pool and a long table on the terrace, four minutes from the hotel. Villa guests use our court and pool too.
-PL: Cała willa do dyspozycji: pięć sypialni, własny basen i długi stół na tarasie, cztery minuty od hotelu. Goście willi korzystają też z naszego kortu i basenu.
+PL: Cała willa do dyspozycji: pięć sypialni, własny basen i długi stół na tarasie, cztery minuty jazdy od hotelu. Goście willi korzystają też z naszego kortu i basenu.
 
-PL-205
+PL-208
 EN: Bedrooms
 PL: Sypialnie
 
-PL-206
+PL-209
 EN: To the hotel
 PL: Do hotelu
 
-PL-207
+PL-210
 EN: The private pool at dusk
 PL: Prywatny basen o zmierzchu
 
-PL-208
+PL-211
 EN: Private pool at dusk
 PL: Prywatny basen o zmierzchu
 
-PL-209   (nagłówek)
+PL-212   (nagłówek)
 EN: Good to know
 PL: Warto wiedzieć
 
-PL-210
+PL-213
 EN: All questions and house rules
-PL: Wszystkie pytania i zasady
+PL: Wszystkie pytania i zasady pobytu
 
-PL-211
+PL-214
 EN: Check-in from 14:00, check-out by 11:00.
 PL: Zameldowanie od 14:00, wymeldowanie do 11:00.
 
-PL-212
+PL-215
 EN: Check-in from %1$s, check-out by %2$s.
 PL: Zameldowanie od %1$s, wymeldowanie do %2$s.
 
-PL-213
+PL-216
 EN: Breakfast basket
 PL: Kosz śniadaniowy
 
-PL-214
+PL-217
 EN: €15
 PL: 15 €
 
-PL-215
+PL-218
 EN: For two, from our partner bakery. Order the day before.
-PL: Dla dwojga, z zaprzyjaźnionej piekarni. Zamówienie dzień wcześniej.
+PL: Dla dwojga, z zaprzyjaźnionej piekarni. Zamówienia przyjmujemy dzień wcześniej.
 
-PL-216
+PL-219
 EN: Children
 PL: Dzieci
 
-PL-217
+PL-220
 EN: Our rooms suit guests aged 12 and over. Families with younger children are welcome at the villa.
-PL: Nasze pokoje są odpowiednie dla gości od 12 lat. Rodziny z młodszymi dziećmi zapraszamy do willi.
+PL: Nasze pokoje polecamy gościom od 12 lat. Rodzinom z młodszymi dziećmi polecamy willę.
 
-PL-218
+PL-221
 EN: Pets
 PL: Zwierzęta
 
-PL-219
+PL-222
 EN: Pets are welcome. [Conditions and fee to confirm.]
 PL: Zwierzęta są mile widziane. [Conditions and fee to confirm.]
 
-PL-220
+PL-223
 EN: Arriving late
 PL: Późny przyjazd
 
-PL-221
+PL-224
 EN: [Self check-in with a key box, or the hosts wait up for you.] Write to us on WhatsApp on the way.
-PL: [Self check-in with a key box, or the hosts wait up for you.] Prosimy napisać do nas na WhatsApp w drodze.
+PL: [Self check-in with a key box, or the hosts wait up for you.] Prosimy napisać do nas na WhatsApp, gdy będą Państwo w drodze.
 
-PL-222
+PL-225
 EN: Travelling alone
 PL: Podróż w pojedynkę
 
-PL-223
+PL-226
 EN: Every room works for one: [a price for one guest]. The hosts are on site every day.
-PL: Każdy pokój sprawdzi się też dla jednej osoby: [a price for one guest]. Gospodarze są na miejscu codziennie.
+PL: Każdy pokój można zarezerwować także dla jednej osoby: [a price for one guest]. Gospodarze są na miejscu codziennie.
 
-PL-224   (mapa lub kalendarz)
+PL-227   (mapa lub kalendarz)
 EN: The pool
 PL: Basen
 
-PL-225   (mapa lub kalendarz)
+PL-228   (mapa lub kalendarz)
 EN: Pool
 PL: Basen
 
-PL-226   (mapa lub kalendarz)
+PL-229   (mapa lub kalendarz)
 EN: Terrace
 PL: Taras
 
-PL-227   (mapa lub kalendarz)
+PL-230   (mapa lub kalendarz)
 EN: Check-in
 PL: Zameldowanie
 
@@ -990,223 +1002,227 @@ PL: Zameldowanie
 STRONA /pl/pokoje/standard-queen-room/
 ========================================================================
 
-PL-228   (Google)
+PL-231   (Google)
 EN: A compact room for two with a queen bed, a kitchenette and a private terrace, a short walk from the pool and the court.
-PL: Kompaktowy pokój dla dwojga z łóżkiem queen size, aneksem kuchennym i prywatnym tarasem, kilka kroków od basenu i kortu.
+PL: Kompaktowy pokój dla dwojga z dużym łóżkiem podwójnym, aneksem kuchennym i prywatnym tarasem, kilka kroków od basenu i kortu.
 
-PL-229
+PL-232
 EN: Queen room · for two
-PL: Pokój dwuosobowy · dla dwojga
+PL: Pokój dwuosobowy · kompaktowy
 
-PL-230
+PL-233
 EN: about 20 m² · queen bed · kitchenette · terrace
-PL: około 20 m² · łóżko queen size · aneks kuchenny · taras
+PL: około 20 m² · duże łóżko podwójne · aneks kuchenny · taras
 
-PL-231
+PL-234
 EN: Scroll to see the room
 PL: Przewiń, aby zobaczyć pokój
 
-PL-232
+PL-235
 EN: Bedroom
 PL: Sypialnia
 
-PL-233   (opis zdjęcia)
+PL-236   (opis zdjęcia)
 EN: Crisp white linen on the bed
 PL: Świeża biała pościel na łóżku
 
-PL-234
+PL-237
 EN: Fresh linen
 PL: Świeża pościel
 
-PL-235   (opis zdjęcia)
+PL-238   (opis zdjęcia)
 EN: A bright room with a sofa, a coffee table and the bed by the wall
 PL: Jasny pokój z sofą, stolikiem kawowym i łóżkiem przy ścianie
 
-PL-236
+PL-239
 EN: The whole room
 PL: Cały pokój
 
-PL-237   (opis zdjęcia)
+PL-240   (opis zdjęcia)
 EN: Two guests at a table on a shaded terrace above the olive groves
 PL: Dwoje gości przy stole na zacienionym tarasie nad gajami oliwnymi
 
-PL-238   (opis zdjęcia)
+PL-241   (opis zdjęcia)
 EN: The kitchenette of a Standard Room with a kettle and a microwave
 PL: Aneks kuchenny pokoju Standard z czajnikiem i mikrofalówką
 
-PL-239   (opis zdjęcia)
+PL-242   (opis zdjęcia)
 EN: The shower of a Standard Room
 PL: Prysznic w pokoju Standard
 
-PL-240
+PL-243
 EN: Bathroom with a shower
 PL: Łazienka z prysznicem
 
-PL-241   (nagłówek)
+PL-244   (nagłówek)
 EN: Room details
 PL: Szczegóły pokoju
 
-PL-242
-EN: A compact room for two with a queen bed, a kitchenette for your morning coffee and a terrace for the evening. Bright, simple and quiet, a short walk from the pool and the court.
-PL: Kompaktowy pokój dla dwojga z łóżkiem queen size, aneksem kuchennym na poranną kawę i tarasem na wieczór. Jasny, prosty i cichy, kilka kroków od basenu i kortu.
-
-PL-243   (nagłówek)
-EN: Key facts
-PL: Najważniejsze
-
-PL-244
-EN: Room size
-PL: Wielkość pokoju
-
 PL-245
-EN: 2 · recommended 12+
-PL: 2 · zalecane od 12 lat
+EN: A compact room for two with a queen bed, a kitchenette for your morning coffee and a terrace for the evening. Bright, simple and quiet, a short walk from the pool and the court.
+PL: Kompaktowy pokój dla dwojga z dużym łóżkiem podwójnym, aneksem kuchennym na poranną kawę i tarasem na wieczór. Jasny, prosty i cichy, kilka kroków od basenu i kortu.
 
-PL-246
-EN: Queen, [160 × 200 cm]
-PL: Queen size, [160 × 200 cm]
+PL-246   (nagłówek)
+EN: Key facts
+PL: Najważniejsze informacje
 
 PL-247
+EN: Room size
+PL: Powierzchnia pokoju
+
+PL-248
+EN: 2 · recommended 12+
+PL: 2 osoby · polecamy od 12 lat
+
+PL-249
+EN: Queen, [160 × 200 cm]
+PL: Duże łóżko podwójne, [160 × 200 cm]
+
+PL-250
 EN: Kitchenette: electric hob, minibar, microwave, kettle, dishes for two
 PL: Aneks kuchenny: płyta elektryczna, minibar, mikrofalówka, czajnik, naczynia dla dwojga
 
-PL-248   (przycisk)
+PL-251   (przycisk)
 EN: All details · %d
 PL: Wszystkie szczegóły · %d
 
-PL-249   (nagłówek)
+PL-252   (nagłówek)
 EN: All details
 PL: Wszystkie szczegóły
 
-PL-250
+PL-253
 EN: Also in the room
 PL: W pokoju także
 
-PL-251
+PL-254
 EN: Sofa, armchair, flat-screen TV, iron
 PL: Sofa, fotel, telewizor z płaskim ekranem, żelazko
 
-PL-252
+PL-255
 EN: Bathroom
 PL: Łazienka
 
-PL-253
+PL-256
 EN: Shower, hair dryer
 PL: Prysznic, suszarka do włosów
 
-PL-254
+PL-257
 EN: Air conditioning
 PL: Klimatyzacja
 
-PL-255
+PL-258
 EN: Yes
 PL: Tak
 
-PL-256
+PL-259
 EN: Free
 PL: Bezpłatnie
 
-PL-257
+PL-260
 EN: Linen and towels
 PL: Pościel i ręczniki
 
-PL-258
+PL-261
 EN: Welcome, [conditions]
 PL: Mile widziane, [conditions]
 
-PL-259
+PL-262
 EN: From 14:00
 PL: Od 14:00
 
-PL-260
+PL-263
+EN: From %s
+PL: Od %s
+
+PL-264
 EN: Check-out
 PL: Wymeldowanie
 
-PL-261
+PL-265
 EN: By 11:00
 PL: Do 11:00
 
-PL-262
+PL-266
 EN: €15 for two, order the day before
 PL: 15 € dla dwojga, zamówienie dzień wcześniej
 
-PL-263
+PL-267
 EN: Tennis court
 PL: Kort tenisowy
 
-PL-264
+PL-268
 EN: Free, lit in the evening, rackets to borrow
 PL: Bezpłatnie, wieczorem oświetlony, rakiety do wypożyczenia
 
-PL-265
+PL-269
 EN: Free, [hours]
 PL: Bezpłatnie, [hours]
 
-PL-266   (opis zdjęcia)
+PL-270   (opis zdjęcia)
 EN: Relief map of Apokoronas: the hotel above Almyrida bay, Chania and the airport to the north-west
-PL: Mapa reliefowa Apokoronas: hotel nad zatoką Almyrida, Chania i lotnisko na północnym zachodzie
+PL: Mapa reliefowa regionu Apokoronas: hotel nad zatoką Almyrida, Chania i lotnisko na północnym zachodzie
 
-PL-267
+PL-271
 EN: Almyrida beach · 1.2 km
 PL: Plaża Almyrida · 1,2 km
 
-PL-268
+PL-272
 EN: Almyrida beach
 PL: Plaża Almyrida
 
-PL-269
+PL-273
 EN: Chania airport · [… min]
 PL: Lotnisko Chania · [… min]
 
-PL-270
+PL-274
 EN: Chania airport
 PL: Lotnisko Chania
 
-PL-271
+PL-275
 EN: Georgioupoli beach · [… min]
 PL: Plaża Georgioupoli · [… min]
 
-PL-272
+PL-276
 EN: Georgioupoli beach
 PL: Plaża Georgioupoli
 
-PL-273
+PL-277
 EN: Location
-PL: Położenie
+PL: Lokalizacja
 
-PL-274
+PL-278
 EN: Above the bay of Almyrida in Apokoronas, between Chania and Rethymno.
 PL: Nad zatoką Almyrida w regionie Apokoronas, między Chanią a Rethymnem.
 
-PL-275
+PL-279
 EN: Chania old town
 PL: Stare miasto w Chanii
 
-PL-276
+PL-280
 EN: Open in Google Maps
 PL: Otwórz w Mapach Google
 
-PL-277   (nagłówek)
+PL-281   (nagłówek)
 EN: Other ways to stay
 PL: Inne noclegi
 
-PL-278
+PL-282
 EN: All rooms and the villa
 PL: Wszystkie pokoje i willa
 
-PL-279
+PL-283
 EN: From €%s a night
 PL: Od %s € za noc
 
-PL-280   (mapa lub kalendarz)
+PL-284   (mapa lub kalendarz)
 EN: Bedroom 1
 PL: Sypialnia 1
 
-PL-281   (mapa lub kalendarz)
+PL-285   (mapa lub kalendarz)
 EN: Bedroom 2
 PL: Sypialnia 2
 
-PL-282   (mapa lub kalendarz)
+PL-286   (mapa lub kalendarz)
 EN: Shower
 PL: Prysznic
 
@@ -1215,67 +1231,67 @@ PL: Prysznic
 STRONA /pl/pokoje/deluxe-queen-room/
 ========================================================================
 
-PL-283   (Google)
+PL-287   (Google)
 EN: 32 m² for two: a queen bed, a sitting corner, a full kitchen and a terrace looking over the pool, in Almyrida, Crete.
-PL: 32 m² dla dwojga: łóżko queen size, kącik wypoczynkowy, w pełni wyposażona kuchnia i taras z widokiem na basen, w Almyridzie na Krecie.
+PL: 32 m² dla dwojga: duże łóżko podwójne, kącik wypoczynkowy, w pełni wyposażona kuchnia i taras z widokiem na basen, w Almyridzie na Krecie.
 
-PL-284
+PL-288
 EN: Queen room · pool view
 PL: Pokój dwuosobowy · widok na basen
 
-PL-285
+PL-289
 EN: 32 m² · queen bed · kitchen · sitting corner · terrace
-PL: 32 m² · łóżko queen size · kuchnia · kącik wypoczynkowy · taras
+PL: 32 m² · duże łóżko podwójne · kuchnia · kącik wypoczynkowy · taras
 
-PL-286
+PL-290
 EN: Bedroom and sitting corner
 PL: Sypialnia i kącik wypoczynkowy
 
-PL-287   (opis zdjęcia)
+PL-291   (opis zdjęcia)
 EN: Two guests with coffee at a table on the terrace, the hills behind
 PL: Dwoje gości z kawą przy stole na tarasie, w tle wzgórza
 
-PL-288
+PL-292
 EN: Coffee on the terrace
 PL: Kawa na tarasie
 
-PL-289   (opis zdjęcia)
+PL-293   (opis zdjęcia)
 EN: Two guests reading on the sofa under a lamp
 PL: Dwoje gości czyta na sofie pod lampą
 
-PL-290
+PL-294
 EN: Sitting corner
 PL: Kącik wypoczynkowy
 
-PL-291
+PL-295
 EN: The pool, steps from your terrace
 PL: Basen kilka kroków od tarasu
 
-PL-292   (opis zdjęcia)
+PL-296   (opis zdjęcia)
 EN: The kitchen of a Deluxe Room along the wall, the terrace door beside it
-PL: Kuchnia w pokoju Deluxe wzdłuż ściany, obok drzwi na taras
+PL: Kuchnia w pokoju Deluxe, obok drzwi na taras
 
-PL-293
+PL-297
 EN: More room to spread out: 32 m² with a queen bed, a sitting corner with a sofa, a full kitchen and a terrace looking over the pool. Made for long stays and slow mornings.
-PL: Więcej przestrzeni: 32 m² z łóżkiem queen size, kącikiem wypoczynkowym z sofą, w pełni wyposażoną kuchnią i tarasem z widokiem na basen. Stworzony na długie pobyty i spokojne poranki.
+PL: Więcej przestrzeni: 32 m² z dużym łóżkiem podwójnym, kącikiem wypoczynkowym z sofą, w pełni wyposażoną kuchnią i tarasem z widokiem na basen. Stworzony z myślą o długich pobytach i spokojnych porankach.
 
-PL-294
+PL-298
 EN: Full kitchen: [hob, fridge, kettle, coffee maker]
 PL: W pełni wyposażona kuchnia: [hob, fridge, kettle, coffee maker]
 
-PL-295
+PL-299
 EN: Dining area, wardrobe
 PL: Kącik jadalny, szafa
 
-PL-296
+PL-300
 EN: Sofa and coffee table
 PL: Sofa i stolik kawowy
 
-PL-297
+PL-301
 EN: Bath and shower, hair dryer, bathrobes, toiletries
 PL: Wanna i prysznic, suszarka do włosów, szlafroki, kosmetyki
 
-PL-298   (mapa lub kalendarz)
+PL-302   (mapa lub kalendarz)
 EN: Dining area
 PL: Kącik jadalny
 
@@ -1284,71 +1300,71 @@ PL: Kącik jadalny
 STRONA /pl/pokoje/superior-queen-room/
 ========================================================================
 
-PL-299   (Google)
+PL-303   (Google)
 EN: A room for two with a queen bed, a kitchen and a terrace looking over the olive groves to the bay of Almyrida, Crete.
-PL: Pokój dla dwojga z łóżkiem queen size, kuchnią i tarasem z widokiem na gaje oliwne i zatokę Almyrida na Krecie.
+PL: Pokój dla dwojga z dużym łóżkiem podwójnym, kuchnią i tarasem z widokiem na gaje oliwne i zatokę Almyrida na Krecie.
 
-PL-300
+PL-304
 EN: Queen room · sea view
 PL: Pokój dwuosobowy · widok na morze
 
-PL-301
+PL-305
 EN: 36 m² · queen bed · kitchen · terrace with a sea view
-PL: 36 m² · łóżko queen size · kuchnia · taras z widokiem na morze
+PL: 36 m² · duże łóżko podwójne · kuchnia · taras z widokiem na morze
 
-PL-302
+PL-306
 EN: Terrace · sea view
 PL: Taras · widok na morze
 
-PL-303   (opis zdjęcia)
+PL-307   (opis zdjęcia)
 EN: Guests on a Superior Room terrace looking over the bay
 PL: Goście na tarasie pokoju Superior z widokiem na zatokę
 
-PL-304
+PL-308
 EN: Golden hour on the terrace
 PL: Złota godzina na tarasie
 
-PL-305   (opis zdjęcia)
+PL-309   (opis zdjęcia)
 EN: Two guests having coffee on the terrace with the bay behind them
 PL: Dwoje gości przy kawie na tarasie, w tle zatoka
 
-PL-306
+PL-310
 EN: Coffee with a view of the bay
 PL: Kawa z widokiem na zatokę
 
-PL-307   (opis zdjęcia)
+PL-311   (opis zdjęcia)
 EN: A guest on the bed in a bright room
 PL: Gość na łóżku w jasnym pokoju
 
-PL-308
+PL-312
 EN: Evening on the terrace
 PL: Wieczór na tarasie
 
-PL-309   (opis zdjęcia)
+PL-313   (opis zdjęcia)
 EN: The kitchen of a Superior Room with the dining table
 PL: Kuchnia w pokoju Superior ze stołem jadalnym
 
-PL-310   (opis zdjęcia)
+PL-314   (opis zdjęcia)
 EN: The bathroom of a Superior Room with a walk-in shower
 PL: Łazienka w pokoju Superior z prysznicem typu walk-in
 
-PL-311
+PL-315
 EN: Our rooms with a view of the sea. The terrace looks over the olive groves to the bay of Almyrida, with a table for two for morning coffee and an evening glass of wine. Inside: a queen bed and a kitchen.
-PL: Nasze pokoje z widokiem na morze. Z tarasu widać gaje oliwne i zatokę Almyrida; jest tu stolik dla dwojga na poranną kawę i wieczorny kieliszek wina. W środku: łóżko queen size i kuchnia.
+PL: Nasze pokoje z widokiem na morze. Z tarasu widać gaje oliwne i zatokę Almyrida; jest tu stolik dla dwojga na poranną kawę i wieczorny kieliszek wina. W środku: duże łóżko podwójne i kuchnia.
 
-PL-312
+PL-316
 EN: Sea view over the bay
 PL: Widok na morze i zatokę
 
-PL-313
+PL-317
 EN: Kitchen: [hob, fridge, kettle]
 PL: Kuchnia: [hob, fridge, kettle]
 
-PL-314
+PL-318
 EN: Private terrace with a table for two
 PL: Prywatny taras ze stolikiem dla dwojga
 
-PL-315   (mapa lub kalendarz)
+PL-319   (mapa lub kalendarz)
 EN: Bedroom 4
 PL: Sypialnia 4
 
@@ -1357,440 +1373,440 @@ PL: Sypialnia 4
 STRONA /pl/willa-eudora/
 ========================================================================
 
-PL-316   (tytuł strony)
+PL-320   (tytuł strony)
 EN: Villa Eudora · Almyrida, Crete
 PL: Villa Eudora · Almyrida, Kreta
 
-PL-317   (Google)
+PL-321   (Google)
 EN: Villa Eudora in Almyrida, Crete: five bedrooms for up to 11 guests, a private pool and a long table on the terrace, about 250 m from the sea.
 PL: Villa Eudora w Almyridzie na Krecie: pięć sypialni dla maksymalnie 11 osób, prywatny basen i długi stół na tarasie, około 250 m od morza.
 
-PL-318   (tekst dla czytnika ekranu)
+PL-322   (tekst dla czytnika ekranu)
 EN: Villa Eudora, home
 PL: Villa Eudora, strona główna
 
-PL-319
+PL-323
 EN: Villa · Almyrida
 PL: Willa · Almyrida
 
-PL-320
+PL-324
 EN: 5 bedrooms · up to 11 guests · private pool · 256 m²
 PL: 5 sypialni · do 11 osób · prywatny basen · 256 m²
 
-PL-321
+PL-325
 EN: Scroll to see the house
 PL: Przewiń, aby zobaczyć dom
 
-PL-322   (opis zdjęcia)
+PL-326   (opis zdjęcia)
 EN: A long table set on the villa terrace above the bay
 PL: Nakryty długi stół na tarasie willi nad zatoką
 
-PL-323
+PL-327
 EN: The long table on the terrace
 PL: Długi stół na tarasie
 
-PL-324
+PL-328
 EN: Terrace above the bay
 PL: Taras nad zatoką
 
-PL-325   (opis zdjęcia)
+PL-329   (opis zdjęcia)
 EN: Four friends with wine on the villa terrace, the bay behind
 PL: Czworo przyjaciół z winem na tarasie willi, w tle zatoka
 
-PL-326
+PL-330
 EN: Friends on the terrace
 PL: Przyjaciele na tarasie
 
-PL-327   (opis zdjęcia)
+PL-331   (opis zdjęcia)
 EN: A long table at the villa at dusk
 PL: Długi stół przy willi o zmierzchu
 
-PL-328
+PL-332
 EN: Evenings with friends
 PL: Wieczory z przyjaciółmi
 
-PL-329   (opis zdjęcia)
+PL-333   (opis zdjęcia)
 EN: Friends at dinner on the terrace with the bay behind
 PL: Przyjaciele przy kolacji na tarasie, w tle zatoka
 
-PL-330
+PL-334
 EN: Dinner at sunset
 PL: Kolacja o zachodzie słońca
 
-PL-331   (opis zdjęcia)
+PL-335   (opis zdjęcia)
 EN: A bottle of Cretan red and a glass on the dinner table
 PL: Butelka kreteńskiego czerwonego wina i kieliszek na nakrytym stole
 
-PL-332
+PL-336
 EN: The table is set
 PL: Stół nakryty
 
-PL-333   (nagłówek)
+PL-337   (nagłówek)
 EN: The house
 PL: Dom
 
-PL-334
+PL-338
 EN: A stone villa on the hill above Almyrida, made for a family or friends travelling together. Five bedrooms, a private pool and a long terrace with a table that seats everyone, looking over the bay. The sea is about 250 m away, and our hotel’s court and pool are a four-minute drive.
 PL: Kamienna willa na wzgórzu nad Almyridą, stworzona dla rodziny lub przyjaciół podróżujących razem. Pięć sypialni, prywatny basen i długi taras ze stołem, przy którym zmieszczą się wszyscy, z widokiem na zatokę. Do morza jest około 250 m, a do kortu i basenu naszego hotelu cztery minuty samochodem.
 
-PL-335
+PL-339
 EN: House size
-PL: Wielkość domu
+PL: Powierzchnia domu
 
-PL-336
+PL-340
 EN: Up to 11, any age
 PL: Do 11 osób, w każdym wieku
 
-PL-337
+PL-341
 EN: Over the bay
 PL: Widok na zatokę
 
-PL-338
+PL-342
 EN: Full kitchen: hob, oven, dishwasher, microwave
 PL: W pełni wyposażona kuchnia: płyta grzewcza, piekarnik, zmywarka, mikrofalówka
 
-PL-339
+PL-343
 EN: Terrace with a table for [12]
-PL: Taras ze stołem dla [12]
+PL: Taras ze stołem dla [12] osób
 
-PL-340
+PL-344
 EN: Bathrooms
 PL: Łazienki
 
-PL-341
+PL-345
 EN: 6: one with every bedroom, plus a guest WC
 PL: 6: po jednej przy każdej sypialni i toaleta dla gości
 
-PL-342
+PL-346
 EN: Beds
 PL: Łóżka
 
-PL-343
+PL-347
 EN: Private, 38 m²
 PL: Prywatny, 38 m²
 
-PL-344
+PL-348
 EN: Sea
 PL: Morze
 
-PL-345
+PL-349
 EN: About 250 m
 PL: Około 250 m
 
-PL-346
+PL-350
 EN: In every bedroom
 PL: W każdej sypialni
 
-PL-347
+PL-351
 EN: On site, for one car
 PL: Na terenie posesji, na jedno auto
 
-PL-348
+PL-352
 EN: On request, no extra charge
 PL: Na życzenie, bez dopłaty
 
-PL-349
+PL-353
 EN: Hotel court and pool
 PL: Kort i basen hotelu
 
-PL-350
+PL-354
 EN: Free, 4 min by car
 PL: Bezpłatnie, 4 min samochodem
 
-PL-351
+PL-355
 EN: Minimum stay
-PL: Minimalny pobyt
+PL: Minimalna długość pobytu
 
-PL-352
+PL-356
 EN: Linen and cleaning
 PL: Pościel i sprzątanie
 
-PL-353
+PL-357
 EN: Included: cleaning and fresh towels twice a week, bed linen once a week
-PL: W cenie: sprzątanie i świeże ręczniki dwa razy w tygodniu, pościel raz w tygodniu
+PL: W cenie: sprzątanie i świeże ręczniki dwa razy w tygodniu, wymiana pościeli raz w tygodniu
 
-PL-354
+PL-358
 EN: Gatherings
 PL: Przyjęcia
 
-PL-355
+PL-359
 EN: Welcome, see below
 PL: Mile widziane, szczegóły niżej
 
-PL-356
+PL-360
 EN: Room for up to 11 guests. Every bedroom has its own bathroom; three open onto a balcony with views of the sea and the mountains.
 PL: Miejsce dla maksymalnie 11 gości. Każda sypialnia ma własną łazienkę, a z trzech wychodzi się na balkon z widokiem na morze i góry.
 
-PL-357
+PL-361
 EN: [King bed] · Own bathroom · Door to the terrace
 PL: [King bed] · Własna łazienka · Wyjście na taras
 
-PL-358
+PL-362
 EN: [King bed] · Own bathroom · [Sea-view balcony]
 PL: [King bed] · Własna łazienka · [Sea-view balcony]
 
-PL-359   (nagłówek)
+PL-363   (nagłówek)
 EN: Bedroom 3
 PL: Sypialnia 3
 
-PL-360
+PL-364
 EN: [Double bed] · Own bathroom · [Sea-view balcony]
 PL: [Double bed] · Własna łazienka · [Sea-view balcony]
 
-PL-361
+PL-365
 EN: [Two singles] · Own bathroom · [Sea-view balcony]
 PL: [Two singles] · Własna łazienka · [Sea-view balcony]
 
-PL-362
+PL-366
 EN: [Two singles] · Own bathroom
 PL: [Two singles] · Własna łazienka
 
-PL-363   (nagłówek)
+PL-367   (nagłówek)
 EN: Bedroom 5
 PL: Sypialnia 5
 
-PL-364   (tekst dla czytnika ekranu)
+PL-368   (tekst dla czytnika ekranu)
 EN: Drawing of the villa: ground floor, upper floor and the garden with the pool
 PL: Rysunek willi: parter, piętro i ogród z basenem
 
-PL-365
+PL-369
 EN: Floor by floor
 PL: Piętro po piętrze
 
-PL-366   (nagłówek)
+PL-370   (nagłówek)
 EN: How the house works
 PL: Układ domu
 
-PL-367   (przycisk)
+PL-371   (przycisk)
 EN: Ground floor
 PL: Parter
 
-PL-368   (przycisk)
+PL-372   (przycisk)
 EN: Open-plan living room, kitchen and dining room opening onto the terrace; bedroom 1 with its own bathroom, a guest WC and a storage room.
 PL: Otwarty salon z kuchnią i jadalnią, z wyjściem na taras; sypialnia 1 z własną łazienką, toaleta dla gości i schowek.
 
-PL-369   (przycisk)
+PL-373   (przycisk)
 EN: Upper floor
 PL: Piętro
 
-PL-370   (przycisk)
+PL-374   (przycisk)
 EN: Bedrooms 2 to 5, each with its own bathroom; three open onto a balcony with views of the sea and the mountains.
 PL: Sypialnie od 2 do 5, każda z własną łazienką; z trzech wychodzi się na balkon z widokiem na morze i góry.
 
-PL-371   (przycisk)
+PL-375   (przycisk)
 EN: Private pool with sunbeds, a barbecue area, a wooden pergola, an outdoor oven, a lawn and parking. A stone wall runs round the whole plot.
-PL: Prywatny basen z leżakami, miejsce na grilla, drewniana pergola, piec na zewnątrz, trawnik i parking. Całą działkę otacza kamienny mur.
+PL: Prywatny basen z leżakami, miejsce na grilla, drewniana pergola, piec ogrodowy, trawnik i parking. Całą działkę otacza kamienny mur.
 
-PL-372
+PL-376
 EN: Small weddings, birthdays and family reunions: up to [..] guests at one table above the bay.
 PL: Kameralne wesela, urodziny i spotkania rodzinne: do [..] osób przy jednym stole nad zatoką.
 
-PL-373   (przycisk)
+PL-377   (przycisk)
 EN: Plan a gathering
 PL: Zaplanuj przyjęcie
 
-PL-374
+PL-378
 EN: Write on WhatsApp
 PL: Napisz na WhatsApp
 
-PL-375
+PL-379
 EN: Dinner at sunset on the terrace
 PL: Kolacja o zachodzie słońca na tarasie
 
-PL-376   (opis zdjęcia)
+PL-380   (opis zdjęcia)
 EN: Relief map of Apokoronas: the villa and the hotel above Almyrida bay, Chania and the airport to the north-west
-PL: Mapa reliefowa Apokoronas: willa i hotel nad zatoką Almyrida, Chania i lotnisko na północnym zachodzie
+PL: Mapa reliefowa regionu Apokoronas: willa i hotel nad zatoką Almyrida, Chania i lotnisko na północnym zachodzie
 
-PL-377
+PL-381
 EN: 4 min by car
 PL: 4 min samochodem
 
-PL-378
+PL-382
 EN: [… min] on foot
 PL: [… min] pieszo
 
-PL-379   (nagłówek)
+PL-383   (nagłówek)
 EN: Or stay at the hotel
-PL: Albo w hotelu
+PL: Albo nocleg w hotelu
 
-PL-380
+PL-384
 EN: All rooms at the hotel
 PL: Wszystkie pokoje w hotelu
 
-PL-381
+PL-385
 EN: From €%s a night for the whole villa
 PL: Od %s € za noc za całą willę
 
-PL-382
+PL-386
 EN: Around
 PL: Okolica
 
-PL-383
+PL-387
 EN: Court and pool at the hotel
 PL: Kort i basen w hotelu
 
-PL-384
+PL-388
 EN: Questions
 PL: Pytania
 
-PL-385   (mapa lub kalendarz)
+PL-389   (mapa lub kalendarz)
 EN: Long tables, long evenings
 PL: Długie stoły, długie wieczory
 
-PL-386   (mapa lub kalendarz)
+PL-390   (mapa lub kalendarz)
 EN: Villa licence
-PL: Licencja willi
+PL: Numer licencji willi
 
 
 ========================================================================
 STRONA /pl/kort-i-basen/
 ========================================================================
 
-PL-387   (Google)
+PL-391   (Google)
 EN: Our own tennis court, lit in the evening, and a pool with a sun terrace, free for every guest of the hotel and of Villa Eudora.
 PL: Własny kort tenisowy, wieczorem oświetlony, i basen z tarasem słonecznym, bezpłatne dla wszystkich gości hotelu i Villa Eudora.
 
-PL-388   (opis zdjęcia)
+PL-392   (opis zdjęcia)
 EN: A serve on the hotel court at sunset
 PL: Serwis na hotelowym korcie o zachodzie słońca
 
-PL-389   (nagłówek)
+PL-393   (nagłówek)
 EN: Game, set, sunset
 PL: Gem, set, zachód słońca
 
-PL-390
+PL-394
 EN: Our own tennis court and a pool with a sun terrace, free for every guest of the hotel and the villa.
 PL: Własny kort tenisowy i basen z tarasem słonecznym, bezpłatne dla wszystkich gości hotelu i willi.
 
-PL-391
+PL-395
 EN: Free · floodlit · rackets to borrow · [07:00–23:00] · [surface]
 PL: Bezpłatnie · oświetlony · rakiety do wypożyczenia · [07:00–23:00] · [surface]
 
-PL-392
+PL-396
 EN: Book a court slot on WhatsApp
-PL: Zarezerwuj kort na WhatsApp
+PL: Zarezerwuj kort przez WhatsApp
 
-PL-393   (opis zdjęcia)
+PL-397   (opis zdjęcia)
 EN: The court lit after sunset, seen from above
 PL: Oświetlony kort po zachodzie słońca, widok z góry
 
-PL-394
+PL-398
 EN: Our own court in the middle of the estate. Play before the heat or after it: the lights come on when the sun goes down.
-PL: Własny kort w samym środku posiadłości. Można grać przed upałem albo po nim: gdy zachodzi słońce, zapalają się światła.
+PL: Własny kort w samym środku terenu hotelu. Można grać przed upałem albo po nim: gdy zachodzi słońce, zapalają się światła.
 
-PL-395
+PL-399
 EN: Night
 PL: Noc
 
-PL-396   (nagłówek)
+PL-400   (nagłówek)
 EN: Quiet days by the water
 PL: Spokojne dni nad wodą
 
-PL-397
+PL-401
 EN: Sunbeds by day, daybeds for the slow hours, lights for a late swim.
-PL: Leżaki na dzień, łóżka dzienne na leniwe godziny, światło na późną kąpiel.
+PL: Leżaki na dzień, leżanki z zasłonami na leniwe godziny, światło na późną kąpiel.
 
-PL-398
+PL-402
 EN: Sunbeds and parasols
 PL: Leżaki i parasole
 
-PL-399
+PL-403
 EN: Along the limestone wall, for the long middle of the day.
 PL: Wzdłuż wapiennego muru, na długie południowe godziny.
 
-PL-400
+PL-404
 EN: Daybeds with white curtains
-PL: Łóżka dzienne z białymi zasłonami
+PL: Leżanki z białymi zasłonami
 
-PL-401
+PL-405
 EN: Shade, a book and a slow afternoon above the court.
 PL: Cień, książka i spokojne popołudnie nad kortem.
 
-PL-402
+PL-406
 EN: Lit after dark
 PL: Oświetlony wieczorem
 
-PL-403
+PL-407
 EN: Underwater lights for a late swim. [Open from … to …] · [pool towels]
 PL: Podwodne oświetlenie na późną kąpiel. [Open from … to …] · [pool towels]
 
-PL-404   (opis zdjęcia)
+PL-408   (opis zdjęcia)
 EN: The pool, the parasols and the sun terrace from above
 PL: Basen, parasole i taras słoneczny z góry
 
-PL-405
+PL-409
 EN: The estate from above
-PL: Posiadłość z góry
+PL: Teren hotelu z góry
 
-PL-406   (nagłówek)
+PL-410   (nagłówek)
 EN: Everything a few steps apart
 PL: Wszystko kilka kroków od siebie
 
-PL-407
+PL-411
 EN: Rooms on terraces stepping down the hill, the court in the middle, the pool above it and olive groves all around. Tap a place on the photo to see it.
 PL: Pokoje na tarasach schodzących ze zbocza, kort pośrodku, nad nim basen, a dookoła gaje oliwne. Wystarczy dotknąć miejsca na zdjęciu, aby je zobaczyć.
 
-PL-408   (tekst dla czytnika ekranu)
+PL-412   (tekst dla czytnika ekranu)
 EN: The hotel from above: the tennis court in the middle, the pool and sun terrace above it, the daybeds between them, rooms on terraces on both sides, lawns, a barbecue corner and an olive grove below
-PL: Hotel z góry: kort tenisowy pośrodku, nad nim basen z tarasem słonecznym, między nimi łóżka dzienne, pokoje na tarasach po obu stronach, trawniki, kącik grillowy, a poniżej gaj oliwny
+PL: Hotel z góry: kort tenisowy pośrodku, nad nim basen z tarasem słonecznym, między nimi leżanki z zasłonami, pokoje na tarasach po obu stronach, trawniki, kącik grillowy, a poniżej gaj oliwny
 
-PL-409   (przycisk)
+PL-413   (przycisk)
 EN: Daybeds
-PL: Łóżka dzienne
+PL: Leżanki
 
-PL-410   (przycisk)
+PL-414   (przycisk)
 EN: Barbecue
 PL: Grill
 
-PL-411   (przycisk)
+PL-415   (przycisk)
 EN: Lawns
 PL: Trawniki
 
-PL-412   (przycisk)
+PL-416   (przycisk)
 EN: Olive grove
 PL: Gaj oliwny
 
-PL-413
+PL-417
 EN: The pool and its limestone sun terrace, with sunbeds and parasols. Lit after dark for a late swim.
 PL: Basen z wapiennym tarasem słonecznym, leżakami i parasolami. Wieczorem oświetlony na późną kąpiel.
 
-PL-414
+PL-418
 EN: Our own court, free for guests and lit in the evening.
 PL: Własny kort, bezpłatny dla gości i oświetlony wieczorem.
 
-PL-415
+PL-419
 EN: Four daybeds with white curtains above the court.
-PL: Cztery łóżka dzienne z białymi zasłonami nad kortem.
+PL: Cztery leżanki z białymi zasłonami nad kortem.
 
-PL-416
+PL-420
 EN: The barbecue corner right next to the court, for long evenings outside.
 PL: Kącik grillowy tuż obok kortu, na długie wieczory na świeżym powietrzu.
 
-PL-417
+PL-421
 EN: Lawns between the terraces, with places to sit: a quiet corner in the shade with a book.
-PL: Trawniki między tarasami, z miejscami do siedzenia: cichy kąt w cieniu z książką.
+PL: Trawniki między tarasami, z miejscami do siedzenia: cichy kącik w cieniu z książką.
 
-PL-418
+PL-422
 EN: Olive groves around the hotel, with paths to walk at golden hour.
 PL: Gaje oliwne wokół hotelu, ze ścieżkami na spacer o złotej godzinie.
 
-PL-419   (tekst dla czytnika ekranu)
+PL-423   (tekst dla czytnika ekranu)
 EN: Places on the photo
 PL: Miejsca na zdjęciu
 
-PL-420
+PL-424
 EN: In every stay
-PL: W każdym pobycie
+PL: W cenie każdego pobytu
 
-PL-421   (nagłówek)
+PL-425   (nagłówek)
 EN: Pack a swimsuit, leave the racket
 PL: Kostium kąpielowy tak, rakieta niekoniecznie
 
-PL-422
+PL-426
 EN: The court and the pool are free for every guest, in the rooms and at the villa. Rackets and balls are waiting at the court.
 PL: Kort i basen są bezpłatne dla wszystkich gości, zarówno w pokojach, jak i w willi. Rakiety i piłki czekają na korcie.
 
-PL-423   (mapa lub kalendarz)
+PL-427   (mapa lub kalendarz)
 EN: Morning sets, evening sets
 PL: Sety o poranku, sety wieczorem
 
@@ -1799,163 +1815,163 @@ PL: Sety o poranku, sety wieczorem
 STRONA /pl/przewodnik-po-krecie/
 ========================================================================
 
-PL-424   (tytuł strony)
+PL-428   (tytuł strony)
 EN: Almyrida and Crete guide · Amour Relax Hotel
 PL: Przewodnik po Almyridzie i Krecie · Amour Relax Hotel
 
-PL-425   (Google)
+PL-429   (Google)
 EN: Beaches, gorges and harbours of west Crete with honest drive times from Almyrida: the village beach 1.2 km on foot, Chania 23 km.
-PL: Plaże, wąwozy i porty zachodniej Krety z uczciwymi czasami dojazdu z Almyridy: plaża we wsi 1,2 km pieszo, Chania 23 km.
+PL: Plaże, wąwozy i porty zachodniej Krety z realnymi czasami dojazdu z Almyridy: plaża we wsi 1,2 km pieszo, Chania 23 km.
 
-PL-426   (nagłówek)
+PL-430   (nagłówek)
 EN: Your home base for Crete
 PL: Państwa baza na Krecie
 
-PL-427
+PL-431
 EN: The places we send our guests to, with honest drive times from the hotel. Out to the gorges by day, home by golden hour.
-PL: Miejsca, które polecamy naszym gościom, z uczciwymi czasami dojazdu z hotelu. W dzień do wąwozów, na złotą godzinę z powrotem.
+PL: Miejsca, które polecamy naszym gościom, z realnymi czasami dojazdu z hotelu. W dzień do wąwozów, na złotą godzinę z powrotem.
 
-PL-428   (tekst dla czytnika ekranu)
+PL-432   (tekst dla czytnika ekranu)
 EN: Map of Crete with day trips from the hotel
-PL: Mapa Krety z wycieczkami z hotelu
+PL: Mapa Krety z celami wycieczek z hotelu
 
-PL-429   (opis zdjęcia)
+PL-433   (opis zdjęcia)
 EN: Relief map of Crete with the hotel in Almyrida and day trips around it
-PL: Mapa reliefowa Krety z hotelem w Almyridzie i wycieczkami w okolicy
+PL: Mapa reliefowa Krety z hotelem w Almyridzie i celami wycieczek w okolicy
 
-PL-430   (opis zdjęcia)
+PL-434   (opis zdjęcia)
 EN: The small island off Almyrida
 PL: Mała wysepka przy Almyridzie
 
-PL-431   (przycisk)
+PL-435   (przycisk)
 EN: Open the map
 PL: Otwórz mapę
 
-PL-432   (tekst dla czytnika ekranu)
+PL-436   (tekst dla czytnika ekranu)
 EN: Close the map
 PL: Zamknij mapę
 
-PL-433
+PL-437
 EN: Scroll to zoom, drag to move
 PL: Przewiń, aby przybliżyć, przeciągnij, aby przesunąć
 
-PL-434
+PL-438
 EN: Pinch to zoom, tap a place
 PL: Rozsuń palce, aby przybliżyć, dotknij miejsca
 
-PL-435
+PL-439
 EN: On foot from the hotel
 PL: Pieszo z hotelu
 
-PL-436
+PL-440
 EN: Almyrida bay
 PL: Zatoka Almyrida
 
-PL-437
+PL-441
 EN: The village beach is 1.2 km away, about 15 minutes on foot: a sandy bay with tavernas along the water and a small island off the shore. Kalyves, the next village, is 6 km along the coast.
 PL: Plaża we wsi jest 1,2 km stąd, około 15 minut pieszo: piaszczysta zatoka z tawernami nad wodą i małą wysepką przy brzegu. Kalyves, sąsiednia wieś, leży 6 km dalej wzdłuż wybrzeża.
 
-PL-438
+PL-442
 EN: A sandy bay with tavernas along the water and a small island off the shore.
 PL: Piaszczysta zatoka z tawernami nad wodą i małą wysepką przy brzegu.
 
-PL-439
+PL-443
 EN: 1.2 km · 15 min on foot
 PL: 1,2 km · 15 min pieszo
 
-PL-440
+PL-444
 EN: 6 km · 15 min by car
 PL: 6 km · 15 min samochodem
 
-PL-441
+PL-445
 EN: on foot to the beach, 1.2 km
 PL: pieszo na plażę, 1,2 km
 
-PL-442
+PL-446
 EN: to Kalyves, 15 min by car
 PL: do Kalyves, 15 min samochodem
 
-PL-443
+PL-447
 EN: Gorges, harbours and monasteries, all within an easy drive.
 PL: Wąwozy, porty i klasztory, wszystkie w zasięgu krótkiej jazdy samochodem.
 
-PL-444   (tekst dla czytnika ekranu)
+PL-448   (tekst dla czytnika ekranu)
 EN: %1$s: %2$s, %3$s. Point at it or focus it to see the road from the hotel.
 PL: %1$s: %2$s, %3$s. Wskaż je lub zaznacz, aby zobaczyć drogę z hotelu.
 
-PL-445
+PL-449
 EN: The road from the hotel
 PL: Droga z hotelu
 
-PL-446
+PL-450
 EN: go early, little shade
 PL: wcześnie rano, mało cienia
 
-PL-447
+PL-451
 EN: a full day on foot, May to October
 PL: cały dzień pieszo, od maja do października
 
-PL-448   (nagłówek)
+PL-452   (nagłówek)
 EN: Getting here and around
-PL: Dojazd i poruszanie się
+PL: Dojazd i poruszanie się po wyspie
 
-PL-449   (nagłówek)
+PL-453   (nagłówek)
 EN: From Chania airport
 PL: Z lotniska Chania
 
-PL-450
+PL-454
 EN: [… km · … min] by car to the hotel.
 PL: [… km · … min] samochodem do hotelu.
 
-PL-451   (nagłówek)
+PL-455   (nagłówek)
 EN: From Heraklion airport
 PL: Z lotniska Heraklion
 
-PL-452
+PL-456
 EN: [… km · … hr] by car along the north coast.
 PL: [… km · … hr] samochodem wzdłuż północnego wybrzeża.
 
-PL-453   (nagłówek)
+PL-457   (nagłówek)
 EN: A car when you land
 PL: Samochód po przylocie
 
-PL-454
+PL-458
 EN: Our partner can have a hire car waiting at the airport. Ask us when you book.
-PL: Nasz partner może przygotować samochód na wynajem na lotnisku. Prosimy zapytać przy rezerwacji.
+PL: Nasz partner może podstawić samochód z wypożyczalni na lotnisko. Prosimy zapytać przy rezerwacji.
 
-PL-455   (nagłówek)
+PL-459   (nagłówek)
 EN: Without a car
 PL: Bez samochodu
 
-PL-456   (mapa lub kalendarz)
+PL-460   (mapa lub kalendarz)
 EN: Getting here
 PL: Dojazd
 
-PL-457   (mapa lub kalendarz)
+PL-461   (mapa lub kalendarz)
 EN: Heraklion airport
 PL: Lotnisko Heraklion
 
-PL-458   (mapa lub kalendarz)
+PL-462   (mapa lub kalendarz)
 EN: Almyrida beach 1.2 km on foot · Kalyves 6 km
 PL: Plaża Almyrida 1,2 km pieszo · Kalyves 6 km
 
-PL-459   (mapa lub kalendarz)
+PL-463   (mapa lub kalendarz)
 EN: The village beach and tavernas of Almyrida are 15 minutes on foot. Everything else on this map is a day out.
-PL: Plaża i tawerny Almyridy są 15 minut pieszo. Wszystko inne na tej mapie to wycieczka na cały dzień.
+PL: Do plaży i tawern w Almyridzie jest 15 minut pieszo. Wszystko inne na tej mapie to wycieczka na cały dzień.
 
-PL-460   (mapa lub kalendarz)
+PL-464   (mapa lub kalendarz)
 EN: harbour and old town
 PL: port i stare miasto
 
-PL-461   (mapa lub kalendarz)
+PL-465   (mapa lub kalendarz)
 EN: the island's only lake
 PL: jedyne jezioro na wyspie
 
-PL-462   (mapa lub kalendarz)
+PL-466   (mapa lub kalendarz)
 EN: fortress and old town
 PL: twierdza i stare miasto
 
-PL-463   (mapa lub kalendarz)
+PL-467   (mapa lub kalendarz)
 EN: a 16th-century monastery
 PL: klasztor z XVI wieku
 
@@ -1964,135 +1980,135 @@ PL: klasztor z XVI wieku
 STRONA /pl/pytania/
 ========================================================================
 
-PL-464   (Google)
+PL-468   (Google)
 EN: Check-in and check-out, children, pets, the breakfast basket, the court, the pool and the villa: what guests ask us before they arrive.
 PL: Zameldowanie i wymeldowanie, dzieci, zwierzęta, kosz śniadaniowy, kort, basen i willa: o co goście pytają przed przyjazdem.
 
-PL-465   (nagłówek)
+PL-469   (nagłówek)
 EN: questions
 PL: Pytania i zasady pobytu
 
-PL-466   (nagłówek)
+PL-470   (nagłówek)
 EN: Questions and house rules
 PL: Pytania i zasady pobytu
 
-PL-467
+PL-471
 EN: Everything guests usually ask us before they arrive. If your question is not here, write to us on WhatsApp.
 PL: Wszystko, o co goście zwykle pytają przed przyjazdem. Jeśli nie ma tu Państwa pytania, prosimy napisać do nas na WhatsApp.
 
-PL-468   (tekst dla czytnika ekranu)
+PL-472   (tekst dla czytnika ekranu)
 EN: Topics
 PL: Tematy
 
-PL-469
+PL-473
 EN: Booking and payment
 PL: Rezerwacja i płatność
 
-PL-470
+PL-474
 EN: Arrival and stay
 PL: Przyjazd i pobyt
 
-PL-471
+PL-475
 EN: Children and pets
 PL: Dzieci i zwierzęta
 
-PL-472
+PL-476
 EN: Is the price the same as on Booking.com?
 PL: Czy cena jest taka sama jak na Booking.com?
 
-PL-473
+PL-477
 EN: Yes. Our prices here are the same as on Booking.com, and you pay us directly, with no middleman.
 PL: Tak. Nasze ceny są tu takie same jak na Booking.com, a płatność trafia bezpośrednio do nas, bez pośredników.
 
-PL-474
+PL-478
 EN: When do I pay?
 PL: Kiedy następuje płatność?
 
-PL-475
+PL-479
 EN: In full when you book, by card. You receive a confirmation and an invoice by email.
 PL: W całości przy rezerwacji, kartą. Potwierdzenie i fakturę wysyłamy e-mailem.
 
-PL-476
+PL-480
 EN: Can I cancel?
 PL: Czy mogę anulować rezerwację?
 
-PL-477
+PL-481
 EN: Is the climate fee included?
 PL: Czy opłata klimatyczna jest wliczona?
 
-PL-478
+PL-482
 EN: Greece charges a climate resilience fee per room and night. It is paid at the hotel: [€… a night for a room, €… for the villa, April to October].
 PL: Grecja pobiera opłatę klimatyczną za każdy pokój i noc. Płaci się ją w hotelu: [€… a night for a room, €… for the villa, April to October].
 
-PL-479
+PL-483
 EN: What time is check-in and check-out?
 PL: O której jest zameldowanie i wymeldowanie?
 
-PL-480
+PL-484
 EN: Check-in from 14:00, check-out by 11:00. [Ask us about an early arrival or a late departure; we will help if the room is free.]
 PL: Zameldowanie od 14:00, wymeldowanie do 11:00. [Ask us about an early arrival or a late departure; we will help if the room is free.]
 
-PL-481
+PL-485
 EN: Is breakfast included?
 PL: Czy serwują Państwo śniadanie?
 
-PL-482
+PL-486
 EN: We do not serve breakfast: every room has its own kitchen. A breakfast basket from our partner bakery costs €15 for two; order it the day before.
 PL: Nie serwujemy śniadań: każdy pokój ma własną kuchnię. Kosz śniadaniowy z zaprzyjaźnionej piekarni kosztuje 15 € dla dwojga; prosimy zamówić go dzień wcześniej.
 
-PL-483
+PL-487
 EN: Is there parking?
 PL: Czy jest parking?
 
-PL-484
+PL-488
 EN: Do you welcome children?
 PL: Czy przyjmują Państwo dzieci?
 
-PL-485
+PL-489
 EN: We welcome all guests. Our rooms are best suited to guests aged 12 and over; for families with younger children, Villa Eudora has room for everyone.
 PL: Zapraszamy wszystkich gości. Nasze pokoje najlepiej sprawdzą się dla osób od 12 lat; rodzinom z młodszymi dziećmi polecamy Villa Eudora, gdzie jest miejsce dla wszystkich.
 
-PL-486
+PL-490
 EN: Can I bring my dog?
 PL: Czy mogę przyjechać z psem?
 
-PL-487
+PL-491
 EN: Yes, pets are welcome. [Size, number of pets and the fee to confirm.]
 PL: Tak, zwierzęta są mile widziane. [Size, number of pets and the fee to confirm.]
 
-PL-488
+PL-492
 EN: Is the tennis court free?
 PL: Czy kort tenisowy jest bezpłatny?
 
-PL-489
+PL-493
 EN: Yes, for all guests of the hotel and the villa. Rackets and balls are there to borrow, and the court is lit in the evening.
 PL: Tak, dla wszystkich gości hotelu i willi. Rakiety i piłki można wypożyczyć, a wieczorem kort jest oświetlony.
 
-PL-490
+PL-494
 EN: When is the pool open?
 PL: Kiedy basen jest otwarty?
 
-PL-491
+PL-495
 EN: Can we hold a wedding or a party at the villa?
 PL: Czy w willi można zorganizować wesele lub przyjęcie?
 
-PL-492
+PL-496
 EN: Yes, weddings and celebrations are welcome. Send us the date and the number of guests from the villa page.
-PL: Tak, wesela i uroczystości są mile widziane. Prosimy przesłać datę i liczbę gości ze strony willi.
+PL: Tak, wesela i uroczystości są mile widziane. Prosimy przesłać datę i liczbę gości przez stronę willi.
 
-PL-493
+PL-497
 EN: What is the shortest stay at the villa?
 PL: Jaki jest minimalny pobyt w willi?
 
-PL-494
+PL-498
 EN: These answers describe how we work and are not legal terms. The full booking terms are shown before payment.
-PL: Te odpowiedzi opisują, jak pracujemy, i nie są warunkami prawnymi. Pełne warunki rezerwacji wyświetlamy przed płatnością.
+PL: Te odpowiedzi opisują, jak pracujemy, i nie stanowią warunków umowy. Pełne warunki rezerwacji wyświetlamy przed płatnością.
 
-PL-495   (nagłówek)
+PL-499   (nagłówek)
 EN: Still wondering about something?
-PL: Coś jeszcze jest niejasne?
+PL: Mają Państwo jeszcze pytania?
 
-PL-496   (przycisk)
+PL-500   (przycisk)
 EN: Email us
 PL: Napisz e-mail
 
@@ -2101,115 +2117,115 @@ PL: Napisz e-mail
 STRONA /pl/kontakt-z-nami/
 ========================================================================
 
-PL-497   (Google)
+PL-501   (Google)
 EN: How to reach us in Almyrida, Crete: WhatsApp, phone and email, and the way from Chania and Heraklion airports and Souda port.
 PL: Jak się z nami skontaktować w Almyridzie na Krecie: WhatsApp, telefon i e-mail, a także dojazd z lotnisk w Chanii i Heraklionie oraz z portu Souda.
 
-PL-498   (nagłówek)
+PL-502   (nagłówek)
 EN: Find us in Almyrida
 PL: Jak nas znaleźć w Almyridzie
 
-PL-499
+PL-503
 EN: %1$s and %2$s, your hosts
 PL: %1$s i %2$s, Państwa gospodarze
 
-PL-500
+PL-504
 EN: On site every day · English, Greek, [German]
 PL: Na miejscu codziennie · angielski, grecki, [German]
 
-PL-501
+PL-505
 EN: The fastest way to reach us is WhatsApp: the hosts answer themselves, usually within the hour during the day.
-PL: Najszybciej skontaktują się Państwo z nami przez WhatsApp: gospodarze odpowiadają osobiście, w ciągu dnia zwykle w ciągu godziny.
+PL: Najszybciej skontaktują się Państwo z nami przez WhatsApp: gospodarze odpowiadają osobiście, za dnia zwykle w ciągu godziny.
 
-PL-502
+PL-506
 EN: Phone
 PL: Telefon
 
-PL-503
+PL-507
 EN: Email
 PL: E-mail
 
-PL-504
+PL-508
 EN: Address
 PL: Adres
 
-PL-505
+PL-509
 EN: Hosts on site
 PL: Gospodarze na miejscu
 
-PL-506   (opis zdjęcia)
+PL-510   (opis zdjęcia)
 EN: Relief map of Apokoronas: the hotel and the villa in Almyrida, Chania and the airport to the north-west
-PL: Mapa reliefowa Apokoronas: hotel i willa w Almyridzie, Chania i lotnisko na północnym zachodzie
+PL: Mapa reliefowa regionu Apokoronas: hotel i willa w Almyridzie, Chania i lotnisko na północnym zachodzie
 
-PL-507
+PL-511
 EN: By plane
 PL: Samolotem
 
-PL-508
+PL-512
 EN: [… km · … min] by car. Our partner can have a hire car waiting when you land.
-PL: [… km · … min] samochodem. Nasz partner może przygotować samochód na wynajem na lotnisku.
+PL: [… km · … min] samochodem. Nasz partner może podstawić samochód z wypożyczalni na lotnisko.
 
-PL-509
+PL-513
 EN: [… km · … hr] by car along the north coast road.
 PL: [… km · … hr] samochodem drogą wzdłuż północnego wybrzeża.
 
-PL-510
+PL-514
 EN: By ferry
 PL: Promem
 
-PL-511   (nagłówek)
+PL-515   (nagłówek)
 EN: Souda port
 PL: Port Souda
 
-PL-512
+PL-516
 EN: [… km · … min] by car from the ferries from Piraeus.
 PL: [… km · … min] samochodem z portu, do którego przypływają promy z Pireusu.
 
-PL-513   (nagłówek)
+PL-517   (nagłówek)
 EN: Write to us
 PL: Napisz do nas
 
-PL-514
+PL-518
 EN: Your name
 PL: Imię
 
-PL-515
+PL-519
 EN: Please add your name.
 PL: Prosimy podać imię.
 
-PL-516
+PL-520
 EN: Please add an email like name@example.com, so we can reply.
 PL: Prosimy podać adres e-mail, np. imie@example.com, abyśmy mogli odpowiedzieć.
 
-PL-517
+PL-521
 EN: Dates
-PL: Daty
+PL: Termin pobytu
 
-PL-518   (tekst dla czytnika ekranu)
+PL-522   (tekst dla czytnika ekranu)
 EN: e.g. 14 – 21 May
 PL: np. 14–21 maja
 
-PL-519   (tekst dla czytnika ekranu)
+PL-523   (tekst dla czytnika ekranu)
 EN: e.g. 2 adults
 PL: np. 2 osoby dorosłe
 
-PL-520
+PL-524
 EN: Message
 PL: Wiadomość
 
-PL-521
+PL-525
 EN: Please write a few words.
 PL: Prosimy napisać kilka słów.
 
-PL-522   (przycisk)
+PL-526   (przycisk)
 EN: Send
 PL: Wyślij
 
-PL-523
+PL-527
 EN: privacy-policy
 PL: Polityka prywatności
 
-PL-524
+PL-528
 EN: Privacy policy
 PL: Polityka prywatności
 
@@ -2218,99 +2234,99 @@ PL: Polityka prywatności
 STRONA /pl/rezerwacja/
 ========================================================================
 
-PL-525   (Google)
+PL-529   (Google)
 EN: Choose your dates and book a room or Villa Eudora directly with the hosts, at the same price as on Booking.com.
 PL: Prosimy wybrać daty i zarezerwować pokój lub Villa Eudora bezpośrednio u gospodarzy, w tej samej cenie co na Booking.com.
 
-PL-526   (nagłówek)
+PL-530   (nagłówek)
 EN: book
 PL: Zarezerwuj pobyt
 
-PL-527   (nagłówek)
+PL-531   (nagłówek)
 EN: Book your stay
 PL: Zarezerwuj pobyt
 
-PL-528
+PL-532
 EN: Same price as on Booking.com, paid securely by card.
 PL: Ta sama cena co na Booking.com, bezpieczna płatność kartą.
 
-PL-529   (tekst dla czytnika ekranu)
+PL-533   (tekst dla czytnika ekranu)
 EN: Steps
 PL: Kroki
 
-PL-530   (tekst dla czytnika ekranu)
+PL-534   (tekst dla czytnika ekranu)
 EN: Fewer guests
 PL: Mniej gości
 
-PL-531   (tekst dla czytnika ekranu)
+PL-535   (tekst dla czytnika ekranu)
 EN: More guests
 PL: Więcej gości
 
-PL-532   (przycisk)
+PL-536   (przycisk)
 EN: Search
 PL: Szukaj
 
-PL-533   (tekst dla czytnika ekranu)
+PL-537   (tekst dla czytnika ekranu)
 EN: Choose your dates
 PL: Wybierz daty
 
-PL-534   (tekst dla czytnika ekranu)
+PL-538   (tekst dla czytnika ekranu)
 EN: Previous month
 PL: Poprzedni miesiąc
 
-PL-535   (tekst dla czytnika ekranu)
+PL-539   (tekst dla czytnika ekranu)
 EN: Next month
 PL: Następny miesiąc
 
-PL-536
+PL-540
 EN: Choose your dates: we show only what is free, with the price for your whole stay.
 PL: Prosimy wybrać daty: pokazujemy tylko wolne miejsca, z ceną za cały pobyt.
 
-PL-537
+PL-541
 EN: A queen bed, a kitchenette and a quiet start to the day.
-PL: Łóżko queen size, aneks kuchenny i spokojny początek dnia.
+PL: Duże łóżko podwójne, aneks kuchenny i spokojny początek dnia.
 
-PL-538
+PL-542
 EN: Free cancellation until %s days before arrival · climate fee paid at the hotel
 PL: Bezpłatne anulowanie do %s dni przed przyjazdem · opłata klimatyczna płatna w hotelu
 
-PL-539
+PL-543
 EN: More room, a full kitchen and a view over the pool.
 PL: Więcej przestrzeni, w pełni wyposażona kuchnia i widok na basen.
 
-PL-540
+PL-544
 EN: A terrace of your own with the sea in front of it.
 PL: Własny taras, a przed nim morze.
 
-PL-541
+PL-545
 EN: A stone house for family and friends, four minutes from the hotel.
-PL: Kamienny dom dla rodziny i przyjaciół, cztery minuty od hotelu.
+PL: Kamienny dom dla rodziny i przyjaciół, cztery minuty jazdy od hotelu.
 
-PL-542
+PL-546
 EN: Test booking engine: the prices are the price from × nights; Select opens the thank-you page as if paid
 PL: Testowy system rezerwacji: ceny to cena „od” × liczba nocy; „Wybierz” otwiera stronę z podziękowaniem jak po płatności
 
-PL-543
+PL-547
 EN: Questions?
 PL: Pytania?
 
-PL-544
+PL-548
 EN: booking-terms
 PL: Warunki rezerwacji
 
-PL-545
+PL-549
 EN: Booking terms
 PL: Warunki rezerwacji
 
-PL-546   (mapa lub kalendarz)
+PL-550   (mapa lub kalendarz)
 EN: Details
 PL: Dane
 
-PL-547   (mapa lub kalendarz)
+PL-551   (mapa lub kalendarz)
 EN: Payment
 PL: Płatność
 
-PL-548   (mapa lub kalendarz)
+PL-552   (mapa lub kalendarz)
 EN: The search needs JavaScript. Write to us and we book for you.
 PL: Wyszukiwanie wymaga JavaScriptu. Prosimy napisać do nas, a zarezerwujemy pobyt za Państwa.
 
@@ -2319,43 +2335,43 @@ PL: Wyszukiwanie wymaga JavaScriptu. Prosimy napisać do nas, a zarezerwujemy po
 STRONA /pl/o-nas/
 ========================================================================
 
-PL-549   (Google)
+PL-553   (Google)
 EN: A small hotel on stone terraces above Almyrida bay and a villa four minutes away, built around one idea: stay like you live here.
-PL: Mały hotel na kamiennych tarasach nad zatoką Almyrida i willa cztery minuty dalej, wokół jednej myśli: mieszkać jak u siebie.
+PL: Mały hotel na kamiennych tarasach nad zatoką Almyrida i willa cztery minuty jazdy dalej, wokół jednej myśli: mieszkać jak u siebie.
 
-PL-550   (nagłówek)
+PL-554   (nagłówek)
 EN: About Amour
 PL: O Amour
 
-PL-551
+PL-555
 EN: A small hotel on stone terraces above Almyrida bay, and a villa four minutes away. Built around one idea: stay like you live here.
-PL: Mały hotel na kamiennych tarasach nad zatoką Almyrida i willa cztery minuty dalej. Wszystko wokół jednej myśli: mieszkać jak u siebie.
+PL: Mały hotel na kamiennych tarasach nad zatoką Almyrida i willa cztery minuty jazdy dalej. Wszystko wokół jednej myśli: mieszkać jak u siebie.
 
-PL-552   (nagłówek)
+PL-556   (nagłówek)
 EN: Our philosophy
 PL: Nasze podejście
 
-PL-553   (tekst dla czytnika ekranu)
+PL-557   (tekst dla czytnika ekranu)
 EN: Photos of the hotel
 PL: Zdjęcia hotelu
 
-PL-554
+PL-558
 EN: Our court at sunset
 PL: Nasz kort o zachodzie słońca
 
-PL-555   (opis zdjęcia)
+PL-559   (opis zdjęcia)
 EN: Stone stairs with amphorae at golden hour
 PL: Kamienne schody z amforami o złotej godzinie
 
-PL-556
+PL-560
 EN: The stairs to the pool
 PL: Schody do basenu
 
-PL-557
+PL-561
 EN: One of the nine rooms
 PL: Jeden z dziewięciu pokoi
 
-PL-558   (mapa lub kalendarz)
+PL-562   (mapa lub kalendarz)
 EN: We believe a place to stay should feel like a home, not a hotel corridor. Your own kitchen, your own terrace, stone and olive trees around you, nothing that shouts. A quiet base to live by your own rhythm and to set out to see Crete.
 PL: Wierzymy, że miejsce pobytu powinno przypominać dom, a nie hotelowy korytarz. Własna kuchnia, własny taras, wokół kamień i drzewa oliwne, nic krzykliwego. Spokojna baza, by żyć we własnym rytmie i wyruszać na odkrywanie Krety.
 
@@ -2364,96 +2380,96 @@ PL: Wierzymy, że miejsce pobytu powinno przypominać dom, a nie hotelowy koryta
 STRONA /pl/polityka-prywatnosci/
 ========================================================================
 
-PL-559
+PL-563
 EN: This page is only in English for now.
 PL: Ta strona jest na razie dostępna tylko po angielsku.
 
-PL-560
+PL-564
 EN: Last updated %s
 PL: Ostatnia aktualizacja: %s
 
-PL-561
+PL-565
 EN: Draft: the lawyer checks it before launch
 PL: Wersja robocza: prawnik sprawdzi tekst przed startem
 
-PL-562   (tekst dla czytnika ekranu)
+PL-566   (tekst dla czytnika ekranu)
 EN: Documents
 PL: Dokumenty
 
-PL-563   (tekst dla czytnika ekranu)
+PL-567   (tekst dla czytnika ekranu)
 EN: On this page
 PL: Na tej stronie
 
-PL-564
+PL-568
 EN: contact us
-PL: skorzystać z formularza kontaktowego
+PL: skontaktować się z nami
 
 
 ========================================================================
 STRONA /pl/dziekujemy/
 ========================================================================
 
-PL-565
+PL-569
 EN: Booking confirmed
 PL: Rezerwacja potwierdzona
 
-PL-566   (nagłówek)
+PL-570   (nagłówek)
 EN: Thank you, %s
 PL: Dziękujemy, %s
 
-PL-567
+PL-571
 EN: Your stay is booked and paid. The confirmation is on its way to your email; keep it for check-in.
 PL: Pobyt jest zarezerwowany i opłacony. Potwierdzenie jest już w drodze na Państwa adres e-mail; prosimy zachować je do zameldowania.
 
-PL-568
+PL-572
 EN: Booking number
 PL: Numer rezerwacji
 
-PL-569
+PL-573
 EN: Paid
-PL: Zapłacono
+PL: Opłacono
 
-PL-570
+PL-574
 EN: At the hotel
 PL: W hotelu
 
-PL-571
+PL-575
 EN: Climate fee %s a night
 PL: Opłata klimatyczna %s za noc
 
-PL-572   (nagłówek)
+PL-576   (nagłówek)
 EN: What happens next
 PL: Co dalej
 
-PL-573   (nagłówek)
+PL-577   (nagłówek)
 EN: Before you travel
 PL: Przed podróżą
 
-PL-574
+PL-578
 EN: [… days] before arrival we send a link for online check-in, so you skip the paperwork at the desk.
 PL: [… days] przed przyjazdem wyślemy link do zameldowania online, aby ominęły Państwa formalności w recepcji.
 
-PL-575
+PL-579
 EN: Chania airport is [… min] by car. Want a hire car waiting when you land? Tell us and our partner arranges it.
-PL: Lotnisko Chania jest [… min] samochodem. Samochód na wynajem ma czekać po przylocie? Prosimy dać znać, a nasz partner wszystko przygotuje.
+PL: Do lotniska w Chanii jest [… min] samochodem. Chcą Państwo, aby po przylocie czekał samochód z wypożyczalni? Prosimy dać znać, a nasz partner wszystko przygotuje.
 
-PL-576
+PL-580
 EN: Check-in from 14:00. Send us your arrival time on WhatsApp and we meet you at the hotel.
 PL: Zameldowanie od 14:00. Prosimy przesłać godzinę przyjazdu na WhatsApp, a przywitamy Państwa w hotelu.
 
-PL-577   (przycisk)
+PL-581   (przycisk)
 EN: Plan your days
-PL: Zaplanuj dni
+PL: Zaplanuj wycieczki
 
-PL-578   (przycisk)
+PL-582   (przycisk)
 EN: Add to calendar
 PL: Dodaj do kalendarza
 
-PL-579   (mapa lub kalendarz)
+PL-583   (mapa lub kalendarz)
 EN: thank-you
 PL: Dziękujemy
 
-PL-580   (mapa lub kalendarz)
+PL-584   (mapa lub kalendarz)
 EN: Thank you
 PL: Dziękujemy
 
@@ -2462,39 +2478,39 @@ PL: Dziękujemy
 REZERWACJA I KALENDARZ: komunikaty widoczne dopiero podczas rezerwacji
 ========================================================================
 
-PL-581
+PL-585
 EN: Climate fee paid at the hotel
 PL: Opłata klimatyczna płatna w hotelu
 
-PL-582   (liczba mnoga)
+PL-586   (liczba mnoga)
 EN: %d adult | %d adults
 PL: %d osoba dorosła | %d osoby dorosłe | %d osób dorosłych
 
-PL-583
+PL-587
 EN: Free for %1$s – %2$s, %3$s.
 PL: Wolne: %1$s – %2$s, %3$s.
 
-PL-584
+PL-588
 EN: For more than two guests: the villa, or several rooms booked one by one.
-PL: Dla więcej niż dwóch osób: willa albo kilka pokoi rezerwowanych osobno.
+PL: Dla ponad dwóch osób: willa albo kilka pokoi rezerwowanych osobno.
 
-PL-585
+PL-589
 EN: Nothing free for these dates. Try other dates or write to us.
 PL: W tych dniach nie ma wolnych miejsc. Prosimy wybrać inne daty lub napisać do nas.
 
-PL-586
+PL-590
 EN: We are open from %1$s to %2$s.
 PL: Jesteśmy otwarci od %1$s do %2$s.
 
-PL-587
+PL-591
 EN: Now the day you leave.
-PL: Teraz dzień wyjazdu.
+PL: Teraz wybierz dzień wyjazdu.
 
-PL-588
+PL-592
 EN: closed
 PL: zamknięte
 
-PL-589
+PL-593
 EN: %s by card
 PL: %s kartą
 
@@ -2503,27 +2519,27 @@ PL: %s kartą
 FORMULARZ KONTAKTOWY: komunikaty i błędy
 ========================================================================
 
-PL-590
+PL-594
 EN: The form has expired. Please go back, reload the page and send it again.
 PL: Formularz wygasł. Prosimy wrócić, odświeżyć stronę i wysłać go ponownie.
 
-PL-591
+PL-595
 EN: Thank you. We reply by email within %s.
 PL: Dziękujemy. Odpowiemy e-mailem w ciągu %s.
 
-PL-592
+PL-596
 EN: The message did not go through. Please check the fields, or write to us on WhatsApp.
 PL: Wiadomość nie została wysłana. Prosimy sprawdzić pola lub napisać do nas na WhatsApp.
 
-PL-593
+PL-597
 EN: The message did not go through. Please write to us on WhatsApp.
 PL: Wiadomość nie została wysłana. Prosimy napisać do nas na WhatsApp.
 
-PL-594
+PL-598
 EN: We use your details only to answer you. %s
 PL: Używamy Państwa danych wyłącznie po to, aby odpowiedzieć. %s
 
-PL-595
+PL-599
 EN: Thank you. We reply by email.
 PL: Dziękujemy. Odpowiemy e-mailem.
 
@@ -2532,19 +2548,19 @@ PL: Dziękujemy. Odpowiemy e-mailem.
 STRONA NIE ZNALEZIONA (404)
 ========================================================================
 
-PL-596
+PL-600
 EN: Error 404
 PL: Błąd 404
 
-PL-597
+PL-601
 EN: This path ends here
 PL: Tu kończy się ścieżka
 
-PL-598
+PL-602
 EN: The page you were looking for has moved or never existed. Everything else is where we left it.
 PL: Strona, której Państwo szukają, została przeniesiona albo nigdy nie istniała. Wszystko inne jest tam, gdzie było.
 
-PL-599
+PL-603
 EN: Back to home
 PL: Wróć na stronę główną
 
@@ -2553,7 +2569,7 @@ PL: Wróć na stronę główną
 STRONY PRAWNE: uwagi
 ========================================================================
 
-PL-600
+PL-604
 EN: Questions about this page? Write to %1$s or %2$s.
 PL: Pytania dotyczące tej strony? Prosimy pisać na %1$s lub %2$s.
 
@@ -2562,88 +2578,84 @@ PL: Pytania dotyczące tej strony? Prosimy pisać na %1$s lub %2$s.
 NA WIELU STRONACH: menu, stopka i drobne elementy
 ========================================================================
 
-PL-601
+PL-605
 EN: Theme for Amour Relax Hotel and Villa Eudora, Almyrida, Crete.
 PL: Motyw dla Amour Relax Hotel i Villa Eudora, Almyrida, Kreta.
 
-PL-602
+PL-606
 EN: Play video
 PL: Odtwórz wideo
 
-PL-603
+PL-607
 EN: Fewer details
 PL: Mniej szczegółów
 
-PL-604
-EN: %1$s out of 10 on Booking.com · %2$s reviews
-PL: %1$s na 10 na Booking.com · opinie: %2$s
-
-PL-605
+PL-608
 EN: Play reviews
-PL: Odtwórz opinie
+PL: Wznów opinie
 
 
 ========================================================================
 INNE TEKSTY: mapa, pytania i opisy zdjęć
 ========================================================================
 
-PL-606
+PL-609
 EN: A question about dates, the villa or a special occasion. We reply by email within {reply}.
 PL: Pytanie o terminy, willę albo wyjątkową okazję? Odpowiadamy e-mailem w ciągu {reply}.
 
-PL-607
+PL-610
 EN: The villa next door 4 minutes from the hotel
-PL: Willa po sąsiedzku 4 minuty od hotelu
+PL: Willa po sąsiedzku 4 minuty jazdy od hotelu
 
-PL-608
+PL-611
 EN: 32 m² · 2 guests
 PL: 32 m² · 2 osoby
 
-PL-609
+PL-612
 EN: 20 m² · 2 guests
 PL: 20 m² · 2 osoby
 
-PL-610
+PL-613
 EN: Sea view · 2 guests
 PL: Widok na morze · 2 osoby
 
-PL-611
+PL-614
 EN: 5 bedrooms · Private pool
 PL: 5 sypialni · prywatny basen
 
-PL-612
+PL-615
 EN: Five bedrooms and its own pool, four minutes from the hotel.
-PL: Pięć sypialni i własny basen, cztery minuty od hotelu.
+PL: Pięć sypialni i własny basen, cztery minuty jazdy od hotelu.
 
-PL-613
+PL-616
 EN: The breakfast basket, the court at sunset, evenings on the terraces.
 PL: Kosz śniadaniowy, kort o zachodzie słońca, wieczory na tarasach.
 
-PL-614
+PL-617
 EN: Stone terraces, a pool and our own court among olive groves.
 PL: Kamienne tarasy, basen i własny kort wśród gajów oliwnych.
 
-PL-615
+PL-618
 EN: Beaches, villages and gorges, with drive times from the hotel.
 PL: Plaże, wioski i wąwozy, z czasami dojazdu z hotelu.
 
-PL-616
+PL-619
 EN: Who looks after you in Almyrida.
 PL: Kto się Państwem zajmie w Almyridzie.
 
-PL-617
+PL-620
 EN: Directions, phone and WhatsApp.
 PL: Dojazd, telefon i WhatsApp.
 
-PL-618
+PL-621
 EN: A green lawn in front of the room terraces
 PL: Zielony trawnik przed tarasami pokoi
 
-PL-619
+PL-622
 EN: A spit barbecue under an olive tree with the bay behind
 PL: Grill z rożnem pod drzewem oliwnym, w tle zatoka
 
-PL-620
+PL-623
 EN: The bay at dusk from the rocks below the villa
 PL: Zatoka o zmierzchu, widziana ze skał poniżej willi
 
