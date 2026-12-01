@@ -1,6 +1,6 @@
 AMOUR RELAX HOTEL + VILLA EUDORA
 Deutsche Texte der neuen Website: Bitte um Korrekturlesen
-627 Texte, etwa 4200 Wörter
+630 Texte, etwa 4200 Wörter
 
 ------------------------------------------------------------------------
 NACHRICHT ZUM WEITERLEITEN
@@ -182,11 +182,11 @@ DE: Geöffnet von März bis Oktober.
 
 DE-028   (Button)
 EN: Check dates
-DE: Daten prüfen
+DE: Verfügbarkeit prüfen
 
 DE-029   (Bildbeschreibung)
 EN: Drone view of Amour Relax Hotel among olive groves above Almyrida bay
-DE: Drohnenblick auf das Amour Relax Hotel zwischen Olivenhainen über der Bucht von Almyrida
+DE: Drohnenaufnahme: das Amour Relax Hotel zwischen Olivenhainen über der Bucht von Almyrida
 
 DE-030   (Vorlesetext)
 EN: Pause video
@@ -222,7 +222,7 @@ DE: 2 Erwachsene
 
 DE-038
 EN: The estate
-DE: Das Gelände
+DE: Die Anlage
 
 DE-039   (Überschrift)
 EN: Stone terraces among olive groves
@@ -242,7 +242,7 @@ DE: Zwei Gäste blicken von der Terrasse über die Olivenhaine
 
 DE-043   (Bildbeschreibung)
 EN: A serve into the low sun on the hotel court
-DE: Ein Aufschlag in die tiefe Sonne auf dem Hotelplatz
+DE: Aufschlag gegen die tief stehende Sonne auf dem Tennisplatz des Hotels
 
 DE-044   (Bildbeschreibung)
 EN: A daybed with white curtains at sunset
@@ -290,7 +290,7 @@ DE: Abend
 
 DE-055
 EN: The stone wall glows by the pool, and the wine is Cretan.
-DE: Die Steinmauer am Pool leuchtet, und der Wein ist kretisch.
+DE: Die Steinmauer am Pool leuchtet im Abendlicht, im Glas kretischer Wein.
 
 DE-056   (Mehrzahl; Vorlesetext)
 EN: %d night | %d nights
@@ -298,7 +298,7 @@ DE: %d Nacht | %d Nächte
 
 DE-057   (Bildbeschreibung)
 EN: A bright Standard Room with a queen bed and a sitting corner
-DE: Ein helles Standard-Zimmer mit Queen-Size-Bett und Sitzecke
+DE: Ein helles Standard-Zimmer mit Doppelbett und Sitzecke
 
 DE-058
 EN: from €%s
@@ -306,7 +306,7 @@ DE: ab %s €
 
 DE-059   (Bildbeschreibung)
 EN: The terrace of a Superior Queen Room looking out to the sea
-DE: Die Terrasse eines Zimmers Superior Queen mit Blick aufs Meer
+DE: Die Terrasse eines Superior-Zimmers mit Blick aufs Meer
 
 DE-060
 EN: Sea view
@@ -338,11 +338,11 @@ DE: Bis zu 11 Gäste · eigener Pool · 256 m²
 
 DE-067   (Überschrift)
 EN: Where we are: the hotel, the villa and day trips on a map of Crete
-DE: Wo wir sind: das Hotel, die Villa und Tagesausflüge auf einer Karte von Kreta
+DE: Wo wir sind: das Hotel, die Villa und Ausflugsziele auf einer Karte von Kreta
 
 DE-068   (Bildbeschreibung)
 EN: Relief map of Crete with Amour Relax Hotel and Villa Eudora in Almyrida and day trips around them
-DE: Reliefkarte von Kreta mit dem Amour Relax Hotel und der Villa Eudora in Almyrida und Tagesausflügen in der Umgebung
+DE: Reliefkarte von Kreta mit dem Amour Relax Hotel und der Villa Eudora in Almyrida und Ausflugszielen in der Umgebung
 
 DE-069   (Button)
 EN: Seitan Limania · 1 hr
@@ -378,7 +378,7 @@ DE: Kloster Arkadi
 
 DE-077
 EN: From our door
-DE: Von unserer Tür aus
+DE: Ab unserer Haustür
 
 DE-078
 EN: West Crete
@@ -394,7 +394,7 @@ DE: Die türkisfarbene Bucht von Seitan Limania
 
 DE-081   (Bildbeschreibung)
 EN: Waterfront houses and tavernas lit at dusk
-DE: Häuser und Tavernen am Wasser, beleuchtet in der Dämmerung
+DE: Häuser und Tavernen am Wasser, in der Dämmerung beleuchtet
 
 DE-082   (Bildbeschreibung)
 EN: Two walkers on a stone path with a wooden rail among pines
@@ -486,7 +486,7 @@ DE: Derselbe Preis wie auf Booking.com, und die Gastgeber sind nur eine Nachrich
 
 DE-104
 EN: Stay
-DE: Wohnen
+DE: Übernachten
 
 DE-105
 EN: Discover
@@ -496,307 +496,311 @@ DE-106
 EN: Almyrida, Crete
 DE: Almyrida, Kreta
 
-DE-107   (Vorlesetext)
+DE-107
+EN: Villa Eudora licence
+DE: Lizenznummer der Villa Eudora
+
+DE-108   (Vorlesetext)
 EN: Legal
 DE: Rechtliches
 
-DE-108
+DE-109
 EN: Privacy
 DE: Datenschutz
 
-DE-109
+DE-110
 EN: Terms
 DE: AGB
 
-DE-110   (Vorlesetext)
+DE-111   (Vorlesetext)
 EN: Cookie settings
 DE: Cookie-Einstellungen
 
-DE-111
-EN: We use cookies to understand which pages help guests plan their stay. Analytics and ads stay off until you agree.
-DE: Wir verwenden Cookies, um zu verstehen, welche Seiten Gästen bei der Planung helfen. Analyse und Werbung bleiben aus, bis Sie zustimmen.
-
 DE-112
+EN: We use cookies to understand which pages help guests plan their stay. Analytics and ads stay off until you agree.
+DE: Wir verwenden Cookies, um zu verstehen, welche Seiten Gästen bei der Planung helfen. Analyse und Werbung bleiben ausgeschaltet, bis Sie zustimmen.
+
+DE-113
 EN: cookies
 DE: Cookie-Richtlinie
 
-DE-113
+DE-114
 EN: Cookie policy
 DE: Cookie-Richtlinie
 
-DE-114
+DE-115
 EN: Analytics
 DE: Analyse
 
-DE-115
+DE-116
 EN: Which pages help guests plan their stay (Google Analytics).
 DE: Welche Seiten Gästen bei der Planung helfen (Google Analytics).
 
-DE-116
+DE-117
 EN: Advertising
 DE: Werbung
 
-DE-117
+DE-118
 EN: Our ads on Facebook and Instagram remember your visit (Meta Pixel).
 DE: Unsere Anzeigen auf Facebook und Instagram erinnern sich an Ihren Besuch (Meta Pixel).
 
-DE-118   (Button)
+DE-119   (Button)
 EN: Settings
 DE: Einstellungen
 
-DE-119   (Button)
+DE-120   (Button)
 EN: Save choices
 DE: Auswahl speichern
 
-DE-120   (Button)
+DE-121   (Button)
 EN: Reject all
 DE: Alle ablehnen
 
-DE-121   (Button)
+DE-122   (Button)
 EN: Accept all
 DE: Alle akzeptieren
 
-DE-122   (Karte oder Kalender)
-EN: standard-queen-room
-DE: Zimmer Standard Queen
-
 DE-123   (Karte oder Kalender)
-EN: deluxe-queen-room
-DE: Zimmer Deluxe Queen
+EN: standard-queen-room
+DE: Doppelzimmer Standard
 
 DE-124   (Karte oder Kalender)
-EN: superior-queen-room
-DE: Zimmer Superior Queen
+EN: deluxe-queen-room
+DE: Doppelzimmer Deluxe
 
 DE-125   (Karte oder Kalender)
+EN: superior-queen-room
+DE: Doppelzimmer Superior
+
+DE-126   (Karte oder Kalender)
 EN: Stay like you live here
 DE: Wohnen wie zu Hause
 
-DE-126   (Karte oder Kalender)
+DE-127   (Karte oder Kalender)
 EN: The court
 DE: Der Tennisplatz
 
-DE-127   (Karte oder Kalender)
+DE-128   (Karte oder Kalender)
 EN: Tennis court
 DE: Tennisplatz
 
-DE-128   (Karte oder Kalender)
+DE-129   (Karte oder Kalender)
 EN: Olive grove
 DE: Olivenhain
 
-DE-129   (Karte oder Kalender)
+DE-130   (Karte oder Kalender)
 EN: Almyrida bay
 DE: Bucht von Almyrida
 
-DE-130   (Karte oder Kalender)
+DE-131   (Karte oder Kalender)
 EN: Nine rooms among olive groves. Your own kitchen, your own terrace, your own slow morning.
 DE: Neun Zimmer zwischen Olivenhainen. Ihre eigene Küche, Ihre eigene Terrasse, Ihr eigener ruhiger Morgen.
 
-DE-131   (Karte oder Kalender)
+DE-132   (Karte oder Kalender)
 EN: Room for everyone
 DE: Platz für alle
 
-DE-132   (Karte oder Kalender)
-EN: The villa next door 4 minutes from the hotel
-DE: Die Villa nebenan 4 Minuten vom Hotel
-
 DE-133   (Karte oder Kalender)
+EN: The villa next door 4 minutes from the hotel
+DE: Die Villa nebenan 4 Autominuten vom Hotel
+
+DE-134   (Karte oder Kalender)
 EN: Five bedrooms, one long table
 DE: Fünf Schlafzimmer, ein langer Tisch
 
-DE-134   (Karte oder Kalender)
+DE-135   (Karte oder Kalender)
 EN: 9 rooms · pool · our own court
 DE: 9 Zimmer · Pool · eigener Tennisplatz
 
-DE-135   (Karte oder Kalender)
+DE-136   (Karte oder Kalender)
 EN: Stone terraces among olive groves, with the bay of Almyrida below. The beach and tavernas are 1.2 km on foot.
 DE: Steinterrassen zwischen Olivenhainen, unten die Bucht von Almyrida. Strand und Tavernen sind 1,2 km zu Fuß entfernt.
 
-DE-136   (Karte oder Kalender)
-EN: See the rooms
-DE: Die Zimmer ansehen
-
 DE-137   (Karte oder Kalender)
+EN: See the rooms
+DE: Zimmer ansehen
+
+DE-138   (Karte oder Kalender)
 EN: The villa
 DE: Die Villa
 
-DE-138   (Karte oder Kalender)
+DE-139   (Karte oder Kalender)
 EN: 5 bedrooms · own pool · 4 min from the hotel
 DE: 5 Schlafzimmer · eigener Pool · 4 Min. vom Hotel
 
-DE-139   (Karte oder Kalender)
+DE-140   (Karte oder Kalender)
 EN: A whole house for a family or friends, up to 11 guests, with a private pool and a long table outside.
 DE: Ein ganzes Haus für eine Familie oder Freunde, bis zu 11 Gäste, mit privatem Pool und einem langen Tisch draußen.
 
-DE-140   (Karte oder Kalender)
-EN: A base for west Crete
-DE: Ein Ausgangspunkt für Westkreta
-
 DE-141   (Karte oder Kalender)
+EN: A base for west Crete
+DE: Ausgangspunkt für Westkreta
+
+DE-142   (Karte oder Kalender)
 EN: Drive times from the hotel
 DE: Fahrzeiten ab dem Hotel
 
-DE-142   (Karte oder Kalender)
-EN: Point at a place on the map to see the road there.
-DE: Zeigen Sie auf einen Ort auf der Karte, um den Weg dorthin zu sehen.
-
 DE-143   (Karte oder Kalender)
-EN: Tap a place on the map to see the road there.
-DE: Tippen Sie auf einen Ort auf der Karte, um den Weg dorthin zu sehen.
+EN: Point at a place on the map to see the road there.
+DE: Bewegen Sie die Maus über einen Ort auf der Karte, um die Route zu sehen.
 
 DE-144   (Karte oder Kalender)
+EN: Tap a place on the map to see the road there.
+DE: Tippen Sie auf einen Ort auf der Karte, um die Route zu sehen.
+
+DE-145   (Karte oder Kalender)
 EN: Bedrooms
 DE: Schlafzimmer
 
-DE-145   (Karte oder Kalender)
+DE-146   (Karte oder Kalender)
 EN: 4 min
 DE: 4 Min.
 
-DE-146   (Karte oder Kalender)
+DE-147   (Karte oder Kalender)
 EN: Kitchen
 DE: Küche
 
-DE-147   (Karte oder Kalender)
+DE-148   (Karte oder Kalender)
 EN: Bedroom
 DE: Schlafzimmer
 
-DE-148   (Karte oder Kalender)
+DE-149   (Karte oder Kalender)
 EN: Terrace
 DE: Terrasse
 
-DE-149   (Karte oder Kalender)
+DE-150   (Karte oder Kalender)
 EN: Sea
 DE: Meer
 
-DE-150   (Karte oder Kalender)
+DE-151   (Karte oder Kalender)
 EN: Gatherings
 DE: Feiern
 
-DE-151   (Karte oder Kalender)
+DE-152   (Karte oder Kalender)
 EN: Five bedrooms
 DE: Fünf Schlafzimmer
 
-DE-152   (Karte oder Kalender)
+DE-153   (Karte oder Kalender)
 EN: 40 min
 DE: 40 Min.
 
-DE-153   (Karte oder Kalender)
+DE-154   (Karte oder Kalender)
 EN: 41 km · 1 hr by car
 DE: 41 km · 1 Std. mit dem Auto
 
-DE-154   (Karte oder Kalender)
+DE-155   (Karte oder Kalender)
 EN: A turquoise cove between steep rocks on the Akrotiri peninsula. Go early: there is little shade.
 DE: Eine türkisfarbene Bucht zwischen steilen Felsen auf der Halbinsel Akrotiri. Fahren Sie früh los: Es gibt wenig Schatten.
 
-DE-155   (Karte oder Kalender)
+DE-156   (Karte oder Kalender)
 EN: Chania old harbour
 DE: Alter Hafen von Chania
 
-DE-156   (Karte oder Kalender)
+DE-157   (Karte oder Kalender)
 EN: 23 km · 40 min by car
 DE: 23 km · 40 Min. mit dem Auto
 
-DE-157   (Karte oder Kalender)
+DE-158   (Karte oder Kalender)
 EN: The Venetian harbour, the lighthouse and the lanes of the old town.
 DE: Der venezianische Hafen, der Leuchtturm und die Gassen der Altstadt.
 
-DE-158   (Karte oder Kalender)
+DE-159   (Karte oder Kalender)
 EN: Samaria Gorge
 DE: Samaria-Schlucht
 
-DE-159   (Karte oder Kalender)
+DE-160   (Karte oder Kalender)
 EN: 65 km · 1 hr 30 min to Xyloskalo
 DE: 65 km · 1 Std. 30 Min. bis Xyloskalo
 
-DE-160   (Karte oder Kalender)
+DE-161   (Karte oder Kalender)
 EN: A full day on foot, about 16 km from Xyloskalo down to the Libyan Sea. Usually open from May to October.
 DE: Ein ganzer Tag zu Fuß, etwa 16 km von Xyloskalo hinunter zum Libyschen Meer. Meist von Mai bis Oktober geöffnet.
 
-DE-161   (Karte oder Kalender)
+DE-162   (Karte oder Kalender)
 EN: Lake Kournas
 DE: Kournas-See
 
-DE-162   (Karte oder Kalender)
+DE-163   (Karte oder Kalender)
 EN: 29 km · 40 min by car
 DE: 29 km · 40 Min. mit dem Auto
 
-DE-163   (Karte oder Kalender)
+DE-164   (Karte oder Kalender)
 EN: The only freshwater lake on Crete, with pedal boats and tavernas on the shore.
 DE: Der einzige Süßwassersee Kretas, mit Tretbooten und Tavernen am Ufer.
 
-DE-164   (Karte oder Kalender)
+DE-165   (Karte oder Kalender)
 EN: Rethymno old town
 DE: Altstadt von Rethymno
 
-DE-165   (Karte oder Kalender)
+DE-166   (Karte oder Kalender)
 EN: 46 km · 55 min by car
 DE: 46 km · 55 Min. mit dem Auto
 
-DE-166   (Karte oder Kalender)
+DE-167   (Karte oder Kalender)
 EN: A Venetian fortress, old town lanes and a long town beach.
 DE: Eine venezianische Festung, Gassen der Altstadt und ein langer Stadtstrand.
 
-DE-167   (Karte oder Kalender)
+DE-168   (Karte oder Kalender)
 EN: 68 km · 1 hr 20 min by car
 DE: 68 km · 1 Std. 20 Min. mit dem Auto
 
-DE-168   (Karte oder Kalender)
-EN: A 16th-century monastery at the heart of Cretan history.
-DE: Ein Kloster aus dem 16. Jahrhundert, im Herzen der kretischen Geschichte.
-
 DE-169   (Karte oder Kalender)
+EN: A 16th-century monastery at the heart of Cretan history.
+DE: Ein Kloster aus dem 16. Jahrhundert und ein zentraler Ort der kretischen Geschichte.
+
+DE-170   (Karte oder Kalender)
 EN: 1.2 km on foot
 DE: 1,2 km zu Fuß
 
-DE-170   (Karte oder Kalender)
+DE-171   (Karte oder Kalender)
 EN: 55 min
 DE: 55 Min.
 
-DE-171   (Karte oder Kalender)
-EN: Deluxe Queen Room
-DE: Zimmer Deluxe Queen
-
 DE-172   (Karte oder Kalender)
-EN: Standard Queen Room
-DE: Zimmer Standard Queen
+EN: Deluxe Queen Room
+DE: Doppelzimmer Deluxe
 
 DE-173   (Karte oder Kalender)
-EN: Superior Queen Room
-DE: Zimmer Superior Queen
+EN: Standard Queen
+DE: Doppelzimmer Standard
 
 DE-174   (Karte oder Kalender)
-EN: Villa licence
-DE: Lizenz der Villa
+EN: Deluxe Queen
+DE: Doppelzimmer Deluxe
 
 DE-175   (Karte oder Kalender)
-EN: Villa Eudora licence
-DE: Lizenz der Villa Eudora
+EN: Superior Queen
+DE: Doppelzimmer Superior
 
 DE-176   (Karte oder Kalender)
+EN: Standard Queen Room
+DE: Doppelzimmer Standard
+
+DE-177   (Karte oder Kalender)
+EN: Superior Queen Room
+DE: Doppelzimmer Superior
+
+DE-178   (Karte oder Kalender)
+EN: Villa licence
+DE: Lizenznummer der Villa
+
+DE-179   (Karte oder Kalender)
 EN: to Xyloskalo
 DE: bis Xyloskalo
 
-DE-177   (Karte oder Kalender)
+DE-180   (Karte oder Kalender)
 EN: by car
 DE: mit dem Auto
 
-DE-178   (Karte oder Kalender)
-EN: Dates
-DE: Daten
-
-DE-179   (Karte oder Kalender)
+DE-181   (Karte oder Kalender)
 EN: Message
 DE: Nachricht
 
-DE-180   (Karte oder Kalender)
-EN: The rooms
-DE: Die Zimmer
-
-DE-181   (Karte oder Kalender)
+DE-182   (Karte oder Kalender)
 EN: View room
 DE: Zimmer ansehen
 
-DE-182   (Karte oder Kalender)
+DE-183   (Karte oder Kalender)
 EN: Day trip
 DE: Tagesausflug
 
@@ -805,231 +809,235 @@ DE: Tagesausflug
 SEITE /de/zimmer/
 ========================================================================
 
-DE-183   (Seitentitel)
+DE-184   (Seitentitel)
 EN: Room %s
 DE: Zimmer %s
 
-DE-184   (Google)
+DE-185   (Google)
 EN: Nine rooms in three kinds, each with its own kitchen and terrace, among olive groves above Almyrida bay. The same price as on Booking.com.
 DE: Neun Zimmer in drei Kategorien, jedes mit eigener Küche und Terrasse, zwischen Olivenhainen über der Bucht von Almyrida. Derselbe Preis wie auf Booking.com.
 
-DE-185   (Vorlesetext)
+DE-186   (Vorlesetext)
 EN: Breadcrumb
 DE: Brotkrümelnavigation
 
-DE-186
+DE-187
 EN: home
 DE: Startseite
 
-DE-187
+DE-188
 EN: Home
 DE: Startseite
 
-DE-188   (Überschrift)
+DE-189   (Überschrift)
 EN: Nine rooms, three kinds
 DE: Neun Zimmer, drei Kategorien
 
-DE-189
+DE-190
 EN: Every room has its own kitchen and terrace and sleeps two. Choose by size and view; the price is the same as on Booking.com.
 DE: Jedes Zimmer hat eine eigene Küche und Terrasse und ist für zwei Personen eingerichtet. Wählen Sie nach Größe und Aussicht; der Preis ist derselbe wie auf Booking.com.
 
-DE-190   (Bildbeschreibung)
+DE-191   (Vorlesetext)
+EN: The rooms
+DE: Die Zimmer
+
+DE-192   (Bildbeschreibung)
 EN: A queen bed with fresh linen
-DE: Ein Queen-Size-Bett mit frischer Bettwäsche
+DE: Ein Doppelbett mit frischer Bettwäsche
 
-DE-191
+DE-193
 EN: A compact room with a queen bed, a kitchenette for your morning coffee and a terrace for the evening.
-DE: Ein kompaktes Zimmer mit Queen-Size-Bett, einer Kochnische für den Morgenkaffee und einer Terrasse für den Abend.
+DE: Ein kompaktes Zimmer mit Doppelbett, einer Kochnische für den Morgenkaffee und einer Terrasse für den Abend.
 
-DE-192
+DE-194
 EN: Size
 DE: Größe
 
-DE-193
+DE-195
 EN: about 20 m²
 DE: etwa 20 m²
 
-DE-194
+DE-196
 EN: Bed
 DE: Bett
 
-DE-195
+DE-197
 EN: Queen
-DE: Queen-Size
+DE: Doppelbett
 
-DE-196
+DE-198
 EN: Kitchenette
 DE: Kochnische
 
-DE-197
+DE-199
 EN: Outside
 DE: Außenbereich
 
-DE-198
+DE-200
 EN: Terrace, [view]
 DE: Terrasse, [view]
 
-DE-199
+DE-201
 EN: from €%s a night
 DE: ab %s € pro Nacht
 
-DE-200   (Bildbeschreibung)
+DE-202   (Bildbeschreibung)
 EN: A bedroom with a door to the terrace
 DE: Ein Schlafzimmer mit Tür zur Terrasse
 
-DE-201
+DE-203
 EN: More room to spread out: 32 m² with a view over the pool, a full kitchen and a terrace.
-DE: Mehr Platz zum Ausbreiten: 32 m² mit Blick auf den Pool, einer voll ausgestatteten Küche und einer Terrasse.
+DE: Mehr Platz: 32 m² mit Blick auf den Pool, einer voll ausgestatteten Küche und einer Terrasse.
 
-DE-202
+DE-204
 EN: Terrace, pool view
 DE: Terrasse, Poolblick
 
-DE-203
+DE-205
 EN: Our rooms with a sea view: a terrace looking over the olive groves to the bay of Almyrida.
-DE: Unsere Zimmer mit Meerblick: eine Terrasse mit Blick über die Olivenhaine auf die Bucht von Almyrida.
+DE: Unsere Zimmer mit Meerblick: Von der Terrasse schauen Sie über die Olivenhaine auf die Bucht von Almyrida.
 
-DE-204
+DE-206
 EN: Terrace, sea view
 DE: Terrasse, Meerblick
 
-DE-205   (Überschrift)
+DE-207   (Überschrift)
 EN: In every room
 DE: In jedem Zimmer
 
-DE-206
+DE-208
 EN: Your own kitchen or kitchenette
 DE: Ihre eigene Küche oder Kochnische
 
-DE-207
+DE-209
 EN: A private terrace
 DE: Eine eigene Terrasse
 
-DE-208
+DE-210
 EN: Queen bed for two
-DE: Queen-Size-Bett für zwei
+DE: Doppelbett für zwei
 
-DE-209
+DE-211
 EN: Pool and sun terrace
 DE: Pool und Sonnenterrasse
 
-DE-210
+DE-212
 EN: Free tennis court, lit in the evening
 DE: Kostenloser Tennisplatz, abends beleuchtet
 
-DE-211
+DE-213
 EN: Rackets and balls to borrow
 DE: Schläger und Bälle zum Ausleihen
 
-DE-212   (Überschrift)
+DE-214   (Überschrift)
 EN: Travelling as a family or a group?
 DE: Mit Familie oder in der Gruppe unterwegs?
 
-DE-213
+DE-215
 EN: Take the whole villa: five bedrooms, its own pool and a long table on the terrace, four minutes from the hotel. Villa guests use our court and pool too.
-DE: Mieten Sie die ganze Villa: fünf Schlafzimmer, ein eigener Pool und ein langer Tisch auf der Terrasse, vier Minuten vom Hotel. Villagäste nutzen auch unseren Tennisplatz und Pool.
+DE: Mieten Sie die ganze Villa: fünf Schlafzimmer, ein eigener Pool und ein langer Tisch auf der Terrasse, vier Autominuten vom Hotel. Villagäste nutzen auch unseren Tennisplatz und Pool.
 
-DE-214
+DE-216
 EN: To the hotel
 DE: Zum Hotel
 
-DE-215
+DE-217
 EN: The private pool at dusk
 DE: Der private Pool in der Dämmerung
 
-DE-216   (Überschrift)
+DE-218   (Überschrift)
 EN: Good to know
 DE: Gut zu wissen
 
-DE-217
+DE-219
 EN: All questions and house rules
 DE: Alle Fragen und Hausregeln
 
-DE-218
+DE-220
 EN: Check-in from 14:00, check-out by 11:00.
 DE: Check-in ab 14:00 Uhr, Check-out bis 11:00 Uhr.
 
-DE-219
+DE-221
 EN: Check-in from %1$s, check-out by %2$s.
 DE: Check-in ab %1$s Uhr, Check-out bis %2$s Uhr.
 
-DE-220
+DE-222
 EN: Breakfast basket
 DE: Frühstückskorb
 
-DE-221
+DE-223
 EN: €15
 DE: 15 €
 
-DE-222
+DE-224
 EN: For two, from our partner bakery. Order the day before.
 DE: Für zwei, von unserer Partnerbäckerei. Bitte am Vortag bestellen.
 
-DE-223
+DE-225
 EN: Children
 DE: Kinder
 
-DE-224
+DE-226
 EN: Our rooms suit guests aged 12 and over. Families with younger children are welcome at the villa.
-DE: Unsere Zimmer eignen sich für Gäste ab 12 Jahren. Familien mit jüngeren Kindern sind in der Villa willkommen.
+DE: Unsere Zimmer empfehlen wir Gästen ab 12 Jahren. Familien mit jüngeren Kindern sind in der Villa bestens aufgehoben.
 
-DE-225
+DE-227
 EN: Pets
 DE: Haustiere
 
-DE-226
+DE-228
 EN: Pets are welcome. [Conditions and fee to confirm.]
 DE: Haustiere sind willkommen. [Conditions and fee to confirm.]
 
-DE-227
+DE-229
 EN: Arriving late
 DE: Späte Anreise
 
-DE-228
+DE-230
 EN: [Self check-in with a key box, or the hosts wait up for you.] Write to us on WhatsApp on the way.
 DE: [Self check-in with a key box, or the hosts wait up for you.] Schreiben Sie uns unterwegs auf WhatsApp.
 
-DE-229
+DE-231
 EN: Travelling alone
 DE: Allein unterwegs
 
-DE-230
+DE-232
 EN: Solo
 DE: Allein
 
-DE-231
+DE-233
 EN: Every room works for one: [a price for one guest]. The hosts are on site every day.
-DE: Jedes Zimmer passt auch für eine Person: [a price for one guest]. Die Gastgeber sind jeden Tag vor Ort.
+DE: Alle Zimmer gibt es auch zur Einzelnutzung: [a price for one guest]. Die Gastgeber sind jeden Tag vor Ort.
 
-DE-232   (Karte oder Kalender)
+DE-234   (Karte oder Kalender)
 EN: questions
 DE: Fragen und Hausregeln
 
-DE-233   (Karte oder Kalender)
+DE-235   (Karte oder Kalender)
 EN: Write to us
 DE: Schreiben Sie uns
 
-DE-234   (Karte oder Kalender)
+DE-236   (Karte oder Kalender)
 EN: Questions and house rules
 DE: Fragen und Hausregeln
 
-DE-235   (Karte oder Kalender)
+DE-237   (Karte oder Kalender)
 EN: View
 DE: Aussicht
 
-DE-236   (Karte oder Kalender)
+DE-238   (Karte oder Kalender)
 EN: Bedroom 5
 DE: Schlafzimmer 5
 
-DE-237   (Karte oder Kalender)
+DE-239   (Karte oder Kalender)
 EN: Questions
 DE: Fragen
 
-DE-238   (Karte oder Kalender)
+DE-240   (Karte oder Kalender)
 EN: Free
 DE: Kostenlos
 
-DE-239   (Karte oder Kalender)
+DE-241   (Karte oder Kalender)
 EN: Night
 DE: Nacht
 
@@ -1038,231 +1046,231 @@ DE: Nacht
 SEITE /de/zimmer/standard-queen-room/
 ========================================================================
 
-DE-240   (Google)
+DE-242   (Google)
 EN: A compact room for two with a queen bed, a kitchenette and a private terrace, a short walk from the pool and the court.
-DE: Ein kompaktes Zimmer für zwei mit Queen-Size-Bett, Kochnische und eigener Terrasse, nur ein paar Schritte von Pool und Tennisplatz.
-
-DE-241
-EN: Queen room · for two
-DE: Doppelzimmer · für zwei
-
-DE-242
-EN: about 20 m² · queen bed · kitchenette · terrace
-DE: etwa 20 m² · Queen-Size-Bett · Kochnische · Terrasse
+DE: Ein kompaktes Zimmer für zwei mit Doppelbett, Kochnische und eigener Terrasse, nur ein paar Schritte von Pool und Tennisplatz entfernt.
 
 DE-243
+EN: Queen room · for two
+DE: Doppelzimmer · kompakt
+
+DE-244
+EN: about 20 m² · queen bed · kitchenette · terrace
+DE: etwa 20 m² · Doppelbett · Kochnische · Terrasse
+
+DE-245
 EN: Scroll to see the room
 DE: Scrollen Sie, um das Zimmer zu sehen
 
-DE-244   (Bildbeschreibung)
+DE-246   (Bildbeschreibung)
 EN: Crisp white linen on the bed
 DE: Frische weiße Bettwäsche auf dem Bett
 
-DE-245
+DE-247
 EN: Fresh linen
 DE: Frische Bettwäsche
 
-DE-246   (Bildbeschreibung)
+DE-248   (Bildbeschreibung)
 EN: A bright room with a sofa, a coffee table and the bed by the wall
 DE: Ein helles Zimmer mit Sofa, Couchtisch und dem Bett an der Wand
 
-DE-247
+DE-249
 EN: The whole room
 DE: Das ganze Zimmer
 
-DE-248   (Bildbeschreibung)
+DE-250   (Bildbeschreibung)
 EN: Two guests at a table on a shaded terrace above the olive groves
 DE: Zwei Gäste an einem Tisch auf einer schattigen Terrasse über den Olivenhainen
 
-DE-249   (Bildbeschreibung)
+DE-251   (Bildbeschreibung)
 EN: The kitchenette of a Standard Room with a kettle and a microwave
 DE: Die Kochnische eines Standard-Zimmers mit Wasserkocher und Mikrowelle
 
-DE-250   (Bildbeschreibung)
+DE-252   (Bildbeschreibung)
 EN: The shower of a Standard Room
 DE: Die Dusche eines Standard-Zimmers
 
-DE-251
+DE-253
 EN: Bathroom with a shower
 DE: Bad mit Dusche
 
-DE-252   (Überschrift)
+DE-254   (Überschrift)
 EN: Room details
 DE: Details zum Zimmer
 
-DE-253
+DE-255
 EN: The room
 DE: Das Zimmer
 
-DE-254
+DE-256
 EN: A compact room for two with a queen bed, a kitchenette for your morning coffee and a terrace for the evening. Bright, simple and quiet, a short walk from the pool and the court.
-DE: Ein kompaktes Zimmer für zwei mit Queen-Size-Bett, einer Kochnische für den Morgenkaffee und einer Terrasse für den Abend. Hell, schlicht und ruhig, nur ein paar Schritte vom Pool und vom Tennisplatz.
+DE: Ein kompaktes Zimmer für zwei mit Doppelbett, einer Kochnische für den Morgenkaffee und einer Terrasse für den Abend. Hell, schlicht und ruhig, nur ein paar Schritte von Pool und Tennisplatz entfernt.
 
-DE-255   (Überschrift)
+DE-257   (Überschrift)
 EN: Key facts
 DE: Das Wichtigste
 
-DE-256
+DE-258
 EN: Room size
 DE: Zimmergröße
 
-DE-257
-EN: 2 · recommended 12+
-DE: 2 · empfohlen ab 12 Jahren
-
-DE-258
-EN: Queen, [160 × 200 cm]
-DE: Queen-Size, [160 × 200 cm]
-
 DE-259
+EN: 2 · recommended 12+
+DE: 2 Personen · empfohlen ab 12 Jahren
+
+DE-260
+EN: Queen, [160 × 200 cm]
+DE: Doppelbett, [160 × 200 cm]
+
+DE-261
 EN: Kitchenette: electric hob, minibar, microwave, kettle, dishes for two
 DE: Kochnische: Elektrokochfeld, Minibar, Mikrowelle, Wasserkocher, Geschirr für zwei
 
-DE-260
+DE-262
 EN: Private terrace
 DE: Eigene Terrasse
 
-DE-261   (Button)
+DE-263   (Button)
 EN: All details · %d
 DE: Alle Details · %d
 
-DE-262   (Überschrift)
+DE-264   (Überschrift)
 EN: All details
 DE: Alle Details
 
-DE-263
+DE-265
 EN: Also in the room
 DE: Außerdem im Zimmer
 
-DE-264
+DE-266
 EN: Sofa, armchair, flat-screen TV, iron
 DE: Sofa, Sessel, Flachbildfernseher, Bügeleisen
 
-DE-265
+DE-267
 EN: Bathroom
 DE: Bad
 
-DE-266
+DE-268
 EN: Shower, hair dryer
 DE: Dusche, Haartrockner
 
-DE-267
+DE-269
 EN: Air conditioning
 DE: Klimaanlage
 
-DE-268
+DE-270
 EN: Yes
 DE: Ja
 
-DE-269
+DE-271
 EN: Linen and towels
 DE: Bettwäsche und Handtücher
 
-DE-270
+DE-272
 EN: Parking
 DE: Parkplatz
 
-DE-271
+DE-273
 EN: Welcome, [conditions]
 DE: Willkommen, [conditions]
 
-DE-272
+DE-274
 EN: From 14:00
 DE: Ab 14:00 Uhr
 
-DE-273
+DE-275
 EN: From %s
 DE: Ab %s Uhr
 
-DE-274
+DE-276
 EN: By 11:00
 DE: Bis 11:00 Uhr
 
-DE-275
+DE-277
 EN: By %s
 DE: Bis %s Uhr
 
-DE-276
+DE-278
 EN: €15 for two, order the day before
 DE: 15 € für zwei, am Vortag bestellen
 
-DE-277
+DE-279
 EN: Free, lit in the evening, rackets to borrow
 DE: Kostenlos, abends beleuchtet, Schläger zum Ausleihen
 
-DE-278
+DE-280
 EN: Free, [hours]
 DE: Kostenlos, [hours]
 
-DE-279   (Bildbeschreibung)
+DE-281   (Bildbeschreibung)
 EN: Relief map of Apokoronas: the hotel above Almyrida bay, Chania and the airport to the north-west
 DE: Reliefkarte von Apokoronas: das Hotel über der Bucht von Almyrida, Chania und der Flughafen im Nordwesten
 
-DE-280
+DE-282
 EN: Almyrida beach · 1.2 km
 DE: Strand von Almyrida · 1,2 km
 
-DE-281
+DE-283
 EN: Almyrida beach
 DE: Strand von Almyrida
 
-DE-282
+DE-284
 EN: Chania airport · [… min]
 DE: Flughafen Chania · [… min]
 
-DE-283
+DE-285
 EN: Chania airport
 DE: Flughafen Chania
 
-DE-284
+DE-286
 EN: Georgioupoli beach · [… min]
 DE: Strand von Georgioupoli · [… min]
 
-DE-285
+DE-287
 EN: Georgioupoli beach
 DE: Strand von Georgioupoli
 
-DE-286
+DE-288
 EN: Location
 DE: Lage
 
-DE-287
+DE-289
 EN: Above the bay of Almyrida in Apokoronas, between Chania and Rethymno.
 DE: Über der Bucht von Almyrida in Apokoronas, zwischen Chania und Rethymno.
 
-DE-288
+DE-290
 EN: Chania old town
 DE: Altstadt von Chania
 
-DE-289
+DE-291
 EN: Open in Google Maps
 DE: In Google Maps öffnen
 
-DE-290   (Überschrift)
+DE-292   (Überschrift)
 EN: Other ways to stay
 DE: Weitere Unterkünfte
 
-DE-291
+DE-293
 EN: All rooms and the villa
 DE: Alle Zimmer und die Villa
 
-DE-292
+DE-294
 EN: From €%s a night
 DE: Ab %s € pro Nacht
 
-DE-293   (Karte oder Kalender)
+DE-295   (Karte oder Kalender)
 EN: Bedroom 1
 DE: Schlafzimmer 1
 
-DE-294   (Karte oder Kalender)
+DE-296   (Karte oder Kalender)
 EN: Bedroom 2
 DE: Schlafzimmer 2
 
-DE-295   (Karte oder Kalender)
+DE-297   (Karte oder Kalender)
 EN: Shower
 DE: Dusche
 
-DE-296   (Karte oder Kalender)
+DE-298   (Karte oder Kalender)
 EN: Steps
 DE: Schritte
 
@@ -1271,79 +1279,79 @@ DE: Schritte
 SEITE /de/zimmer/deluxe-queen-room/
 ========================================================================
 
-DE-297   (Google)
+DE-299   (Google)
 EN: 32 m² for two: a queen bed, a sitting corner, a full kitchen and a terrace looking over the pool, in Almyrida, Crete.
-DE: 32 m² für zwei: Queen-Size-Bett, Sitzecke, voll ausgestattete Küche und eine Terrasse mit Blick auf den Pool, in Almyrida auf Kreta.
+DE: 32 m² für zwei: Doppelbett, Sitzecke, voll ausgestattete Küche und eine Terrasse mit Blick auf den Pool, in Almyrida auf Kreta.
 
-DE-298
+DE-300
 EN: Queen room · pool view
 DE: Doppelzimmer · Poolblick
 
-DE-299
+DE-301
 EN: 32 m² · queen bed · kitchen · sitting corner · terrace
-DE: 32 m² · Queen-Size-Bett · Küche · Sitzecke · Terrasse
+DE: 32 m² · Doppelbett · Küche · Sitzecke · Terrasse
 
-DE-300
+DE-302
 EN: Bedroom and sitting corner
 DE: Schlafzimmer und Sitzecke
 
-DE-301   (Bildbeschreibung)
+DE-303   (Bildbeschreibung)
 EN: Two guests with coffee at a table on the terrace, the hills behind
 DE: Zwei Gäste mit Kaffee an einem Tisch auf der Terrasse, dahinter die Hügel
 
-DE-302
+DE-304
 EN: Coffee on the terrace
 DE: Kaffee auf der Terrasse
 
-DE-303   (Bildbeschreibung)
+DE-305   (Bildbeschreibung)
 EN: Two guests reading on the sofa under a lamp
 DE: Zwei Gäste lesen auf dem Sofa unter einer Lampe
 
-DE-304
+DE-306
 EN: Sitting corner
 DE: Sitzecke
 
-DE-305
-EN: The pool, steps from your terrace
-DE: Der Pool, nur ein paar Schritte von Ihrer Terrasse
-
-DE-306   (Bildbeschreibung)
-EN: The kitchen of a Deluxe Room along the wall, the terrace door beside it
-DE: Die Küche eines Deluxe-Zimmers an der Wand, daneben die Tür zur Terrasse
-
 DE-307
+EN: The pool, steps from your terrace
+DE: Der Pool, nur ein paar Schritte von Ihrer Terrasse entfernt
+
+DE-308   (Bildbeschreibung)
+EN: The kitchen of a Deluxe Room along the wall, the terrace door beside it
+DE: Die Küchenzeile eines Deluxe-Zimmers, daneben die Tür zur Terrasse
+
+DE-309
 EN: The kitchen
 DE: Die Küche
 
-DE-308
+DE-310
 EN: More room to spread out: 32 m² with a queen bed, a sitting corner with a sofa, a full kitchen and a terrace looking over the pool. Made for long stays and slow mornings.
-DE: Mehr Platz zum Ausbreiten: 32 m² mit Queen-Size-Bett, einer Sitzecke mit Sofa, einer voll ausgestatteten Küche und einer Terrasse mit Blick auf den Pool. Wie gemacht für lange Aufenthalte und ruhige Morgen.
+DE: Mehr Platz: 32 m² mit Doppelbett, einer Sitzecke mit Sofa, einer voll ausgestatteten Küche und einer Terrasse mit Blick auf den Pool. Wie gemacht für lange Aufenthalte und ruhige Morgenstunden.
 
-DE-309
+DE-311
 EN: Full kitchen: [hob, fridge, kettle, coffee maker]
 DE: Voll ausgestattete Küche: [hob, fridge, kettle, coffee maker]
 
-DE-310
+DE-312
 EN: Dining area, wardrobe
 DE: Essbereich, Kleiderschrank
 
-DE-311
+DE-313
 EN: Sofa and coffee table
 DE: Sofa und Couchtisch
 
-DE-312
+DE-314
 EN: Bath and shower, hair dryer, bathrobes, toiletries
 DE: Badewanne und Dusche, Haartrockner, Bademäntel, Pflegeprodukte
 
-DE-313   (Karte oder Kalender)
+DE-315   (Karte oder Kalender)
 EN: The pool
 DE: Der Pool
 
-DE-314   (Karte oder Kalender)
+DE-316   (Karte oder Kalender)
 EN: Dining area
 DE: Essbereich
 
-DE-315   (Karte oder Kalender)
+DE-317   (Karte oder Kalender)
 EN: Stay
 DE: Aufenthalt
 
@@ -1352,71 +1360,71 @@ DE: Aufenthalt
 SEITE /de/zimmer/superior-queen-room/
 ========================================================================
 
-DE-316   (Google)
+DE-318   (Google)
 EN: A room for two with a queen bed, a kitchen and a terrace looking over the olive groves to the bay of Almyrida, Crete.
-DE: Ein Zimmer für zwei mit Queen-Size-Bett, Küche und einer Terrasse mit Blick über die Olivenhaine auf die Bucht von Almyrida, Kreta.
+DE: Ein Zimmer für zwei mit Doppelbett, Küche und einer Terrasse mit Blick über die Olivenhaine auf die Bucht von Almyrida, Kreta.
 
-DE-317
+DE-319
 EN: Queen room · sea view
 DE: Doppelzimmer · Meerblick
 
-DE-318
+DE-320
 EN: 36 m² · queen bed · kitchen · terrace with a sea view
-DE: 36 m² · Queen-Size-Bett · Küche · Terrasse mit Meerblick
+DE: 36 m² · Doppelbett · Küche · Terrasse mit Meerblick
 
-DE-319
+DE-321
 EN: Terrace · sea view
 DE: Terrasse · Meerblick
 
-DE-320   (Bildbeschreibung)
+DE-322   (Bildbeschreibung)
 EN: Guests on a Superior Room terrace looking over the bay
 DE: Gäste auf der Terrasse eines Superior-Zimmers mit Blick über die Bucht
 
-DE-321
+DE-323
 EN: Golden hour on the terrace
 DE: Goldene Stunde auf der Terrasse
 
-DE-322   (Bildbeschreibung)
+DE-324   (Bildbeschreibung)
 EN: Two guests having coffee on the terrace with the bay behind them
 DE: Zwei Gäste beim Kaffee auf der Terrasse, hinter ihnen die Bucht
 
-DE-323
+DE-325
 EN: Coffee with a view of the bay
 DE: Kaffee mit Blick auf die Bucht
 
-DE-324   (Bildbeschreibung)
+DE-326   (Bildbeschreibung)
 EN: A guest on the bed in a bright room
 DE: Ein Gast auf dem Bett in einem hellen Zimmer
 
-DE-325
+DE-327
 EN: Evening on the terrace
 DE: Abend auf der Terrasse
 
-DE-326   (Bildbeschreibung)
+DE-328   (Bildbeschreibung)
 EN: The kitchen of a Superior Room with the dining table
 DE: Die Küche eines Superior-Zimmers mit dem Esstisch
 
-DE-327   (Bildbeschreibung)
+DE-329   (Bildbeschreibung)
 EN: The bathroom of a Superior Room with a walk-in shower
 DE: Das Bad eines Superior-Zimmers mit ebenerdiger Dusche
 
-DE-328
+DE-330
 EN: Our rooms with a view of the sea. The terrace looks over the olive groves to the bay of Almyrida, with a table for two for morning coffee and an evening glass of wine. Inside: a queen bed and a kitchen.
-DE: Unsere Zimmer mit Blick aufs Meer. Die Terrasse blickt über die Olivenhaine auf die Bucht von Almyrida, mit einem Tisch für zwei für den Morgenkaffee und ein Glas Wein am Abend. Drinnen: ein Queen-Size-Bett und eine Küche.
+DE: Unsere Zimmer mit Blick aufs Meer. Von der Terrasse schauen Sie über die Olivenhaine auf die Bucht von Almyrida; dort steht ein Tisch für zwei, für den Morgenkaffee und ein Glas Wein am Abend. Drinnen: ein Doppelbett und eine Küche.
 
-DE-329
+DE-331
 EN: Sea view over the bay
 DE: Meerblick über die Bucht
 
-DE-330
+DE-332
 EN: Kitchen: [hob, fridge, kettle]
 DE: Küche: [hob, fridge, kettle]
 
-DE-331
+DE-333
 EN: Private terrace with a table for two
 DE: Eigene Terrasse mit einem Tisch für zwei
 
-DE-332   (Karte oder Kalender)
+DE-334   (Karte oder Kalender)
 EN: Bedroom 4
 DE: Schlafzimmer 4
 
@@ -1425,279 +1433,279 @@ DE: Schlafzimmer 4
 SEITE /de/ferienvilla-eudora/
 ========================================================================
 
-DE-333   (Seitentitel)
+DE-335   (Seitentitel)
 EN: Villa Eudora · Almyrida, Crete
 DE: Villa Eudora · Almyrida, Kreta
 
-DE-334   (Google)
+DE-336   (Google)
 EN: Villa Eudora in Almyrida, Crete: five bedrooms for up to 11 guests, a private pool and a long table on the terrace, about 250 m from the sea.
-DE: Villa Eudora in Almyrida auf Kreta: fünf Schlafzimmer für bis zu 11 Gäste, privater Pool und ein langer Tisch auf der Terrasse, etwa 250 m vom Meer.
+DE: Villa Eudora in Almyrida auf Kreta: fünf Schlafzimmer für bis zu 11 Gäste, privater Pool und ein langer Tisch auf der Terrasse, etwa 250 m vom Meer entfernt.
 
-DE-335   (Vorlesetext)
+DE-337   (Vorlesetext)
 EN: Villa Eudora, home
 DE: Villa Eudora, Startseite
 
-DE-336
+DE-338
 EN: 5 bedrooms · up to 11 guests · private pool · 256 m²
 DE: 5 Schlafzimmer · bis zu 11 Gäste · privater Pool · 256 m²
 
-DE-337
+DE-339
 EN: Scroll to see the house
 DE: Scrollen Sie, um das Haus zu sehen
 
-DE-338   (Bildbeschreibung)
+DE-340   (Bildbeschreibung)
 EN: A long table set on the villa terrace above the bay
 DE: Ein gedeckter langer Tisch auf der Terrasse der Villa über der Bucht
 
-DE-339
+DE-341
 EN: The long table on the terrace
 DE: Der lange Tisch auf der Terrasse
 
-DE-340
+DE-342
 EN: Terrace above the bay
 DE: Terrasse über der Bucht
 
-DE-341
+DE-343
 EN: Private pool at dusk
 DE: Privater Pool in der Dämmerung
 
-DE-342   (Bildbeschreibung)
+DE-344   (Bildbeschreibung)
 EN: Four friends with wine on the villa terrace, the bay behind
 DE: Vier Freunde mit Wein auf der Terrasse der Villa, dahinter die Bucht
 
-DE-343
+DE-345
 EN: Friends on the terrace
 DE: Freunde auf der Terrasse
 
-DE-344   (Bildbeschreibung)
+DE-346   (Bildbeschreibung)
 EN: A long table at the villa at dusk
-DE: Ein langer Tisch an der Villa in der Dämmerung
+DE: Ein langer Tisch vor der Villa in der Dämmerung
 
-DE-345
+DE-347
 EN: Evenings with friends
 DE: Abende mit Freunden
 
-DE-346   (Bildbeschreibung)
+DE-348   (Bildbeschreibung)
 EN: Friends at dinner on the terrace with the bay behind
 DE: Freunde beim Abendessen auf der Terrasse, dahinter die Bucht
 
-DE-347
+DE-349
 EN: Dinner at sunset
 DE: Abendessen bei Sonnenuntergang
 
-DE-348   (Bildbeschreibung)
+DE-350   (Bildbeschreibung)
 EN: A bottle of Cretan red and a glass on the dinner table
 DE: Eine Flasche kretischer Rotwein und ein Glas auf dem gedeckten Tisch
 
-DE-349
+DE-351
 EN: The table is set
 DE: Der Tisch ist gedeckt
 
-DE-350   (Überschrift)
+DE-352   (Überschrift)
 EN: The house
 DE: Das Haus
 
-DE-351
+DE-353
 EN: A stone villa on the hill above Almyrida, made for a family or friends travelling together. Five bedrooms, a private pool and a long terrace with a table that seats everyone, looking over the bay. The sea is about 250 m away, and our hotel’s court and pool are a four-minute drive.
 DE: Eine Steinvilla am Hang über Almyrida, gemacht für Familien oder Freunde, die zusammen reisen. Fünf Schlafzimmer, ein privater Pool und eine lange Terrasse mit einem Tisch für alle, mit Blick über die Bucht. Das Meer ist etwa 250 m entfernt, und zu Tennisplatz und Pool unseres Hotels sind es vier Autominuten.
 
-DE-352
+DE-354
 EN: House size
 DE: Größe des Hauses
 
-DE-353
+DE-355
 EN: Up to 11, any age
-DE: Bis zu 11, jeden Alters
+DE: Bis zu 11 Gäste jeden Alters
 
-DE-354
+DE-356
 EN: Over the bay
 DE: Blick über die Bucht
 
-DE-355
+DE-357
 EN: Full kitchen: hob, oven, dishwasher, microwave
 DE: Voll ausgestattete Küche: Kochfeld, Backofen, Geschirrspüler, Mikrowelle
 
-DE-356
+DE-358
 EN: Terrace with a table for [12]
 DE: Terrasse mit einem Tisch für [12]
 
-DE-357
+DE-359
 EN: Bathrooms
 DE: Bäder
 
-DE-358
+DE-360
 EN: 6: one with every bedroom, plus a guest WC
-DE: 6: eines zu jedem Schlafzimmer, dazu ein Gäste-WC
+DE: 6: eines pro Schlafzimmer, dazu ein Gäste-WC
 
-DE-359
+DE-361
 EN: Beds
 DE: Betten
 
-DE-360
+DE-362
 EN: Private, 38 m²
 DE: Privat, 38 m²
 
-DE-361
+DE-363
 EN: About 250 m
 DE: Etwa 250 m
 
-DE-362
+DE-364
 EN: In every bedroom
 DE: In jedem Schlafzimmer
 
-DE-363
+DE-365
 EN: On site, for one car
 DE: Auf dem Grundstück, für ein Auto
 
-DE-364
+DE-366
 EN: On request, no extra charge
 DE: Auf Anfrage, ohne Aufpreis
 
-DE-365
+DE-367
 EN: Hotel court and pool
 DE: Tennisplatz und Pool des Hotels
 
-DE-366
+DE-368
 EN: Free, 4 min by car
 DE: Kostenlos, 4 Min. mit dem Auto
 
-DE-367
+DE-369
 EN: Minimum stay
 DE: Mindestaufenthalt
 
-DE-368
+DE-370
 EN: Linen and cleaning
 DE: Bettwäsche und Reinigung
 
-DE-369
+DE-371
 EN: Included: cleaning and fresh towels twice a week, bed linen once a week
-DE: Inklusive: Reinigung und frische Handtücher zweimal pro Woche, Bettwäsche einmal pro Woche
+DE: Inklusive: Reinigung und frische Handtücher zweimal pro Woche, Bettwäschewechsel einmal pro Woche
 
-DE-370
+DE-372
 EN: Welcome, see below
 DE: Willkommen, siehe unten
 
-DE-371
+DE-373
 EN: Room for up to 11 guests. Every bedroom has its own bathroom; three open onto a balcony with views of the sea and the mountains.
-DE: Platz für bis zu 11 Gäste. Jedes Schlafzimmer hat ein eigenes Bad, drei führen auf einen Balkon mit Blick auf das Meer und die Berge.
+DE: Platz für bis zu 11 Gäste. Jedes Schlafzimmer hat ein eigenes Bad; drei führen auf einen Balkon mit Blick auf das Meer und die Berge.
 
-DE-372
+DE-374
 EN: [King bed] · Own bathroom · Door to the terrace
 DE: [King bed] · Eigenes Bad · Tür zur Terrasse
 
-DE-373
+DE-375
 EN: [King bed] · Own bathroom · [Sea-view balcony]
 DE: [King bed] · Eigenes Bad · [Sea-view balcony]
 
-DE-374   (Überschrift)
+DE-376   (Überschrift)
 EN: Bedroom 3
 DE: Schlafzimmer 3
 
-DE-375
+DE-377
 EN: [Double bed] · Own bathroom · [Sea-view balcony]
 DE: [Double bed] · Eigenes Bad · [Sea-view balcony]
 
-DE-376
+DE-378
 EN: [Two singles] · Own bathroom · [Sea-view balcony]
 DE: [Two singles] · Eigenes Bad · [Sea-view balcony]
 
-DE-377
+DE-379
 EN: [Two singles] · Own bathroom
 DE: [Two singles] · Eigenes Bad
 
-DE-378   (Vorlesetext)
+DE-380   (Vorlesetext)
 EN: Drawing of the villa: ground floor, upper floor and the garden with the pool
 DE: Zeichnung der Villa: Erdgeschoss, Obergeschoss und der Garten mit dem Pool
 
-DE-379
+DE-381
 EN: Floor by floor
 DE: Etage für Etage
 
-DE-380   (Überschrift)
+DE-382   (Überschrift)
 EN: How the house works
 DE: So ist das Haus aufgeteilt
 
-DE-381   (Button)
+DE-383   (Button)
 EN: Ground floor
 DE: Erdgeschoss
 
-DE-382   (Button)
+DE-384   (Button)
 EN: Open-plan living room, kitchen and dining room opening onto the terrace; bedroom 1 with its own bathroom, a guest WC and a storage room.
-DE: Offener Wohnbereich mit Küche und Esszimmer und Zugang zur Terrasse; Schlafzimmer 1 mit eigenem Bad, ein Gäste-WC und ein Abstellraum.
+DE: Offener Wohnbereich mit Küche und Essbereich, Zugang zur Terrasse; Schlafzimmer 1 mit eigenem Bad, ein Gäste-WC und ein Abstellraum.
 
-DE-383   (Button)
+DE-385   (Button)
 EN: Upper floor
 DE: Obergeschoss
 
-DE-384   (Button)
+DE-386   (Button)
 EN: Bedrooms 2 to 5, each with its own bathroom; three open onto a balcony with views of the sea and the mountains.
 DE: Schlafzimmer 2 bis 5, jedes mit eigenem Bad; drei führen auf einen Balkon mit Blick auf das Meer und die Berge.
 
-DE-385   (Button)
+DE-387   (Button)
 EN: Private pool with sunbeds, a barbecue area, a wooden pergola, an outdoor oven, a lawn and parking. A stone wall runs round the whole plot.
-DE: Privater Pool mit Liegen, Grillplatz, Holzpergola, Außenofen, Rasen und Parkplatz. Eine Steinmauer umgibt das ganze Grundstück.
+DE: Privater Pool mit Liegen, Grillplatz, Holzpergola, Gartenofen, Rasen und Parkplatz. Eine Steinmauer umgibt das ganze Grundstück.
 
-DE-386
+DE-388
 EN: Small weddings, birthdays and family reunions: up to [..] guests at one table above the bay.
 DE: Kleine Hochzeiten, Geburtstage und Familientreffen: bis zu [..] Gäste an einem Tisch über der Bucht.
 
-DE-387   (Button)
+DE-389   (Button)
 EN: Plan a gathering
-DE: Eine Feier planen
+DE: Feier planen
 
-DE-388
+DE-390
 EN: Write on WhatsApp
 DE: Auf WhatsApp schreiben
 
-DE-389
+DE-391
 EN: Dinner at sunset on the terrace
 DE: Abendessen bei Sonnenuntergang auf der Terrasse
 
-DE-390   (Bildbeschreibung)
+DE-392   (Bildbeschreibung)
 EN: Relief map of Apokoronas: the villa and the hotel above Almyrida bay, Chania and the airport to the north-west
 DE: Reliefkarte von Apokoronas: die Villa und das Hotel über der Bucht von Almyrida, Chania und der Flughafen im Nordwesten
 
-DE-391
+DE-393
 EN: Amour Relax Hotel · 4 min
 DE: Amour Relax Hotel · 4 Min.
 
-DE-392
+DE-394
 EN: 4 min by car
 DE: 4 Min. mit dem Auto
 
-DE-393
+DE-395
 EN: [… min] on foot
 DE: [… min] zu Fuß
 
-DE-394
+DE-396
 EN: 45 min
 DE: 45 Min.
 
-DE-395   (Überschrift)
+DE-397   (Überschrift)
 EN: Or stay at the hotel
 DE: Oder im Hotel wohnen
 
-DE-396
+DE-398
 EN: All rooms at the hotel
 DE: Alle Zimmer im Hotel
 
-DE-397
+DE-399
 EN: From €%s a night for the whole villa
 DE: Ab %s € pro Nacht für die ganze Villa
 
-DE-398
+DE-400
 EN: Around
 DE: Umgebung
 
-DE-399
+DE-401
 EN: Court and pool at the hotel
 DE: Tennisplatz und Pool im Hotel
 
-DE-400   (Karte oder Kalender)
+DE-402   (Karte oder Kalender)
 EN: Barbecue
 DE: Grill
 
-DE-401   (Karte oder Kalender)
+DE-403   (Karte oder Kalender)
 EN: Long tables, long evenings
 DE: Lange Tafeln, lange Abende
 
@@ -1706,139 +1714,139 @@ DE: Lange Tafeln, lange Abende
 SEITE /de/tennisplatz-und-pool/
 ========================================================================
 
-DE-402   (Google)
+DE-404   (Google)
 EN: Our own tennis court, lit in the evening, and a pool with a sun terrace, free for every guest of the hotel and of Villa Eudora.
 DE: Unser eigener Tennisplatz, abends beleuchtet, und ein Pool mit Sonnenterrasse, kostenlos für alle Gäste des Hotels und der Villa Eudora.
 
-DE-403   (Bildbeschreibung)
+DE-405   (Bildbeschreibung)
 EN: A serve on the hotel court at sunset
-DE: Ein Aufschlag auf dem Hotelplatz bei Sonnenuntergang
+DE: Ein Aufschlag auf dem Tennisplatz des Hotels bei Sonnenuntergang
 
-DE-404   (Überschrift)
+DE-406   (Überschrift)
 EN: Game, set, sunset
 DE: Spiel, Satz, Sonnenuntergang
 
-DE-405
+DE-407
 EN: Our own tennis court and a pool with a sun terrace, free for every guest of the hotel and the villa.
 DE: Unser eigener Tennisplatz und ein Pool mit Sonnenterrasse, kostenlos für alle Gäste des Hotels und der Villa.
 
-DE-406
+DE-408
 EN: Free · floodlit · rackets to borrow · [07:00–23:00] · [surface]
 DE: Kostenlos · mit Flutlicht · Schläger zum Ausleihen · [07:00–23:00] · [surface]
 
-DE-407
+DE-409
 EN: Book a court slot on WhatsApp
-DE: Platzzeit auf WhatsApp buchen
+DE: Platz per WhatsApp reservieren
 
-DE-408   (Bildbeschreibung)
+DE-410   (Bildbeschreibung)
 EN: The court lit after sunset, seen from above
 DE: Der beleuchtete Tennisplatz nach Sonnenuntergang, von oben
 
-DE-409
+DE-411
 EN: Our own court in the middle of the estate. Play before the heat or after it: the lights come on when the sun goes down.
-DE: Unser eigener Platz mitten auf dem Gelände. Spielen Sie vor der Hitze oder danach: Wenn die Sonne untergeht, geht das Licht an.
+DE: Unser eigener Platz mitten in der Anlage. Spielen Sie vor der Hitze oder danach: Wenn die Sonne untergeht, geht das Licht an.
 
-DE-410
+DE-412
 EN: Day
 DE: Tag
 
-DE-411   (Überschrift)
+DE-413   (Überschrift)
 EN: Quiet days by the water
 DE: Ruhige Tage am Wasser
 
-DE-412
+DE-414
 EN: Sunbeds by day, daybeds for the slow hours, lights for a late swim.
-DE: Liegen für den Tag, Daybeds für die langsamen Stunden, Licht für ein spätes Bad.
+DE: Liegen für den Tag, Daybeds für ruhige Stunden, Licht für ein spätes Bad.
 
-DE-413
+DE-415
 EN: Sunbeds and parasols
 DE: Liegen und Sonnenschirme
 
-DE-414
+DE-416
 EN: Along the limestone wall, for the long middle of the day.
 DE: Entlang der Kalksteinmauer, für die langen Mittagsstunden.
 
-DE-415
+DE-417
 EN: Daybeds with white curtains
 DE: Daybeds mit weißen Vorhängen
 
-DE-416
+DE-418
 EN: Shade, a book and a slow afternoon above the court.
-DE: Schatten, ein Buch und ein langsamer Nachmittag über dem Tennisplatz.
+DE: Schatten, ein Buch und ein ruhiger Nachmittag über dem Tennisplatz.
 
-DE-417
+DE-419
 EN: Lit after dark
 DE: Abends beleuchtet
 
-DE-418
+DE-420
 EN: Underwater lights for a late swim. [Open from … to …] · [pool towels]
 DE: Unterwasserlicht für ein spätes Bad. [Open from … to …] · [pool towels]
 
-DE-419   (Bildbeschreibung)
+DE-421   (Bildbeschreibung)
 EN: The pool, the parasols and the sun terrace from above
 DE: Pool, Sonnenschirme und Sonnenterrasse von oben
 
-DE-420
+DE-422
 EN: The estate from above
-DE: Das Gelände von oben
+DE: Die Anlage von oben
 
-DE-421   (Überschrift)
+DE-423   (Überschrift)
 EN: Everything a few steps apart
 DE: Alles nur ein paar Schritte entfernt
 
-DE-422
+DE-424
 EN: Rooms on terraces stepping down the hill, the court in the middle, the pool above it and olive groves all around. Tap a place on the photo to see it.
 DE: Zimmer auf Terrassen am Hang, der Tennisplatz in der Mitte, der Pool darüber und ringsum Olivenhaine. Tippen Sie auf einen Ort im Foto, um ihn zu sehen.
 
-DE-423   (Vorlesetext)
+DE-425   (Vorlesetext)
 EN: The hotel from above: the tennis court in the middle, the pool and sun terrace above it, the daybeds between them, rooms on terraces on both sides, lawns, a barbecue corner and an olive grove below
 DE: Das Hotel von oben: der Tennisplatz in der Mitte, darüber Pool und Sonnenterrasse, dazwischen die Daybeds, Zimmer auf Terrassen zu beiden Seiten, Rasenflächen, eine Grillecke und darunter ein Olivenhain
 
-DE-424   (Button)
+DE-426   (Button)
 EN: Lawns
 DE: Rasenflächen
 
-DE-425
+DE-427
 EN: The pool and its limestone sun terrace, with sunbeds and parasols. Lit after dark for a late swim.
 DE: Der Pool und seine Sonnenterrasse aus Kalkstein, mit Liegen und Sonnenschirmen. Abends beleuchtet für ein spätes Bad.
 
-DE-426
+DE-428
 EN: Our own court, free for guests and lit in the evening.
 DE: Unser eigener Platz, kostenlos für Gäste und abends beleuchtet.
 
-DE-427
+DE-429
 EN: Four daybeds with white curtains above the court.
 DE: Vier Daybeds mit weißen Vorhängen über dem Tennisplatz.
 
-DE-428
+DE-430
 EN: The barbecue corner right next to the court, for long evenings outside.
 DE: Die Grillecke direkt neben dem Tennisplatz, für lange Abende draußen.
 
-DE-429
+DE-431
 EN: Lawns between the terraces, with places to sit: a quiet corner in the shade with a book.
-DE: Rasen zwischen den Terrassen, mit Sitzplätzen: eine ruhige Ecke im Schatten mit einem Buch.
+DE: Rasenflächen zwischen den Terrassen, mit Sitzplätzen: eine ruhige Ecke im Schatten mit einem Buch.
 
-DE-430
+DE-432
 EN: Olive groves around the hotel, with paths to walk at golden hour.
 DE: Olivenhaine rund um das Hotel, mit Wegen für einen Spaziergang zur goldenen Stunde.
 
-DE-431   (Vorlesetext)
+DE-433   (Vorlesetext)
 EN: Places on the photo
 DE: Orte auf dem Foto
 
-DE-432
+DE-434
 EN: In every stay
-DE: Bei jedem Aufenthalt
+DE: Immer inklusive
 
-DE-433   (Überschrift)
+DE-435   (Überschrift)
 EN: Pack a swimsuit, leave the racket
 DE: Badesachen einpacken, den Schläger zu Hause lassen
 
-DE-434
+DE-436
 EN: The court and the pool are free for every guest, in the rooms and at the villa. Rackets and balls are waiting at the court.
 DE: Tennisplatz und Pool sind kostenlos für alle Gäste, in den Zimmern wie in der Villa. Schläger und Bälle warten am Platz.
 
-DE-435   (Karte oder Kalender)
+DE-437   (Karte oder Kalender)
 EN: Morning sets, evening sets
 DE: Sätze am Morgen, Sätze am Abend
 
@@ -1847,163 +1855,163 @@ DE: Sätze am Morgen, Sätze am Abend
 SEITE /de/kreta-reisefuehrer/
 ========================================================================
 
-DE-436   (Seitentitel)
+DE-438   (Seitentitel)
 EN: Almyrida and Crete guide · Amour Relax Hotel
 DE: Almyrida und Kreta: Reiseführer · Amour Relax Hotel
 
-DE-437   (Google)
+DE-439   (Google)
 EN: Beaches, gorges and harbours of west Crete with honest drive times from Almyrida: the village beach 1.2 km on foot, Chania 23 km.
-DE: Strände, Schluchten und Häfen im Westen Kretas mit ehrlichen Fahrzeiten ab Almyrida: der Dorfstrand 1,2 km zu Fuß, Chania 23 km.
+DE: Strände, Schluchten und Häfen im Westen Kretas mit realistischen Fahrzeiten ab Almyrida: der Dorfstrand 1,2 km zu Fuß, Chania 23 km.
 
-DE-438   (Überschrift)
+DE-440   (Überschrift)
 EN: Your home base for Crete
-DE: Ihr Zuhause für Kreta
+DE: Ihr Zuhause auf Kreta
 
-DE-439
+DE-441
 EN: The places we send our guests to, with honest drive times from the hotel. Out to the gorges by day, home by golden hour.
-DE: Die Orte, die wir unseren Gästen empfehlen, mit ehrlichen Fahrzeiten ab dem Hotel. Tagsüber in die Schluchten, zur goldenen Stunde zurück.
+DE: Die Orte, die wir unseren Gästen empfehlen, mit realistischen Fahrzeiten ab dem Hotel. Tagsüber in die Schluchten, zur goldenen Stunde zurück.
 
-DE-440   (Vorlesetext)
+DE-442   (Vorlesetext)
 EN: Map of Crete with day trips from the hotel
-DE: Karte von Kreta mit Tagesausflügen ab dem Hotel
+DE: Karte von Kreta mit Ausflugszielen rund um das Hotel
 
-DE-441   (Bildbeschreibung)
+DE-443   (Bildbeschreibung)
 EN: Relief map of Crete with the hotel in Almyrida and day trips around it
-DE: Reliefkarte von Kreta mit dem Hotel in Almyrida und Tagesausflügen in der Umgebung
+DE: Reliefkarte von Kreta mit dem Hotel in Almyrida und Ausflugszielen in der Umgebung
 
-DE-442   (Bildbeschreibung)
+DE-444   (Bildbeschreibung)
 EN: The small island off Almyrida
 DE: Die kleine Insel vor Almyrida
 
-DE-443   (Button)
+DE-445   (Button)
 EN: Open the map
 DE: Karte öffnen
 
-DE-444   (Vorlesetext)
+DE-446   (Vorlesetext)
 EN: Close the map
 DE: Karte schließen
 
-DE-445
+DE-447
 EN: Scroll to zoom, drag to move
 DE: Scrollen zum Zoomen, ziehen zum Verschieben
 
-DE-446
+DE-448
 EN: Pinch to zoom, tap a place
 DE: Mit zwei Fingern zoomen, auf einen Ort tippen
 
-DE-447
+DE-449
 EN: On foot from the hotel
 DE: Zu Fuß vom Hotel
 
-DE-448
+DE-450
 EN: The village beach is 1.2 km away, about 15 minutes on foot: a sandy bay with tavernas along the water and a small island off the shore. Kalyves, the next village, is 6 km along the coast.
-DE: Der Dorfstrand ist 1,2 km entfernt, etwa 15 Minuten zu Fuß: eine Sandbucht mit Tavernen am Wasser und einer kleinen Insel vor der Küste. Kalyves, das nächste Dorf, liegt 6 km entlang der Küste.
+DE: Der Dorfstrand ist 1,2 km entfernt, etwa 15 Minuten zu Fuß: eine Sandbucht mit Tavernen am Wasser und einer kleinen Insel vor der Küste. Kalyves, das nächste Dorf, liegt 6 km weiter an der Küste.
 
-DE-449
+DE-451
 EN: A sandy bay with tavernas along the water and a small island off the shore.
 DE: Eine Sandbucht mit Tavernen am Wasser und einer kleinen Insel vor der Küste.
 
-DE-450
+DE-452
 EN: 1.2 km · 15 min on foot
 DE: 1,2 km · 15 Min. zu Fuß
 
-DE-451
+DE-453
 EN: 6 km · 15 min by car
 DE: 6 km · 15 Min. mit dem Auto
 
-DE-452
+DE-454
 EN: 15 min
 DE: 15 Min.
 
-DE-453
+DE-455
 EN: on foot to the beach, 1.2 km
 DE: zu Fuß zum Strand, 1,2 km
 
-DE-454
+DE-456
 EN: to Kalyves, 15 min by car
 DE: nach Kalyves, 15 Min. mit dem Auto
 
-DE-455
+DE-457
 EN: Days out
 DE: Ausflüge
 
-DE-456
+DE-458
 EN: Gorges, harbours and monasteries, all within an easy drive.
 DE: Schluchten, Häfen und Klöster, alle bequem mit dem Auto erreichbar.
 
-DE-457   (Vorlesetext)
+DE-459   (Vorlesetext)
 EN: %1$s: %2$s, %3$s. Point at it or focus it to see the road from the hotel.
-DE: %1$s: %2$s, %3$s. Zeigen Sie darauf oder wählen Sie es aus, um den Weg vom Hotel zu sehen.
+DE: %1$s: %2$s, %3$s. Zeigen Sie darauf oder wählen Sie es aus, um die Route ab dem Hotel zu sehen.
 
-DE-458
+DE-460
 EN: The road from the hotel
-DE: Der Weg vom Hotel
+DE: Die Route ab dem Hotel
 
-DE-459
+DE-461
 EN: go early, little shade
 DE: früh losfahren, wenig Schatten
 
-DE-460
+DE-462
 EN: a full day on foot, May to October
 DE: ein ganzer Tag zu Fuß, Mai bis Oktober
 
-DE-461
+DE-463
 EN: the island's only lake
 DE: der einzige See der Insel
 
-DE-462
+DE-464
 EN: a 16th-century monastery
 DE: ein Kloster aus dem 16. Jahrhundert
 
-DE-463   (Überschrift)
+DE-465   (Überschrift)
 EN: Getting here and around
-DE: Anreise und Fortbewegung
+DE: Anreise und Mobilität vor Ort
 
-DE-464   (Überschrift)
+DE-466   (Überschrift)
 EN: From Chania airport
 DE: Vom Flughafen Chania
 
-DE-465
+DE-467
 EN: [… km · … min] by car to the hotel.
 DE: [… km · … min] mit dem Auto bis zum Hotel.
 
-DE-466   (Überschrift)
+DE-468   (Überschrift)
 EN: From Heraklion airport
 DE: Vom Flughafen Heraklion
 
-DE-467
+DE-469
 EN: [… km · … hr] by car along the north coast.
 DE: [… km · … hr] mit dem Auto entlang der Nordküste.
 
-DE-468   (Überschrift)
+DE-470   (Überschrift)
 EN: A car when you land
-DE: Ein Mietwagen bei der Ankunft
+DE: Mietwagen direkt am Flughafen
 
-DE-469
+DE-471
 EN: Our partner can have a hire car waiting at the airport. Ask us when you book.
 DE: Unser Partner stellt Ihnen gern einen Mietwagen am Flughafen bereit. Fragen Sie uns bei der Buchung.
 
-DE-470   (Überschrift)
+DE-472   (Überschrift)
 EN: Without a car
 DE: Ohne Auto
 
-DE-471   (Karte oder Kalender)
+DE-473   (Karte oder Kalender)
 EN: Heraklion airport
 DE: Flughafen Heraklion
 
-DE-472   (Karte oder Kalender)
+DE-474   (Karte oder Kalender)
 EN: Almyrida beach 1.2 km on foot · Kalyves 6 km
 DE: Strand von Almyrida 1,2 km zu Fuß · Kalyves 6 km
 
-DE-473   (Karte oder Kalender)
+DE-475   (Karte oder Kalender)
 EN: The village beach and tavernas of Almyrida are 15 minutes on foot. Everything else on this map is a day out.
 DE: Strand und Tavernen von Almyrida sind 15 Minuten zu Fuß entfernt. Alles andere auf dieser Karte ist ein Tagesausflug.
 
-DE-474   (Karte oder Kalender)
+DE-476   (Karte oder Kalender)
 EN: harbour and old town
 DE: Hafen und Altstadt
 
-DE-475   (Karte oder Kalender)
+DE-477   (Karte oder Kalender)
 EN: fortress and old town
 DE: Festung und Altstadt
 
@@ -2012,143 +2020,143 @@ DE: Festung und Altstadt
 SEITE /de/fragen/
 ========================================================================
 
-DE-476   (Google)
+DE-478   (Google)
 EN: Check-in and check-out, children, pets, the breakfast basket, the court, the pool and the villa: what guests ask us before they arrive.
 DE: Check-in und Check-out, Kinder, Haustiere, Frühstückskorb, Tennisplatz, Pool und Villa: was Gäste uns vor der Anreise fragen.
 
-DE-477
+DE-479
 EN: Everything guests usually ask us before they arrive. If your question is not here, write to us on WhatsApp.
 DE: Alles, was Gäste uns vor der Anreise meist fragen. Wenn Ihre Frage nicht dabei ist, schreiben Sie uns auf WhatsApp.
 
-DE-478   (Vorlesetext)
+DE-480   (Vorlesetext)
 EN: Topics
 DE: Themen
 
-DE-479
+DE-481
 EN: Booking and payment
 DE: Buchung und Bezahlung
 
-DE-480
+DE-482
 EN: Arrival and stay
 DE: Anreise und Aufenthalt
 
-DE-481
+DE-483
 EN: Children and pets
 DE: Kinder und Haustiere
 
-DE-482
+DE-484
 EN: Is the price the same as on Booking.com?
 DE: Ist der Preis derselbe wie auf Booking.com?
 
-DE-483
+DE-485
 EN: Yes. Our prices here are the same as on Booking.com, and you pay us directly, with no middleman.
 DE: Ja. Unsere Preise hier sind dieselben wie auf Booking.com, und Sie zahlen direkt an uns, ohne Vermittler.
 
-DE-484
+DE-486
 EN: When do I pay?
 DE: Wann bezahle ich?
 
-DE-485
+DE-487
 EN: In full when you book, by card. You receive a confirmation and an invoice by email.
 DE: Vollständig bei der Buchung, per Karte. Sie erhalten eine Bestätigung und eine Rechnung per E-Mail.
 
-DE-486
+DE-488
 EN: Can I cancel?
 DE: Kann ich stornieren?
 
-DE-487
+DE-489
 EN: Is the climate fee included?
 DE: Ist die Klimaabgabe enthalten?
 
-DE-488
+DE-490
 EN: Greece charges a climate resilience fee per room and night. It is paid at the hotel: [€… a night for a room, €… for the villa, April to October].
 DE: Griechenland erhebt pro Zimmer und Nacht eine Klimaabgabe (Klimaresilienzgebühr). Sie wird im Hotel bezahlt: [€… a night for a room, €… for the villa, April to October].
 
-DE-489
+DE-491
 EN: What time is check-in and check-out?
 DE: Wann sind Check-in und Check-out?
 
-DE-490
+DE-492
 EN: Check-in from 14:00, check-out by 11:00. [Ask us about an early arrival or a late departure; we will help if the room is free.]
 DE: Check-in ab 14:00 Uhr, Check-out bis 11:00 Uhr. [Ask us about an early arrival or a late departure; we will help if the room is free.]
 
-DE-491
+DE-493
 EN: Is breakfast included?
 DE: Gibt es Frühstück?
 
-DE-492
+DE-494
 EN: We do not serve breakfast: every room has its own kitchen. A breakfast basket from our partner bakery costs €15 for two; order it the day before.
 DE: Wir servieren kein Frühstück: Jedes Zimmer hat eine eigene Küche. Ein Frühstückskorb von unserer Partnerbäckerei kostet 15 € für zwei; bitte am Vortag bestellen.
 
-DE-493
+DE-495
 EN: Is there parking?
 DE: Gibt es Parkplätze?
 
-DE-494
+DE-496
 EN: Do you welcome children?
 DE: Sind Kinder willkommen?
 
-DE-495
+DE-497
 EN: We welcome all guests. Our rooms are best suited to guests aged 12 and over; for families with younger children, Villa Eudora has room for everyone.
 DE: Wir heißen alle Gäste willkommen. Unsere Zimmer eignen sich am besten für Gäste ab 12 Jahren; für Familien mit jüngeren Kindern bietet die Villa Eudora Platz für alle.
 
-DE-496
+DE-498
 EN: Can I bring my dog?
 DE: Darf ich meinen Hund mitbringen?
 
-DE-497
+DE-499
 EN: Yes, pets are welcome. [Size, number of pets and the fee to confirm.]
 DE: Ja, Haustiere sind willkommen. [Size, number of pets and the fee to confirm.]
 
-DE-498
+DE-500
 EN: Is the tennis court free?
 DE: Ist der Tennisplatz kostenlos?
 
-DE-499
+DE-501
 EN: Yes, for all guests of the hotel and the villa. Rackets and balls are there to borrow, and the court is lit in the evening.
 DE: Ja, für alle Gäste des Hotels und der Villa. Schläger und Bälle können Sie ausleihen, und abends ist der Platz beleuchtet.
 
-DE-500
+DE-502
 EN: When is the pool open?
 DE: Wann ist der Pool geöffnet?
 
-DE-501
+DE-503
 EN: Can we hold a wedding or a party at the villa?
 DE: Können wir in der Villa eine Hochzeit oder ein Fest feiern?
 
-DE-502
+DE-504
 EN: Yes, weddings and celebrations are welcome. Send us the date and the number of guests from the villa page.
-DE: Ja, Hochzeiten und Feiern sind willkommen. Schicken Sie uns das Datum und die Zahl der Gäste über die Seite der Villa.
+DE: Ja, Hochzeiten und Feiern sind willkommen. Schicken Sie uns das Datum und die Anzahl der Gäste über die Villa-Seite.
 
-DE-503
+DE-505
 EN: What is the shortest stay at the villa?
 DE: Wie lange ist der Mindestaufenthalt in der Villa?
 
-DE-504
+DE-506
 EN: These answers describe how we work and are not legal terms. The full booking terms are shown before payment.
-DE: Diese Antworten beschreiben, wie wir arbeiten, und sind keine rechtlichen Bedingungen. Die vollständigen Buchungsbedingungen sehen Sie vor der Zahlung.
+DE: Diese Antworten beschreiben, wie wir arbeiten, und sind keine rechtsverbindlichen Bedingungen. Die vollständigen Buchungsbedingungen sehen Sie vor der Zahlung.
 
-DE-505   (Überschrift)
+DE-507   (Überschrift)
 EN: Still wondering about something?
 DE: Noch eine Frage offen?
 
-DE-506   (Button)
+DE-508   (Button)
 EN: Email us
 DE: E-Mail schreiben
 
-DE-507   (Karte oder Kalender)
+DE-509   (Karte oder Kalender)
 EN: booking-terms
 DE: Buchungsbedingungen
 
-DE-508   (Karte oder Kalender)
+DE-510   (Karte oder Kalender)
 EN: Booking terms
 DE: Buchungsbedingungen
 
-DE-509   (Karte oder Kalender)
+DE-511   (Karte oder Kalender)
 EN: Payment
 DE: Bezahlung
 
-DE-510   (Karte oder Kalender)
+DE-512   (Karte oder Kalender)
 EN: Email
 DE: E-Mail
 
@@ -2157,107 +2165,111 @@ DE: E-Mail
 SEITE /de/kontakt/
 ========================================================================
 
-DE-511   (Google)
+DE-513   (Google)
 EN: How to reach us in Almyrida, Crete: WhatsApp, phone and email, and the way from Chania and Heraklion airports and Souda port.
 DE: So erreichen Sie uns in Almyrida auf Kreta: WhatsApp, Telefon und E-Mail, dazu die Anreise von den Flughäfen Chania und Heraklion und vom Hafen Souda.
 
-DE-512   (Überschrift)
+DE-514   (Überschrift)
 EN: Find us in Almyrida
 DE: So finden Sie uns in Almyrida
 
-DE-513
+DE-515
 EN: %1$s and %2$s, your hosts
 DE: %1$s und %2$s, Ihre Gastgeber
 
-DE-514
+DE-516
 EN: On site every day · English, Greek, [German]
 DE: Jeden Tag vor Ort · Englisch, Griechisch, [German]
 
-DE-515
+DE-517
 EN: The fastest way to reach us is WhatsApp: the hosts answer themselves, usually within the hour during the day.
 DE: Am schnellsten erreichen Sie uns über WhatsApp: Die Gastgeber antworten selbst, tagsüber meist innerhalb einer Stunde.
 
-DE-516
+DE-518
 EN: Phone
 DE: Telefon
 
-DE-517
+DE-519
 EN: Address
 DE: Adresse
 
-DE-518
+DE-520
 EN: Hosts on site
 DE: Gastgeber vor Ort
 
-DE-519   (Bildbeschreibung)
+DE-521   (Bildbeschreibung)
 EN: Relief map of Apokoronas: the hotel and the villa in Almyrida, Chania and the airport to the north-west
 DE: Reliefkarte von Apokoronas: das Hotel und die Villa in Almyrida, Chania und der Flughafen im Nordwesten
 
-DE-520
+DE-522
 EN: Villa Eudora · 4 min
 DE: Villa Eudora · 4 Min.
 
-DE-521
+DE-523
 EN: By plane
 DE: Mit dem Flugzeug
 
-DE-522
+DE-524
 EN: [… km · … min] by car. Our partner can have a hire car waiting when you land.
-DE: [… km · … min] mit dem Auto. Unser Partner stellt Ihnen bei der Landung gern einen Mietwagen bereit.
+DE: [… km · … min] mit dem Auto. Unser Partner stellt Ihnen nach der Landung gern einen Mietwagen bereit.
 
-DE-523
+DE-525
 EN: [… km · … hr] by car along the north coast road.
 DE: [… km · … hr] mit dem Auto über die Nordküstenstraße.
 
-DE-524
+DE-526
 EN: By ferry
 DE: Mit der Fähre
 
-DE-525   (Überschrift)
+DE-527   (Überschrift)
 EN: Souda port
 DE: Hafen Souda
 
-DE-526
+DE-528
 EN: [… km · … min] by car from the ferries from Piraeus.
 DE: [… km · … min] mit dem Auto vom Fährhafen, an dem die Fähren aus Piräus anlegen.
 
-DE-527
+DE-529
 EN: Your name
 DE: Ihr Name
 
-DE-528
+DE-530
 EN: Please add your name.
 DE: Bitte geben Sie Ihren Namen an.
 
-DE-529
+DE-531
 EN: Please add an email like name@example.com, so we can reply.
 DE: Bitte geben Sie eine E-Mail-Adresse wie name@example.com an, damit wir antworten können.
 
-DE-530   (Vorlesetext)
+DE-532
+EN: Dates
+DE: Reisedaten
+
+DE-533   (Vorlesetext)
 EN: e.g. 14 – 21 May
 DE: z. B. 14.–21. Mai
 
-DE-531   (Vorlesetext)
+DE-534   (Vorlesetext)
 EN: e.g. 2 adults
 DE: z. B. 2 Erwachsene
 
-DE-532
+DE-535
 EN: Please write a few words.
 DE: Bitte schreiben Sie ein paar Worte.
 
-DE-533   (Button)
+DE-536   (Button)
 EN: Send
 DE: Senden
 
-DE-534
+DE-537
 EN: privacy-policy
 DE: Datenschutzerklärung
 
-DE-535
+DE-538
 EN: Privacy policy
 DE: Datenschutzerklärung
 
-DE-536   (Karte oder Kalender)
+DE-539   (Karte oder Kalender)
 EN: Details
 DE: Angaben
 
@@ -2266,132 +2278,132 @@ DE: Angaben
 SEITE /de/buchen/
 ========================================================================
 
-DE-537   (Google)
+DE-540   (Google)
 EN: Choose your dates and book a room or Villa Eudora directly with the hosts, at the same price as on Booking.com.
-DE: Wählen Sie Ihre Daten und buchen Sie ein Zimmer oder die Villa Eudora direkt bei den Gastgebern, zum selben Preis wie auf Booking.com.
+DE: Wählen Sie Ihren Reisezeitraum und buchen Sie ein Zimmer oder die Villa Eudora direkt bei den Gastgebern, zum selben Preis wie auf Booking.com.
 
-DE-538   (Überschrift)
+DE-541   (Überschrift)
 EN: book
 DE: Ihren Aufenthalt buchen
 
-DE-539   (Überschrift)
+DE-542   (Überschrift)
 EN: Book your stay
 DE: Ihren Aufenthalt buchen
 
-DE-540
+DE-543
 EN: Same price as on Booking.com, paid securely by card.
-DE: Derselbe Preis wie auf Booking.com, sicher per Karte bezahlt.
+DE: Derselbe Preis wie auf Booking.com, sichere Zahlung per Karte.
 
-DE-541   (Vorlesetext)
+DE-544   (Vorlesetext)
 EN: Fewer guests
 DE: Weniger Gäste
 
-DE-542   (Vorlesetext)
+DE-545   (Vorlesetext)
 EN: More guests
 DE: Mehr Gäste
 
-DE-543   (Button)
+DE-546   (Button)
 EN: Search
 DE: Suchen
 
-DE-544   (Vorlesetext)
+DE-547   (Vorlesetext)
 EN: Choose your dates
-DE: Wählen Sie Ihre Daten
+DE: Reisezeitraum wählen
 
-DE-545   (Vorlesetext)
+DE-548   (Vorlesetext)
 EN: Previous month
 DE: Vorheriger Monat
 
-DE-546   (Vorlesetext)
+DE-549   (Vorlesetext)
 EN: Next month
 DE: Nächster Monat
 
-DE-547
+DE-550
 EN: Choose your dates: we show only what is free, with the price for your whole stay.
-DE: Wählen Sie Ihre Daten: Wir zeigen nur, was frei ist, mit dem Preis für Ihren ganzen Aufenthalt.
+DE: Wählen Sie Ihren Reisezeitraum: Wir zeigen nur, was frei ist, mit dem Preis für Ihren gesamten Aufenthalt.
 
-DE-548
+DE-551
 EN: A queen bed, a kitchenette and a quiet start to the day.
-DE: Ein Queen-Size-Bett, eine Kochnische und ein ruhiger Start in den Tag.
+DE: Ein Doppelbett, eine Kochnische und ein ruhiger Start in den Tag.
 
-DE-549
+DE-552
 EN: Climate fee paid at the hotel
 DE: Klimaabgabe zahlbar im Hotel
 
-DE-550
+DE-553
 EN: Free cancellation until %s days before arrival · climate fee paid at the hotel
 DE: Kostenlose Stornierung bis %s Tage vor Anreise · Klimaabgabe zahlbar im Hotel
 
-DE-551   (Button)
+DE-554   (Button)
 EN: Select
 DE: Auswählen
 
-DE-552
+DE-555
 EN: More room, a full kitchen and a view over the pool.
 DE: Mehr Platz, eine voll ausgestattete Küche und Blick auf den Pool.
 
-DE-553
+DE-556
 EN: A terrace of your own with the sea in front of it.
-DE: Eine eigene Terrasse mit dem Meer davor.
+DE: Eine eigene Terrasse, vor Ihnen das Meer.
 
-DE-554
+DE-557
 EN: A stone house for family and friends, four minutes from the hotel.
-DE: Ein Steinhaus für Familie und Freunde, vier Minuten vom Hotel.
+DE: Ein Steinhaus für Familie und Freunde, vier Autominuten vom Hotel.
 
-DE-555
+DE-558
 EN: Test booking engine: the prices are the price from × nights; Select opens the thank-you page as if paid
 DE: Test-Buchungssystem: Die Preise sind „ab“-Preis × Nächte; „Auswählen“ öffnet die Dankesseite wie nach der Zahlung
 
-DE-556
+DE-559
 EN: Questions?
 DE: Fragen?
 
-DE-557   (Karte oder Kalender)
+DE-560   (Karte oder Kalender)
 EN: The search needs JavaScript. Write to us and we book for you.
-DE: Die Suche braucht JavaScript. Schreiben Sie uns, und wir buchen für Sie.
+DE: Die Suche funktioniert nur mit JavaScript. Schreiben Sie uns, dann buchen wir für Sie.
 
 
 ========================================================================
 SEITE /de/ueber-uns/
 ========================================================================
 
-DE-558   (Google)
+DE-561   (Google)
 EN: A small hotel on stone terraces above Almyrida bay and a villa four minutes away, built around one idea: stay like you live here.
-DE: Ein kleines Hotel auf Steinterrassen über der Bucht von Almyrida und eine Villa vier Minuten entfernt, rund um eine Idee: wohnen wie zu Hause.
+DE: Ein kleines Hotel auf Steinterrassen über der Bucht von Almyrida und eine Villa vier Autominuten entfernt, mit einer Idee: wohnen wie zu Hause.
 
-DE-559   (Überschrift)
+DE-562   (Überschrift)
 EN: About Amour
 DE: Über Amour
 
-DE-560
+DE-563
 EN: A small hotel on stone terraces above Almyrida bay, and a villa four minutes away. Built around one idea: stay like you live here.
-DE: Ein kleines Hotel auf Steinterrassen über der Bucht von Almyrida und eine Villa vier Minuten entfernt. Alles dreht sich um eine Idee: Hier wohnen Sie wie zu Hause.
+DE: Ein kleines Hotel auf Steinterrassen über der Bucht von Almyrida und eine Villa vier Autominuten entfernt. Alles dreht sich um eine Idee: Hier wohnen Sie wie zu Hause.
 
-DE-561   (Überschrift)
+DE-564   (Überschrift)
 EN: Our philosophy
 DE: Unsere Haltung
 
-DE-562   (Vorlesetext)
+DE-565   (Vorlesetext)
 EN: Photos of the hotel
 DE: Fotos des Hotels
 
-DE-563
+DE-566
 EN: Our court at sunset
 DE: Unser Tennisplatz bei Sonnenuntergang
 
-DE-564   (Bildbeschreibung)
+DE-567   (Bildbeschreibung)
 EN: Stone stairs with amphorae at golden hour
 DE: Steintreppe mit Amphoren zur goldenen Stunde
 
-DE-565
+DE-568
 EN: The stairs to the pool
 DE: Die Treppe zum Pool
 
-DE-566
+DE-569
 EN: One of the nine rooms
 DE: Eines der neun Zimmer
 
-DE-567   (Karte oder Kalender)
+DE-570   (Karte oder Kalender)
 EN: We believe a place to stay should feel like a home, not a hotel corridor. Your own kitchen, your own terrace, stone and olive trees around you, nothing that shouts. A quiet base to live by your own rhythm and to set out to see Crete.
 DE: Eine Unterkunft sollte sich wie ein Zuhause anfühlen, nicht wie ein Hotelflur. Ihre eigene Küche, Ihre eigene Terrasse, Stein und Olivenbäume um Sie herum, nichts Lautes. Ein ruhiger Ort, an dem Sie in Ihrem eigenen Rhythmus leben und von dem aus Sie Kreta entdecken.
 
@@ -2400,27 +2412,27 @@ DE: Eine Unterkunft sollte sich wie ein Zuhause anfühlen, nicht wie ein Hotelfl
 SEITE /de/datenschutz/
 ========================================================================
 
-DE-568
+DE-571
 EN: This page is only in English for now.
 DE: Diese Seite gibt es vorerst nur auf Englisch.
 
-DE-569
+DE-572
 EN: Last updated %s
 DE: Zuletzt aktualisiert am %s
 
-DE-570
+DE-573
 EN: Draft: the lawyer checks it before launch
 DE: Entwurf: Ein Anwalt prüft den Text vor dem Start
 
-DE-571   (Vorlesetext)
+DE-574   (Vorlesetext)
 EN: Documents
 DE: Dokumente
 
-DE-572   (Vorlesetext)
+DE-575   (Vorlesetext)
 EN: On this page
 DE: Auf dieser Seite
 
-DE-573
+DE-576
 EN: contact us
 DE: kontaktieren Sie uns
 
@@ -2429,67 +2441,67 @@ DE: kontaktieren Sie uns
 SEITE /de/danke/
 ========================================================================
 
-DE-574
+DE-577
 EN: Booking confirmed
 DE: Buchung bestätigt
 
-DE-575   (Überschrift)
+DE-578   (Überschrift)
 EN: Thank you, %s
 DE: Vielen Dank, %s
 
-DE-576
+DE-579
 EN: Your stay is booked and paid. The confirmation is on its way to your email; keep it for check-in.
 DE: Ihr Aufenthalt ist gebucht und bezahlt. Die Bestätigung ist auf dem Weg in Ihr E-Mail-Postfach; bitte bewahren Sie sie für den Check-in auf.
 
-DE-577
+DE-580
 EN: Booking number
 DE: Buchungsnummer
 
-DE-578
+DE-581
 EN: Paid
 DE: Bezahlt
 
-DE-579
+DE-582
 EN: At the hotel
 DE: Im Hotel
 
-DE-580
+DE-583
 EN: Climate fee %s a night
 DE: Klimaabgabe %s pro Nacht
 
-DE-581   (Überschrift)
+DE-584   (Überschrift)
 EN: What happens next
 DE: Wie es weitergeht
 
-DE-582   (Überschrift)
+DE-585   (Überschrift)
 EN: Before you travel
 DE: Vor der Reise
 
-DE-583
+DE-586
 EN: [… days] before arrival we send a link for online check-in, so you skip the paperwork at the desk.
 DE: [… days] vor der Anreise schicken wir Ihnen einen Link zum Online-Check-in, damit Sie sich die Formulare an der Rezeption sparen.
 
-DE-584
+DE-587
 EN: Chania airport is [… min] by car. Want a hire car waiting when you land? Tell us and our partner arranges it.
 DE: Der Flughafen Chania ist [… min] mit dem Auto entfernt. Soll bei Ihrer Landung ein Mietwagen bereitstehen? Sagen Sie uns Bescheid, unser Partner kümmert sich darum.
 
-DE-585
+DE-588
 EN: Check-in from 14:00. Send us your arrival time on WhatsApp and we meet you at the hotel.
 DE: Check-in ab 14:00 Uhr. Schicken Sie uns Ihre Ankunftszeit über WhatsApp, und wir empfangen Sie im Hotel.
 
-DE-586   (Button)
+DE-589   (Button)
 EN: Plan your days
-DE: Ihre Tage planen
+DE: Ausflüge planen
 
-DE-587   (Button)
+DE-590   (Button)
 EN: Add to calendar
 DE: Zum Kalender hinzufügen
 
-DE-588   (Karte oder Kalender)
+DE-591   (Karte oder Kalender)
 EN: thank-you
 DE: Vielen Dank
 
-DE-589   (Karte oder Kalender)
+DE-592   (Karte oder Kalender)
 EN: Thank you
 DE: Vielen Dank
 
@@ -2498,35 +2510,35 @@ DE: Vielen Dank
 BUCHUNG UND KALENDER: Meldungen, die erst während der Buchung erscheinen
 ========================================================================
 
-DE-590   (Mehrzahl)
+DE-593   (Mehrzahl)
 EN: %d adult | %d adults
 DE: %d Erwachsener | %d Erwachsene
 
-DE-591
+DE-594
 EN: Free for %1$s – %2$s, %3$s.
 DE: Frei: %1$s – %2$s, %3$s.
 
-DE-592
+DE-595
 EN: For more than two guests: the villa, or several rooms booked one by one.
 DE: Für mehr als zwei Gäste: die Villa oder mehrere Zimmer, einzeln gebucht.
 
-DE-593
+DE-596
 EN: Nothing free for these dates. Try other dates or write to us.
-DE: Für diese Daten ist nichts frei. Versuchen Sie andere Daten oder schreiben Sie uns.
+DE: Für diesen Zeitraum ist nichts frei. Versuchen Sie andere Termine oder schreiben Sie uns.
 
-DE-594
+DE-597
 EN: We are open from %1$s to %2$s.
 DE: Wir haben vom %1$s bis %2$s geöffnet.
 
-DE-595
+DE-598
 EN: Now the day you leave.
 DE: Jetzt den Abreisetag wählen.
 
-DE-596
+DE-599
 EN: closed
 DE: geschlossen
 
-DE-597
+DE-600
 EN: %s by card
 DE: %s per Karte
 
@@ -2535,27 +2547,27 @@ DE: %s per Karte
 KONTAKTFORMULAR: Meldungen und Fehler
 ========================================================================
 
-DE-598
+DE-601
 EN: Thank you. We reply by email within %s.
 DE: Vielen Dank. Wir antworten per E-Mail innerhalb von %s.
 
-DE-599
+DE-602
 EN: The message did not go through. Please check the fields, or write to us on WhatsApp.
 DE: Die Nachricht wurde nicht gesendet. Bitte prüfen Sie die Felder oder schreiben Sie uns auf WhatsApp.
 
-DE-600
+DE-603
 EN: The message did not go through. Please write to us on WhatsApp.
 DE: Die Nachricht wurde nicht gesendet. Bitte schreiben Sie uns auf WhatsApp.
 
-DE-601
+DE-604
 EN: We use your details only to answer you. %s
 DE: Wir verwenden Ihre Angaben nur, um Ihnen zu antworten. %s
 
-DE-602
+DE-605
 EN: The form has expired. Please go back, reload the page and send it again.
 DE: Das Formular ist abgelaufen. Bitte gehen Sie zurück, laden Sie die Seite neu und senden Sie es noch einmal.
 
-DE-603
+DE-606
 EN: Thank you. We reply by email.
 DE: Vielen Dank. Wir antworten per E-Mail.
 
@@ -2564,19 +2576,19 @@ DE: Vielen Dank. Wir antworten per E-Mail.
 SEITE NICHT GEFUNDEN (404)
 ========================================================================
 
-DE-604
+DE-607
 EN: Error 404
 DE: Fehler 404
 
-DE-605
+DE-608
 EN: This path ends here
 DE: Hier endet der Weg
 
-DE-606
+DE-609
 EN: The page you were looking for has moved or never existed. Everything else is where we left it.
 DE: Die gesuchte Seite ist umgezogen oder hat nie existiert. Alles andere ist da, wo wir es gelassen haben.
 
-DE-607
+DE-610
 EN: Back to home
 DE: Zur Startseite
 
@@ -2585,7 +2597,7 @@ DE: Zur Startseite
 RECHTLICHE SEITEN: Hinweise
 ========================================================================
 
-DE-608
+DE-611
 EN: Questions about this page? Write to %1$s or %2$s.
 DE: Fragen zu dieser Seite? Schreiben Sie an %1$s oder %2$s.
 
@@ -2594,84 +2606,84 @@ DE: Fragen zu dieser Seite? Schreiben Sie an %1$s oder %2$s.
 AUF MEHREREN SEITEN: Menü, Fußzeile und Kleinteile
 ========================================================================
 
-DE-609
+DE-612
 EN: Theme for Amour Relax Hotel and Villa Eudora, Almyrida, Crete.
 DE: Theme für das Amour Relax Hotel und die Villa Eudora, Almyrida, Kreta.
 
-DE-610
+DE-613
 EN: Play video
 DE: Video abspielen
 
-DE-611
+DE-614
 EN: Fewer details
 DE: Weniger Details
 
-DE-612
+DE-615
 EN: %1$s out of 10 on Booking.com · %2$s reviews
 DE: %1$s von 10 auf Booking.com · %2$s Bewertungen
 
-DE-613
+DE-616
 EN: Play reviews
-DE: Bewertungen abspielen
+DE: Bewertungen fortsetzen
 
 
 ========================================================================
 WEITERE TEXTE: Karte, Fragen und Bildbeschreibungen
 ========================================================================
 
-DE-614
+DE-617
 EN: A question about dates, the villa or a special occasion. We reply by email within {reply}.
-DE: Eine Frage zu Ihren Daten, zur Villa oder zu einem besonderen Anlass? Wir antworten per E-Mail innerhalb von {reply}.
+DE: Eine Frage zu Ihren Reisedaten, zur Villa oder zu einem besonderen Anlass? Wir antworten per E-Mail innerhalb von {reply}.
 
-DE-615
+DE-618
 EN: 32 m² · 2 guests
 DE: 32 m² · 2 Gäste
 
-DE-616
+DE-619
 EN: 20 m² · 2 guests
 DE: 20 m² · 2 Gäste
 
-DE-617
+DE-620
 EN: Sea view · 2 guests
 DE: Meerblick · 2 Gäste
 
-DE-618
+DE-621
 EN: 5 bedrooms · Private pool
 DE: 5 Schlafzimmer · privater Pool
 
-DE-619
+DE-622
 EN: Five bedrooms and its own pool, four minutes from the hotel.
-DE: Fünf Schlafzimmer und ein eigener Pool, vier Minuten vom Hotel.
+DE: Fünf Schlafzimmer und ein eigener Pool, vier Autominuten vom Hotel.
 
-DE-620
+DE-623
 EN: The breakfast basket, the court at sunset, evenings on the terraces.
 DE: Der Frühstückskorb, der Tennisplatz bei Sonnenuntergang, Abende auf den Terrassen.
 
-DE-621
+DE-624
 EN: Stone terraces, a pool and our own court among olive groves.
 DE: Steinterrassen, ein Pool und unser eigener Tennisplatz zwischen Olivenhainen.
 
-DE-622
+DE-625
 EN: Beaches, villages and gorges, with drive times from the hotel.
 DE: Strände, Dörfer und Schluchten, mit Fahrzeiten ab dem Hotel.
 
-DE-623
+DE-626
 EN: Who looks after you in Almyrida.
 DE: Wer sich in Almyrida um Sie kümmert.
 
-DE-624
+DE-627
 EN: Directions, phone and WhatsApp.
 DE: Anfahrt, Telefon und WhatsApp.
 
-DE-625
+DE-628
 EN: A green lawn in front of the room terraces
 DE: Ein grüner Rasen vor den Terrassen der Zimmer
 
-DE-626
+DE-629
 EN: A spit barbecue under an olive tree with the bay behind
 DE: Ein Spießgrill unter einem Olivenbaum, dahinter die Bucht
 
-DE-627
+DE-630
 EN: The bay at dusk from the rocks below the villa
 DE: Die Bucht in der Dämmerung, von den Felsen unterhalb der Villa
 

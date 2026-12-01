@@ -178,7 +178,7 @@ function amour_register_page_fields() {
 					),
 					amour_core_field( 'ct', 'form_title', __( 'Heading', 'amour' ) ),
 					amour_core_field( 'ct', 'form_text', __( 'Text', 'amour' ), 'textarea' ),
-					amour_core_field( 'ct', 'reply', __( 'How soon you reply', 'amour' ), 'text', array( 'instructions' => __( 'For example 24 hours. Shown in the text and in the thank-you line. The message goes to the public email in Hotel settings.', 'amour' ) ) ),
+					amour_core_field( 'ct', 'reply', __( 'How soon you reply', 'amour' ), 'text', array( 'instructions' => __( 'For example 24 hours. Shown in the text and in the thank-you line, after "within": on the Polish page write it in the genitive, 24 godzin. The message goes to the public email in Hotel settings.', 'amour' ) ) ),
 				),
 			)
 		);
