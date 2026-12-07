@@ -9,7 +9,7 @@
  * The caption of the middle frame shows.
  */
 
-import { onScroll, clamp, smooth, reduceMotion } from '@amour/motion';
+import { onScroll, clamp, smooth, reduceMotion, nearScreen } from '@amour/motion';
 
 const section = document.querySelector( '[data-day]' );
 
@@ -19,6 +19,7 @@ if ( section ) {
 	const own = cards.filter( ( card ) => ! card.classList.contains( 'am-day__card--repeat' ) );
 	const caps = [ ...section.querySelectorAll( '.am-day__cap' ) ];
 	const NF = caps.length;
+	const near = nearScreen( section );
 	const lerp = ( a, b, k ) => a + ( b - a ) * k;
 	const sine = ( v ) => ( 1 - Math.cos( Math.PI * v ) ) / 2;
 
@@ -42,7 +43,7 @@ if ( section ) {
 		section.style.setProperty( '--head-fs', `${ headPx.toFixed( 1 ) }px` );
 		section.style.setProperty( '--cap-h', `${ capPx }px` );
 		section.style.setProperty( '--line-fs', phone ? '19px' : vh < 700 ? '21px' : 'clamp(22px, 1.9vw, 28px)' );
-		return { Hc, Wc: Hc * 0.75, Hs: Hc * 0.6, Ws: Hc * 0.48, gap: Math.max( 18, Math.min( 32, vw * 0.02 ) ), vw };
+		return { Hc, Wc: Hc * 0.75, Hs: Hc * 0.6, Ws: Hc * 0.48, gap: Math.max( 18, Math.min( 32, vw * 0.02 ) ), vw, vh };
 	};
 
 	const render = ( PD ) => {
@@ -107,7 +108,8 @@ if ( section ) {
 			shown = target;
 			render( shown );
 		}
-		if ( ! raf ) {
+		// Nothing to follow: the strip stays as it is drawn, no styles written.
+		if ( ! raf && target !== shown ) {
 			raf = requestAnimationFrame( follow );
 		}
 	};
@@ -154,6 +156,7 @@ if ( section ) {
 			cancelAnimationFrame( raf );
 			raf = 0;
 			shown = null;
+			geometry = null;
 			if ( carousel ) {
 				clear();
 				strip.tabIndex = 0; // a box that scrolls sideways must be reachable with the keyboard
@@ -166,8 +169,11 @@ if ( section ) {
 				strip.removeAttribute( 'aria-label' );
 			}
 		}
-		if ( ! carousel ) {
-			geometry = measure( state.vw, state.vh );
+		if ( ! carousel && ( near() || shown === null ) ) {
+			// Sizes change only with the screen: measured (and written) again only then.
+			if ( ! geometry || geometry.vw !== state.vw || geometry.vh !== state.vh ) {
+				geometry = measure( state.vw, state.vh );
+			}
 			pinned( state );
 		}
 	} );
