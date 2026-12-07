@@ -59,6 +59,16 @@
 	transition: background-color 0.3s;
 }
 
+/* Touch screens: no blur behind the floating buttons. A phone redraws a blur on every frame of the video and scroll under it,
+   and that makes the video and scroll stutter; the background is nearly opaque, so it looks the same. */
+@media (hover: none) {
+
+	.am-header__pill {
+		-webkit-backdrop-filter: none;
+		backdrop-filter: none;
+	}
+}
+
 .am-header__pill:hover {
 	background: color-mix(in srgb, var(--c-paper) 96%, transparent);
 	color: var(--c-dark);

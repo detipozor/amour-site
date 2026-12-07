@@ -1,11 +1,12 @@
 /**
  * A day at Amour (board Main-v2, renderVals: "dy", "dayCards", "dayCaps").
- * Desktop: the block is pinned; each 45% of the screen height of scroll moves the strip one frame along on a
- * gentle sine curve with a short rest on every frame, and the strip follows with a little inertia so a jerky
- * wheel never makes the arch jump. The frame in the middle is the colour arch; the others are smaller,
- * rounder at the bottom and quiet (grey and a little sepia).
- * Phone and reduced motion: a strip that scrolls with a finger; the same look follows each card's distance
- * from the middle (reduced motion: no change of size or colour). The caption of the middle frame shows.
+ * Desktop and phone (as on the board): the block is pinned; each 45% of the screen height of scroll moves the
+ * strip one frame along on a gentle sine curve with a short rest on every frame, and the strip follows with a
+ * little inertia so a jerky wheel or a flick never makes the arch jump. The frame in the middle is the colour
+ * arch; the others are smaller, rounder at the bottom and quiet (grey and a little sepia), and the next one
+ * peeks in at the edge. On a phone the arch is 78% of the width and the heading and caption are smaller.
+ * Reduced motion and very short screens: a strip that scrolls with a finger, no change of size or colour.
+ * The caption of the middle frame shows.
  */
 
 import { onScroll, clamp, smooth, reduceMotion } from '@amour/motion';
@@ -29,17 +30,18 @@ if ( section ) {
 
 	const setActiveCaption = ( index ) => caps.forEach( ( cap, i ) => cap.classList.toggle( 'is-active', i === index ) );
 
-	/* ---------- Desktop: pinned strip ---------- */
+	/* ---------- Pinned strip (desktop and phone) ---------- */
 
 	const measure = ( vw, vh ) => {
+		const phone = vw < 760;
 		const topPad = vh < 700 ? 84 : 100;
-		const headPx = Math.min( vw * 0.044, vh * 0.07, 64 );
-		const capPx = vh < 700 ? 84 : 104;
-		const Hc = Math.max( 200, Math.min( 560, vh - topPad - 24 - headPx - 28 - capPx - 24 ) );
+		const headPx = phone ? 34 : Math.min( vw * 0.044, vh * 0.07, 64 );
+		const capPx = phone ? 118 : vh < 700 ? 84 : 104;
+		const Hc = Math.max( 200, Math.min( 560, vh - topPad - 24 - headPx - 28 - capPx - 24, phone ? ( vw * 0.78 ) / 0.75 : Infinity ) );
 		section.style.setProperty( '--top-pad', `${ topPad }px` );
 		section.style.setProperty( '--head-fs', `${ headPx.toFixed( 1 ) }px` );
 		section.style.setProperty( '--cap-h', `${ capPx }px` );
-		section.style.setProperty( '--line-fs', vh < 700 ? '21px' : 'clamp(22px, 1.9vw, 28px)' );
+		section.style.setProperty( '--line-fs', phone ? '19px' : vh < 700 ? '21px' : 'clamp(22px, 1.9vw, 28px)' );
 		return { Hc, Wc: Hc * 0.75, Hs: Hc * 0.6, Ws: Hc * 0.48, gap: Math.max( 18, Math.min( 32, vw * 0.02 ) ), vw };
 	};
 
@@ -110,7 +112,7 @@ if ( section ) {
 		}
 	};
 
-	/* ---------- Phone and reduced motion: finger strip ---------- */
+	/* ---------- Reduced motion and very short screens: finger strip ---------- */
 
 	const swipe = () => {
 		const box = strip.getBoundingClientRect();
@@ -126,6 +128,7 @@ if ( section ) {
 			}
 			const a = clamp( d / ( card.offsetWidth + 12 ) );
 			card.style.setProperty( '--ea', reduceMotion() ? '0' : smooth( a ).toFixed( 3 ) );
+			card.style.setProperty( '--side', String( Math.sign( r.left + r.width / 2 - middle ) ) );
 		} );
 		setActiveCaption( nearest );
 	};
@@ -144,7 +147,7 @@ if ( section ) {
 	};
 
 	onScroll( ( state ) => {
-		const wantCarousel = state.vw < 760 || state.vh < 480 || reduceMotion();
+		const wantCarousel = state.vh < 480 || reduceMotion();
 		if ( wantCarousel !== carousel ) {
 			carousel = wantCarousel;
 			section.classList.toggle( 'is-carousel', carousel );
@@ -170,4 +173,6 @@ if ( section ) {
 	} );
 
 	strip.addEventListener( 'scroll', () => carousel && requestAnimationFrame( swipe ), { passive: true } );
+	// The styles of the page can arrive after the first look: measure the finger strip again when its size settles.
+	new ResizeObserver( () => carousel && swipe() ).observe( strip );
 }
