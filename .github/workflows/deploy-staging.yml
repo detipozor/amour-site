@@ -95,6 +95,14 @@ jobs:
           echo "Table prefix in wp-config.php: ${prefix:-not found}"
           version=$(ftp "cat '$site/wp-includes/version.php'" 2> /dev/null | grep -oE "^\\\$wp_version = '[^']+'" | grep -oE "[0-9][0-9.]*" || true)
           echo "WordPress on the test copy: ${version:-unknown}"
+          # A dry run of an upload with the same command as the deploy: nothing is written.
+          mkdir -p "$RUNNER_TEMP/probe" && echo probe > "$RUNNER_TEMP/probe/probe.txt"
+          if out=$(ftp "mirror --reverse --dry-run --no-perms '$RUNNER_TEMP/probe' '$site/wp-content/amour-probe'" 2>&1); then
+            echo "Upload test (dry run): OK"
+          else
+            echo "::warning::Upload test (dry run) failed: $(printf '%s' "$out" | tail -n 3 | tr '\n' ' ')"
+            lftp -d -u "$FTP_USER" --env-password -e "mirror --reverse --dry-run --no-perms '$RUNNER_TEMP/probe' '$site/wp-content/amour-probe'; bye" "$FTP_HOST" 2>&1 | grep -vi 'pass' | tail -n 40
+          fi
           echo "dir=$site" >> "$GITHUB_OUTPUT"
 
       - uses: actions/checkout@v7
