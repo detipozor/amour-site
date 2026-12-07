@@ -13,9 +13,33 @@ export const smooth = ( v ) => v * v * ( 3 - 2 * v );
 const listeners = new Set();
 let queued = false;
 
+/*
+ * The screen height the blocks work with is the one CSS calls 100vh. On a phone the browser bar slides away while
+ * the page scrolls: window.innerHeight changes then, 100vh does not. Pinned blocks are 100vh high in CSS, so their
+ * scripts read the same height (measured on a hidden 100vh element after each resize), and nothing jumps when the
+ * bar comes and goes.
+ */
+let probe = null;
+let screen = { vw: 0, vh: 0 };
+const measureScreen = () => {
+	if ( ! probe ) {
+		probe = document.createElement( 'div' );
+		probe.setAttribute( 'aria-hidden', 'true' );
+		probe.style.cssText = 'position:fixed;top:0;left:0;width:1px;height:100vh;visibility:hidden;pointer-events:none';
+		document.body.appendChild( probe );
+	}
+	screen = { vw: window.innerWidth, vh: probe.offsetHeight || window.innerHeight };
+};
+
+let resized = true;
+
 const run = () => {
 	queued = false;
-	const state = { y: window.scrollY, vh: window.innerHeight, vw: window.innerWidth };
+	if ( resized ) {
+		resized = false;
+		measureScreen();
+	}
+	const state = { y: window.scrollY, vh: screen.vh, vw: screen.vw };
 	listeners.forEach( ( listener ) => listener( state ) );
 };
 
@@ -27,7 +51,18 @@ const queue = () => {
 };
 
 window.addEventListener( 'scroll', queue, { passive: true } );
-window.addEventListener( 'resize', queue );
+window.addEventListener( 'resize', () => {
+	resized = true;
+	queue();
+} );
+
+/** The screen as the blocks see it: { vw, vh } with vh as in CSS 100vh (see above). */
+export const screenSize = () => {
+	if ( ! screen.vh ) {
+		measureScreen();
+	}
+	return screen;
+};
 
 /**
  * Call a function on every frame in which the page scrolled or resized (and once now).
