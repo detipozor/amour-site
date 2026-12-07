@@ -300,6 +300,7 @@
 	width: calc(48% + (100vw - 48%) * var(--r));
 	height: calc(520px + 180px * var(--r));
 	margin-left: calc(52% - (2% + 50vw) * var(--r));
+	margin-bottom: calc(180px * (1 - var(--r))); /* the page below stays put while the photo grows */
 	overflow: hidden;
 	border-radius:
 		calc(170px * (1 - var(--r))) calc(170px * (1 - var(--r)))
@@ -1515,6 +1516,15 @@
 	will-change: transform;
 }
 
+/* On a phone at most two words ever come into view as the heading travels: the rest would only make its layer
+   (a picture the phone keeps for moving it) needlessly long */
+@media (max-width: 760px) {
+
+	.am-reviews__word:nth-child(n + 4) {
+		display: none;
+	}
+}
+
 .am-reviews__word {
 	display: inline-flex;
 	align-items: flex-start;
@@ -1844,4 +1854,81 @@ a.am-review__source:hover {
 	.am-review__fade {
 		transition: none;
 	}
+}
+
+/* ---------- Scroll-linked effects run by the browser (animation-timeline) ----------
+   Where the browser can, it moves these in the same frame as the scroll itself, with no script in between:
+   on a phone they no longer trail the finger. The formulas are those of the scripts (and the boards):
+   smooth() is cubic-bezier(1/3, 0, 2/3, 1), "vh" is the 100vh the scripts use. Elsewhere the scripts in
+   assets/js/home/ write the same variables (motion.js, scrollDriven). Reduced motion: final states, no timeline. */
+
+@supports (animation-timeline: view()) and (animation-range: entry 0% entry 10vh) {
+
+	@media (prefers-reduced-motion: no-preference) {
+
+		/* First screen: p = smooth(y / 520) */
+		[data-hero] {
+			animation-name: am-scroll-p;
+			animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 1);
+			animation-fill-mode: both;
+			animation-timeline: scroll(root block);
+			animation-range: 0 520px;
+		}
+
+		/* Phrase: ph = smooth((vh - top) / 0.7vh), q = (0.85vh - top) / 0.75vh */
+		[data-phrase] {
+			animation-name: am-scroll-ph, am-scroll-q;
+			animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 1), linear;
+			animation-fill-mode: both;
+			animation-timeline: view(), view();
+			animation-range: entry 0% entry 70vh, entry 15vh entry 90vh;
+		}
+
+		/* The estate: r = smooth((vh - top) / vh) */
+		[data-estate] {
+			animation-name: am-scroll-r;
+			animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 1);
+			animation-fill-mode: both;
+			animation-timeline: view();
+			animation-range: entry 0% entry 100vh;
+		}
+
+		/* The huge reviews heading: 260 px in, then 0.3 px to the left for every pixel the block rises */
+		[data-reviews] {
+			view-timeline-name: --am-reviews;
+		}
+
+		[data-reviews] .am-reviews__strip {
+			animation-name: am-scroll-reviews;
+			animation-timing-function: linear;
+			animation-fill-mode: both;
+			animation-timeline: --am-reviews;
+			animation-range: entry 0% entry 3000px;
+		}
+	}
+}
+
+@keyframes am-scroll-p {
+	from { --p: 0; }
+	to { --p: 1; }
+}
+
+@keyframes am-scroll-ph {
+	from { --ph: 0; }
+	to { --ph: 1; }
+}
+
+@keyframes am-scroll-q {
+	from { --q: 0; }
+	to { --q: 1; }
+}
+
+@keyframes am-scroll-r {
+	from { --r: 0; }
+	to { --r: 1; }
+}
+
+@keyframes am-scroll-reviews {
+	from { transform: translate3d(260px, 0, 0); }
+	to { transform: translate3d(-640px, 0, 0); }
 }

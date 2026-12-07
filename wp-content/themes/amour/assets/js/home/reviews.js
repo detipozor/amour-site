@@ -12,7 +12,7 @@
  * With reduced motion nothing moves: the cards stand and scroll by hand (the CSS default), no Pause button.
  */
 
-import { onScroll, reduceMotion } from '@amour/motion';
+import { onScroll, reduceMotion, scrollDriven } from '@amour/motion';
 
 const root = document.querySelector( '[data-reviews]' );
 
@@ -26,11 +26,13 @@ if ( root && ! reduceMotion() ) {
 
 	root.classList.add( 'is-live' );
 
-	// 1. The heading
-	onScroll( ( { vh } ) => {
-		const top = root.getBoundingClientRect().top;
-		strip.style.transform = `translate3d(${ ( 260 - Math.max( 0, vh - top ) * 0.3 ).toFixed( 1 ) }px, 0, 0)`;
-	} );
+	// 1. The heading (the browser moves it in step with the scroll where it can: home.css)
+	if ( ! scrollDriven ) {
+		onScroll( ( { vh } ) => {
+			const top = root.getBoundingClientRect().top;
+			strip.style.transform = `translate3d(${ ( 260 - Math.max( 0, vh - top ) * 0.3 ).toFixed( 1 ) }px, 0, 0)`;
+		} );
+	}
 
 	// 2. The cards. Sizes are read once and again on resize, never while the strip moves.
 	let period = 1;

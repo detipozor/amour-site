@@ -1211,3 +1211,24 @@
 		transition: none;
 	}
 }
+
+/* About: the philosophy lights up with the scroll, run by the browser where it can (as on the home page):
+   q = (0.85vh - top) / 0.7vh; on a screen taller than 1600 px the whole phrase is in view, so it is lit. */
+@supports (animation-timeline: view()) and (animation-range: entry 0% entry 10vh) {
+
+	@media (prefers-reduced-motion: no-preference) and (max-height: 1600px) {
+
+		[data-ab-phrase] {
+			animation-name: am-scroll-q;
+			animation-timing-function: linear;
+			animation-fill-mode: both;
+			animation-timeline: view();
+			animation-range: entry 15vh entry 85vh;
+		}
+	}
+}
+
+@keyframes am-scroll-q {
+	from { --q: 0; }
+	to { --q: 1; }
+}

@@ -303,3 +303,28 @@
 		transition: none;
 	}
 }
+
+/* The big word: fw = (vh - top) / 0.9vh, run by the browser in step with the scroll where it can (footer.js elsewhere) */
+@supports (animation-timeline: view()) and (animation-range: entry 0% entry 10vh) {
+
+	@media (prefers-reduced-motion: no-preference) {
+
+		.am-footer {
+			animation-name: am-scroll-fw;
+			animation-timing-function: linear;
+			animation-fill-mode: both;
+			animation-timeline: view();
+			animation-range: entry 0% entry 90vh;
+		}
+
+		/* In step with the scroll the word needs no easing of its own */
+		.am-footer .am-footer__word {
+			transition: none;
+		}
+	}
+}
+
+@keyframes am-scroll-fw {
+	from { --fw: 0; }
+	to { --fw: 1; }
+}
