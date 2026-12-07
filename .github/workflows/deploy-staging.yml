@@ -1,6 +1,9 @@
-# HANDOFF, section 18: a merge into staging puts the theme and the plugin on the test subdomain over SSH (rsync).
-# The access lives in the GitHub secrets (docs/test-copy.md); until it is there, a run only says so.
-# Run it by hand (Actions → Deploy to the test copy → Run workflow) with "fill" ticked the first time.
+# HANDOFF, section 18: a merge into staging updates the test copy beta.amourrelaxhotel.com over FTPS (the host gives
+# FTP only, to the beta folder). Up go the theme, the amour-core plugin, Secure Custom Fields and Polylang, the
+# language files and the photos; the photos and languages come from a fill of the site here, the same fill
+# bin/beta-db.sh makes on the Mac for the database that the hosting specialist imports once (docs/test-copy.md).
+# The access lives in the GitHub secrets; until it is there, a run only says so.
+# Run it by hand (Actions → Deploy to the test copy → Run workflow) with "check" ticked to test the access only.
 name: Deploy to the test copy
 
 on:
@@ -8,8 +11,8 @@ on:
     branches: [staging]
   workflow_dispatch:
     inputs:
-      fill:
-        description: 'Also fill the site: plugins, languages, pages, menus and photos (only adds what is missing)'
+      check:
+        description: 'Only check the access: connect, find the test copy, upload nothing'
         type: boolean
         default: false
 
@@ -22,63 +25,137 @@ concurrency:
 
 jobs:
   deploy:
-    name: Theme and plugin to the test subdomain
+    name: Site files to the test copy
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 40
     env:
-      SSH_HOST: ${{ secrets.STAGING_SSH_HOST }}
-      SSH_USER: ${{ secrets.STAGING_SSH_USER }}
-      SSH_PORT: ${{ secrets.STAGING_SSH_PORT || '22' }}
-      SITE_DIR: ${{ secrets.STAGING_PATH }}
+      FTP_HOST: ${{ secrets.STAGING_FTP_HOST }}
+      FTP_USER: ${{ secrets.STAGING_FTP_USER }}
+      LFTP_PASSWORD: ${{ secrets.STAGING_FTP_PASSWORD }}
+      FTP_DIR: ${{ secrets.STAGING_FTP_DIR }}
     steps:
       - name: Check the access
         id: access
         run: |
-          if [ -z "$SSH_HOST" ] || [ -z "$SSH_USER" ] || [ -z "$SITE_DIR" ]; then
-            echo "::notice::No access to the test subdomain in the GitHub secrets yet (docs/test-copy.md): nothing to upload."
+          if [ -z "$FTP_HOST" ] || [ -z "$FTP_USER" ] || [ -z "$LFTP_PASSWORD" ]; then
+            echo "::notice::No FTP access to the test copy in the GitHub secrets yet (docs/test-copy.md): nothing to upload."
             echo "ready=false" >> "$GITHUB_OUTPUT"
           else
             echo "ready=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - uses: actions/checkout@v7
-        if: steps.access.outputs.ready == 'true'
-
-      - name: Prepare the key
-        if: steps.access.outputs.ready == 'true'
-        env:
-          SSH_KEY: ${{ secrets.STAGING_SSH_KEY }}
-          SSH_KNOWN_HOSTS: ${{ secrets.STAGING_SSH_KNOWN_HOSTS }}
-        run: |
-          install -m 700 -d ~/.ssh
-          printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy
-          chmod 600 ~/.ssh/deploy
-          printf '%s\n' "$SSH_KNOWN_HOSTS" > ~/.ssh/known_hosts
-          printf 'Host test-copy\n  HostName %s\n  User %s\n  Port %s\n  IdentityFile ~/.ssh/deploy\n  StrictHostKeyChecking yes\n' \
-            "$SSH_HOST" "$SSH_USER" "$SSH_PORT" > ~/.ssh/config
-          # Only into a WordPress that says it is a test copy: never the live site by mistake.
-          ssh test-copy "test -f '$SITE_DIR/wp-config.php'" || { echo "::error::No WordPress in STAGING_PATH on the host."; exit 1; }
-          ssh test-copy "grep -q 'WP_ENVIRONMENT_TYPE.*staging' '$SITE_DIR/wp-config.php'" \
-            || { echo "::error::wp-config.php in STAGING_PATH has no WP_ENVIRONMENT_TYPE 'staging' (docs/test-copy.md, step 3)."; exit 1; }
-
-      - name: Upload the theme and the plugin
+      - name: Connect and find the test copy
+        id: site
         if: steps.access.outputs.ready == 'true'
         run: |
-          for part in themes/amour plugins/amour-core; do
-            rsync -rltz --delete --chmod=D755,F644 --exclude='.DS_Store' "wp-content/$part/" "test-copy:$SITE_DIR/wp-content/$part/"
+          sudo apt-get install -y -qq lftp > /dev/null
+          # FTPS only (TLS for the login and the files), with a checked certificate.
+          cat > ~/.lftprc <<'EOF'
+          set ftp:ssl-force true
+          set ftp:ssl-protect-data true
+          set ssl:verify-certificate true
+          set ftp:passive-mode true
+          set net:timeout 30
+          set net:max-retries 3
+          set net:reconnect-interval-base 5
+          set cmd:fail-exit true
+          set xfer:clobber on
+          EOF
+          ftp() { lftp -u "$FTP_USER" --env-password -e "$1; bye" "$FTP_HOST"; }
+          umask 077
+          # The folder from STAGING_FTP_DIR, or the FTP root when the login opens straight into the beta folder.
+          site=""
+          for dir in "$FTP_DIR" "/"; do
+            [ -n "$dir" ] || continue
+            if ftp "get '${dir%/}/wp-config.php' -o '$RUNNER_TEMP/wp-config.php'" > /dev/null 2>&1; then
+              site="${dir%/}"
+              break
+            fi
           done
+          if [ -z "$site" ] && [ ! -s "$RUNNER_TEMP/wp-config.php" ]; then
+            echo "::error::No wp-config.php on the FTP: neither in STAGING_FTP_DIR nor in the FTP root."
+            exit 1
+          fi
+          [ "$site" = "${FTP_DIR%/}" ] && [ -n "$site" ] && echo "WordPress found in the folder from STAGING_FTP_DIR." || echo "WordPress found in the FTP root."
+          # Only into a WordPress that says it is a test copy: never the live site by mistake.
+          if ! grep -qE "WP_ENVIRONMENT_TYPE['\"]?[[:space:]]*,[[:space:]]*['\"]staging" "$RUNNER_TEMP/wp-config.php"; then
+            rm -f "$RUNNER_TEMP/wp-config.php"
+            echo "::error::wp-config.php on the test copy has no WP_ENVIRONMENT_TYPE 'staging' (docs/test-copy.md, step 3)."
+            exit 1
+          fi
+          # The database from bin/beta-db.sh must use the same table prefix; never print the rest of the file.
+          prefix=$(grep -oE "^[[:space:]]*\\\$table_prefix[[:space:]]*=[[:space:]]*['\"][A-Za-z0-9_]+" "$RUNNER_TEMP/wp-config.php" | grep -oE "[A-Za-z0-9_]+$" || true)
+          rm -f "$RUNNER_TEMP/wp-config.php"
+          echo "Table prefix in wp-config.php: ${prefix:-not found}"
+          version=$(ftp "cat '$site/wp-includes/version.php'" 2> /dev/null | grep -oE "^\\\$wp_version = '[^']+'" | grep -oE "[0-9][0-9.]*" || true)
+          echo "WordPress on the test copy: ${version:-unknown}"
+          echo "dir=$site" >> "$GITHUB_OUTPUT"
 
-      # The fill command (wp amour seed) needs WP-CLI on the host; the photos go up for it and are removed after.
-      - name: Fill the site
-        if: steps.access.outputs.ready == 'true' && inputs.fill
+      - uses: actions/checkout@v7
+        if: steps.access.outputs.ready == 'true' && !inputs.check
+
+      - uses: actions/setup-node@v7
+        if: steps.access.outputs.ready == 'true' && !inputs.check
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      # The same fill as on the Mac (npm run wp:reset): photos in one folder, so the database names the same files.
+      - name: Fill the site here for the photos and languages
+        if: steps.access.outputs.ready == 'true' && !inputs.check
         run: |
-          rsync -rltz --delete --chmod=D755,F644 assets/images/ "test-copy:$SITE_DIR/wp-content/amour-media/images/"
-          rsync -tz --chmod=F644 assets/manifest.csv "test-copy:$SITE_DIR/wp-content/amour-media/manifest.csv"
-          ssh test-copy "cd '$SITE_DIR' \
-            && command -v wp >/dev/null \
-            && wp plugin install secure-custom-fields polylang --activate \
-            && wp plugin activate amour-core \
-            && wp theme activate amour \
-            && wp amour seed --media='$SITE_DIR/wp-content/amour-media/images'; \
-            status=\$?; rm -rf '$SITE_DIR/wp-content/amour-media'; exit \$status" \
-            || { echo "::error::The fill did not finish: is WP-CLI (wp) on the host? See the lines above."; exit 1; }
+          npm ci
+          npx wp-env start
+          npm run wp:seed
+
+      - name: Upload to the test copy
+        if: steps.access.outputs.ready == 'true' && !inputs.check
+        env:
+          SITE: ${{ steps.site.outputs.dir }}
+        run: |
+          ftp() { lftp -u "$FTP_USER" --env-password -e "$1; bye" "$FTP_HOST"; }
+          env_dir=$(dirname "$(ls -d ~/.wp-env/*/WordPress | head -n 1)")
+          wp="$env_dir/WordPress/wp-content"
+          m="mirror --reverse --no-perms --parallel=4 --verbose=1 --exclude-glob .DS_Store"
+          # Our code and the two plugins: an exact copy. Photos and languages: only new and changed files, nothing
+          # removed, so a photo added in the admin of the test copy stays.
+          ftp "$m --delete wp-content/themes/amour '$SITE/wp-content/themes/amour';
+            $m --delete wp-content/plugins/amour-core '$SITE/wp-content/plugins/amour-core';
+            $m --delete '$env_dir/secure-custom-fields' '$SITE/wp-content/plugins/secure-custom-fields';
+            $m --delete '$env_dir/polylang' '$SITE/wp-content/plugins/polylang';
+            $m --ignore-time '$wp/languages' '$SITE/wp-content/languages';
+            $m --ignore-time '$wp/uploads' '$SITE/wp-content/uploads'"
+
+      # Pretty addresses (/rooms/) need the WordPress block in .htaccess. The file also holds the password of the
+      # folder: it is only read and added to, never replaced; without it the run says what to do instead.
+      - name: Addresses in .htaccess
+        if: steps.access.outputs.ready == 'true' && !inputs.check
+        env:
+          SITE: ${{ steps.site.outputs.dir }}
+        run: |
+          ftp() { lftp -u "$FTP_USER" --env-password -e "$1; bye" "$FTP_HOST"; }
+          f="$RUNNER_TEMP/htaccess"
+          if ! ftp "get '$SITE/.htaccess' -o '$f'" > /dev/null 2>&1 || [ ! -s "$f" ]; then
+            echo "::notice::No .htaccess to add to: if /rooms/ shows Not Found, open Settings → Permalinks in the admin and press Save."
+            exit 0
+          fi
+          if grep -q '# BEGIN WordPress' "$f"; then
+            echo "The WordPress block is in .htaccess already."
+            exit 0
+          fi
+          cat >> "$f" <<'EOF'
+
+          # BEGIN WordPress
+          <IfModule mod_rewrite.c>
+          RewriteEngine On
+          RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+          RewriteBase /
+          RewriteRule ^index\.php$ - [L]
+          RewriteCond %{REQUEST_FILENAME} !-f
+          RewriteCond %{REQUEST_FILENAME} !-d
+          RewriteRule . /index.php [L]
+          </IfModule>
+          # END WordPress
+          EOF
+          ftp "put '$f' -o '$SITE/.htaccess'"
+          echo "Added the WordPress block to .htaccess."
