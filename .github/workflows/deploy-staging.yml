@@ -63,14 +63,20 @@ jobs:
           EOF
           ftp() { lftp -u "$FTP_USER" --env-password -e "$1; bye" "$FTP_HOST"; }
           umask 077
-          # The folder from STAGING_FTP_DIR, or the FTP root when the login opens straight into the beta folder.
+          if ! out=$(ftp "pwd" 2>&1); then
+            echo "::error::No FTPS connection: $(printf '%s' "$out" | tail -n 3 | tr '\n' ' ')"
+            exit 1
+          fi
+          echo "Connected over FTPS. Folders and files at the FTP start: $(ftp "cls -1" 2>&1 | tr '\n' ' ')"
+          # The folder from STAGING_FTP_DIR, or the FTP root (or its www) when the login opens straight into beta.
           site=""
-          for dir in "$FTP_DIR" "/"; do
+          for dir in "$FTP_DIR" "/" "/www" "/public_html"; do
             [ -n "$dir" ] || continue
-            if ftp "get '${dir%/}/wp-config.php' -o '$RUNNER_TEMP/wp-config.php'" > /dev/null 2>&1; then
+            if err=$(ftp "get '${dir%/}/wp-config.php' -o '$RUNNER_TEMP/wp-config.php'" 2>&1 > /dev/null); then
               site="${dir%/}"
               break
             fi
+            echo "No wp-config.php in '$dir': $(printf '%s' "$err" | tail -n 1)"
           done
           if [ -z "$site" ] && [ ! -s "$RUNNER_TEMP/wp-config.php" ]; then
             echo "::error::No wp-config.php on the FTP: neither in STAGING_FTP_DIR nor in the FTP root."
