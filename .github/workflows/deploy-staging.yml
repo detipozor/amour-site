@@ -95,6 +95,14 @@ jobs:
           echo "Table prefix in wp-config.php: ${prefix:-not found}"
           version=$(ftp "cat '$site/wp-includes/version.php'" 2> /dev/null | grep -oE "^\\\$wp_version = '[^']+'" | grep -oE "[0-9][0-9.]*" || true)
           echo "WordPress on the test copy: ${version:-unknown}"
+          # A test upload: one small file goes up and is removed, so a deploy can write here.
+          mkdir -p "$RUNNER_TEMP/probe" && echo probe > "$RUNNER_TEMP/probe/probe.txt"
+          if out=$(ftp "mirror --reverse --no-perms --parallel=4 '$RUNNER_TEMP/probe' '$site/wp-content/amour-probe'; rm -r '$site/wp-content/amour-probe'" 2>&1); then
+            echo "Test upload: OK."
+          else
+            echo "::error::The test upload failed: $(printf '%s' "$out" | tail -n 3 | tr '\n' ' ')"
+            exit 1
+          fi
           echo "dir=$site" >> "$GITHUB_OUTPUT"
 
       - uses: actions/checkout@v7
@@ -120,17 +128,33 @@ jobs:
           SITE: ${{ steps.site.outputs.dir }}
         run: |
           ftp() { lftp -u "$FTP_USER" --env-password -e "$1; bye" "$FTP_HOST"; }
-          env_dir=$(dirname "$(ls -d ~/.wp-env/*/WordPress | head -n 1)")
-          wp="$env_dir/WordPress/wp-content"
-          m="mirror --reverse --no-perms --parallel=4 --verbose=1 --exclude-glob .DS_Store"
+          # One folder per connection; on a failure the lftp log of that folder follows.
+          up() {
+            local cmd="mirror --reverse --no-perms --parallel=4 --verbose=1 --exclude-glob .DS_Store $3 '$1' '$SITE/$2'"
+            echo "::group::$2"
+            if ! ftp "$cmd"; then
+              echo "::endgroup::"
+              echo "::error::The upload of $2 failed. The lftp log follows."
+              lftp -d -u "$FTP_USER" --env-password -e "$cmd; bye" "$FTP_HOST" 2>&1 | grep -vi 'pass' | tail -n 40
+              exit 1
+            fi
+            echo "::endgroup::"
+          }
+          # wp-env keeps its files in ~/wp-env on Linux (~/.wp-env on a Mac).
+          wordpress=$(ls -d ~/wp-env/*/WordPress ~/.wp-env/*/WordPress 2> /dev/null | head -n 1 || true)
+          if [ -z "$wordpress" ]; then
+            echo "::error::No wp-env folder after the fill: $(ls -d ~/wp-env/* ~/.wp-env/* 2>&1 | tr '\n' ' ')"
+            exit 1
+          fi
+          env_dir=$(dirname "$wordpress")
           # Our code and the two plugins: an exact copy. Photos and languages: only new and changed files, nothing
           # removed, so a photo added in the admin of the test copy stays.
-          ftp "$m --delete wp-content/themes/amour '$SITE/wp-content/themes/amour';
-            $m --delete wp-content/plugins/amour-core '$SITE/wp-content/plugins/amour-core';
-            $m --delete '$env_dir/secure-custom-fields' '$SITE/wp-content/plugins/secure-custom-fields';
-            $m --delete '$env_dir/polylang' '$SITE/wp-content/plugins/polylang';
-            $m --ignore-time '$wp/languages' '$SITE/wp-content/languages';
-            $m --ignore-time '$wp/uploads' '$SITE/wp-content/uploads'"
+          up "$GITHUB_WORKSPACE/wp-content/themes/amour" wp-content/themes/amour --delete
+          up "$GITHUB_WORKSPACE/wp-content/plugins/amour-core" wp-content/plugins/amour-core --delete
+          up "$env_dir/secure-custom-fields" wp-content/plugins/secure-custom-fields --delete
+          up "$env_dir/polylang" wp-content/plugins/polylang --delete
+          up "$wordpress/wp-content/languages" wp-content/languages --ignore-time
+          up "$wordpress/wp-content/uploads" wp-content/uploads --ignore-time
 
       # Pretty addresses (/rooms/) need the WordPress block in .htaccess. The file also holds the password of the
       # folder: it is only read and added to, never replaced; without it the run says what to do instead.

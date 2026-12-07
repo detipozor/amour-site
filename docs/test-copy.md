@@ -12,7 +12,8 @@
 ## Уже готово (07.12)
 - На хостинге есть папка beta с WordPress и своей базой, папка закрыта паролем.
 - В `wp-config.php` стоит строка `define( 'WP_ENVIRONMENT_TYPE', 'staging' );`. Без нее выкладка остановится: это защита от выкладки на боевой сайт по ошибке.
-- Есть FTP-доступ только к папке beta, FTPS работает. Пароль FTP лежит в секрете GitHub `STAGING_FTP_PASSWORD`.
+- Есть FTP-доступ только к папке beta, FTPS работает, ограничение FTP по IP выключено. Пароль FTP лежит в секрете GitHub `STAGING_FTP_PASSWORD`, адрес и логин — в `STAGING_FTP_HOST` и `STAGING_FTP_USER`.
+- Первая выкладка прошла 07.12: тема, плагины, языки и фото уже на beta.
 
 ## 1. Остальные секреты GitHub
 Адрес FTP-сервера, логин и путь к папке — не пароли. Но репозиторий публичный, поэтому они тоже лежат в секретах, а не в файлах. Каждая команда спросит значение:
@@ -27,7 +28,7 @@ gh secret set STAGING_FTP_USER --repo detipozor/amour-site
 gh secret set STAGING_FTP_DIR --repo detipozor/amour-site
 ```
 
-В `STAGING_FTP_DIR` — полный путь к папке beta в аккаунте хостинга. Если FTP-логин сразу открывает папку beta, выкладка найдет WordPress и в корне FTP.
+`STAGING_FTP_DIR` нужен, только если FTP-логин открывает не папку beta, а весь аккаунт: тогда в нем полный путь к папке beta. У нас логин сразу открывает beta, и выкладка находит WordPress в корне FTP. Секрет со значением `/` лучше удалить: GitHub прячет значения секретов в журналах, и тогда вместо каждой косой черты там будут звездочки.
 
 ## 2. Проверка доступа
 GitHub → Actions → «Deploy to the test copy» → Run workflow. В списке «Use workflow from» выбери `staging`, поставь галочку «check» → Run workflow.
@@ -82,6 +83,7 @@ bin/beta-db.sh abc_
 
 ## Если что-то не так
 - **«No FTP access to the test copy in the GitHub secrets yet».** Не сделан шаг 1.
+- **«530 User denied by access rules».** На хостинге включено ограничение FTP по IP. Серверы GitHub входят с разных адресов, поэтому в панели («Користувачі FTP») кнопка должна показывать «Обмеження по IP вимкнено». Выключено 07.12.
 - **«No wp-config.php on the FTP».** Неверный путь в `STAGING_FTP_DIR`.
 - **«Login incorrect» или код 530.** Неверный логин в `STAGING_FTP_USER` или пароль в `STAGING_FTP_PASSWORD`.
 - **«no WP_ENVIRONMENT_TYPE 'staging'».** Нет строки в `wp-config.php`, см. «Уже готово».
