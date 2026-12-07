@@ -269,6 +269,9 @@ class Amour_Seed_Command {
 		update_option( 'timezone_string', 'Europe/Athens' );
 		update_option( 'default_comment_status', 'closed' );
 		update_option( 'default_ping_status', 'closed' );
+		// Photos in one folder, not by year and month: the test copy gets its photos from a fill on GitHub and its
+		// database from a fill on the Mac (docs/test-copy.md), and both must name the same files.
+		update_option( 'uploads_use_yearmonth_folders', 0 );
 	}
 
 	/**
