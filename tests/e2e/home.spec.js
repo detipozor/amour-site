@@ -170,7 +170,27 @@ test.describe( 'home: A day at Amour (HANDOFF, section 6.5)', () => {
 		await expect( page.locator( '#a-day-at-amour' ) ).toBeAttached();
 	} );
 
-	test( 'phone: a strip that scrolls with a finger, reachable with the keyboard, the caption follows', async ( { page } ) => {
+	test( 'phone: pinned as on the board, the next arch peeks in at the edge, the scroll moves the strip', async ( { page } ) => {
+		await page.setViewportSize( { width: 390, height: 844 } );
+		await page.goto( '/' );
+		const day = page.locator( '[data-day]' );
+		await expect( day ).not.toHaveClass( /is-carousel/ );
+		await expect( page.locator( '.am-day__title' ) ).toHaveCSS( 'font-size', '34px' );
+		await goTo( page, () => document.querySelector( '[data-day]' ).getBoundingClientRect().top + window.scrollY );
+		await expect.poll( () => capOpacity( page, 0 ) ).toBe( 1 );
+		expect( Math.round( ( await page.locator( '.am-day__stage' ).boundingBox() ).y ) ).toBe( 0 );
+		// The arch is 78% of the width, and the next one is partly on the screen.
+		const arch = await page.locator( '.am-day__card[data-k="0"]' ).boundingBox();
+		expect( Math.round( arch.width ) ).toBe( Math.round( 390 * 0.78 ) );
+		const next = await page.locator( '.am-day__card[data-k="1"]' ).boundingBox();
+		expect( next.x ).toBeLessThan( 390 );
+		expect( next.x + next.width ).toBeGreaterThan( 390 );
+		await goTo( page, () => document.querySelector( '[data-day]' ).getBoundingClientRect().top + window.scrollY + 844 * 0.45 * 2 );
+		await expect.poll( () => capOpacity( page, 2 ) ).toBe( 1 );
+	} );
+
+	test( 'reduced motion: a strip that scrolls with a finger, reachable with the keyboard, the caption follows', async ( { page } ) => {
+		await page.emulateMedia( { reducedMotion: 'reduce' } );
 		await page.setViewportSize( { width: 390, height: 844 } );
 		await page.goto( '/' );
 		const day = page.locator( '[data-day]' );

@@ -8,7 +8,7 @@
  * Phone: closer views and short labels; tablets: short labels, the places fitted beside the card. Not pinned with reduced motion or on short screens: the tabs switch views.
  */
 
-import { onScroll, clamp, smooth, reduceMotion } from '@amour/motion';
+import { onScroll, clamp, smooth, reduceMotion, screenSize } from '@amour/motion';
 
 const map = document.querySelector( '[data-map]' );
 
@@ -267,7 +267,7 @@ if ( map ) {
 		} );
 	};
 
-	let last = { vh: window.innerHeight, vw: window.innerWidth };
+	let last = screenSize();
 	onScroll( ( state ) => {
 		last = state;
 		update( state );

@@ -40,7 +40,14 @@ if ( root && ! reduceMotion() ) {
 		spots = cards.map( ( card ) => ( { card, mid: card.offsetLeft + card.offsetWidth / 2 } ) );
 	};
 	measure();
-	window.addEventListener( 'resize', measure );
+	// Only a new width changes the cards; on a phone the browser bar fires resize all through the scroll.
+	let measuredWidth = window.innerWidth;
+	window.addEventListener( 'resize', () => {
+		if ( window.innerWidth !== measuredWidth ) {
+			measuredWidth = window.innerWidth;
+			measure();
+		}
+	} );
 
 	let x = 0;
 	let speed = 0;

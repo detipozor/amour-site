@@ -1039,3 +1039,30 @@ a.am-es-hero__wa:hover {
 		transition: none;
 	}
 }
+
+/* Touch screens: no blur behind the floating cards and buttons. A phone redraws a blur on every frame of the court video and scroll under it,
+   and that makes the court video and scroll stutter; the background is nearly opaque, so it looks the same. */
+@media (hover: none) {
+
+	.am-es-hero__pause,
+	.am-es-card,
+	.am-es-court__card,
+	.am-es-plan__rooms,
+	.am-es-spot {
+		-webkit-backdrop-filter: none;
+		backdrop-filter: none;
+	}
+
+	/* These were lighter, the blur carried the text: without it a denser background does */
+	.am-es-court__card {
+		background: color-mix(in srgb, var(--c-dark) 72%, transparent);
+	}
+
+	.am-es-plan__rooms {
+		background: color-mix(in srgb, var(--c-paper) 88%, transparent);
+	}
+
+	.am-es-spot {
+		background: color-mix(in srgb, var(--c-paper) 90%, transparent);
+	}
+}

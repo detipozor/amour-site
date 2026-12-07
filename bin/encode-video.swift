@@ -1,9 +1,13 @@
 // Makes the site versions of a video with the encoder built into macOS (nothing to install).
 //
-//   swift bin/encode-video.swift <source.mp4> <out.mp4> <width> <kbit/s>
+//   swift bin/encode-video.swift <source.mp4> <out.mp4> <width> <kbit/s> [height]
 //
-//   swift bin/encode-video.swift master.mp4 assets/images/home-hero-video.mp4 1920 1000        // about 2.5 MB for 20 s
-//   swift bin/encode-video.swift master.mp4 assets/images/home-hero-video-phone.mp4 1280 550   // 720p for phones
+//   swift bin/encode-video.swift master.mp4 assets/images/home-hero-video.mp4 1920 1000              // about 2.5 MB for 20 s
+//   swift bin/encode-video.swift master.mp4 assets/images/home-hero-video-phone.mp4 960 630 720      // phones, 1.5 MB, see below
+//
+// With a height the frame keeps that shape and the source is cut evenly on both sides (centre crop). The phone
+// version is 4:3: in the arch of a phone only the middle of the 16:9 frame shows, so the bits go there.
+// The master of the home video is the first file in Git: git show 6b1d67b:assets/images/home-hero-video.mp4
 //
 // HANDOFF, section 10: H.264 MP4 that starts playing before it is fully loaded, no sound track,
 // no metadata from the camera (the drone writes its position into the file).
@@ -16,6 +20,7 @@ struct Job {
 	let output: URL
 	let width: Int
 	let kbps: Int
+	let height: Int?
 }
 
 func settings(width: Int, height: Int, kbps: Int, fps: Int) -> [String: Any] {
@@ -46,7 +51,7 @@ func encode(_ job: Job) async throws {
 	let size: CGSize = try await track.load(.naturalSize)
 	let fps: Float = try await track.load(.nominalFrameRate)
 	let ratio: Double = Double(size.height) / Double(size.width)
-	let height: Int = Int((Double(job.width) * ratio / 2).rounded()) * 2
+	let height: Int = job.height ?? Int((Double(job.width) * ratio / 2).rounded()) * 2
 
 	let reader = try AVAssetReader(asset: asset)
 	let pixels: [String: Any] = [kCVPixelBufferPixelFormatTypeKey as String: kCVPixelFormatType_420YpCbCr8BiPlanarVideoRange]
@@ -100,11 +105,11 @@ func encode(_ job: Job) async throws {
 }
 
 let args = CommandLine.arguments
-guard args.count == 5, let width = Int(args[3]), let kbps = Int(args[4]) else {
-	print("usage: swift bin/encode-video.swift <source> <out.mp4> <width> <kbit/s>")
+guard args.count == 5 || args.count == 6, let width = Int(args[3]), let kbps = Int(args[4]) else {
+	print("usage: swift bin/encode-video.swift <source> <out.mp4> <width> <kbit/s> [height]")
 	exit(2)
 }
-let job = Job(source: URL(fileURLWithPath: args[1]), output: URL(fileURLWithPath: args[2]), width: width, kbps: kbps)
+let job = Job(source: URL(fileURLWithPath: args[1]), output: URL(fileURLWithPath: args[2]), width: width, kbps: kbps, height: args.count == 6 ? Int(args[5]) : nil)
 
 let finished = DispatchSemaphore(value: 0)
 var failure: String?

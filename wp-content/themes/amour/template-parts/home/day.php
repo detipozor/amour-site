@@ -1,9 +1,9 @@
 <?php
 /**
  * A day at Amour (board Main-v2; HANDOFF, section 6.5): a strip of arches from morning to evening, the one in
- * the middle in colour, the rest quiet (grey and a little sepia). Desktop: the block is pinned and the scroll
- * moves the strip one frame at a time on a soft curve (assets/js/home/day.js). Phone and reduced motion:
- * a strip that scrolls with a finger, the neighbours peek at the edges (docs/12, section 10).
+ * the middle in colour, the rest quiet (grey and a little sepia). Desktop and phone, as on the board: the block
+ * is pinned and the scroll moves the strip one frame at a time on a soft curve (assets/js/home/day.js).
+ * Reduced motion and very short screens: a strip that scrolls with a finger, the neighbours at the edges.
  *
  * The strip repeats the frames on both sides (three before, three after), so the first and last frames have
  * neighbours too; the repeats are hidden from screen readers.

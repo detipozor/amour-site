@@ -122,6 +122,17 @@
 	backdrop-filter: blur(14px);
 }
 
+/* Touch screens: no blur behind the floating Pause button. A phone redraws a blur on every frame of the video under it,
+   and that makes the video stutter; the background is nearly opaque, so it looks the same. */
+@media (hover: none) {
+
+	.am-hero__pause,
+	.am-map__tabs {
+		-webkit-backdrop-filter: none;
+		backdrop-filter: none;
+	}
+}
+
 .am-hero__pause[hidden] {
 	display: none;
 }
@@ -312,6 +323,15 @@
 	height: calc(100vh + (var(--nf) - 1) * 45vh + 25vh); /* pinned: 45vh of scroll per frame */
 }
 
+@media (max-width: 760px) {
+
+	.am-day {
+		--head-fs: 34px;
+		--cap-h: 118px;
+		--line-fs: 19px;
+	}
+}
+
 .am-day__stage {
 	position: sticky;
 	top: 0;
@@ -390,8 +410,9 @@
 	text-wrap: balance;
 }
 
-/* Phone and reduced motion: a strip that scrolls with a finger (docs/12): the arch 78% wide,
-   the neighbours smaller and quiet at the edges; --ea per card from assets/js/home/day.js */
+/* Reduced motion and very short screens: a strip that scrolls with a finger: the arch 78% wide, the neighbours
+   smaller and quiet at the edges, shrinking towards the middle so their edge still peeks in;
+   --ea and --side per card from assets/js/home/day.js */
 .am-day.is-carousel {
 	--top-pad: 100px;
 	--head-fs: 34px;
@@ -433,6 +454,7 @@
 	border-radius: calc(39vw * (1 - var(--ea))) calc(39vw * (1 - var(--ea))) 24px 24px;
 	scroll-snap-align: center;
 	transform: scale(calc(1 - 0.28 * var(--ea)));
+	transform-origin: calc(50% - 50% * var(--side, 0)) 50%;
 }
 
 .am-day.is-carousel .am-day__card img {
