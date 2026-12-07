@@ -5,15 +5,18 @@
  * - Pause button for the video (WCAG 2.2.2); the video also rests while it is off screen.
  */
 
-import { onScroll, clamp, smooth, reduceMotion } from '@amour/motion';
+import { onScroll, clamp, smooth, reduceMotion, scrollDriven } from '@amour/motion';
 
 const hero = document.querySelector( '[data-hero]' );
 
 if ( hero ) {
-	onScroll( ( { y } ) => {
-		const p = reduceMotion() ? 0 : smooth( clamp( y / 520 ) );
-		hero.style.setProperty( '--p', p.toFixed( 4 ) );
-	} );
+	// The browser opens the arch itself in step with the scroll where it can (home.css); the script elsewhere.
+	if ( ! scrollDriven || reduceMotion() ) {
+		onScroll( ( { y } ) => {
+			const p = reduceMotion() ? 0 : smooth( clamp( y / 520 ) );
+			hero.style.setProperty( '--p', p.toFixed( 4 ) );
+		} );
+	}
 
 	const video = hero.querySelector( 'video' );
 	const pause = hero.querySelector( '[data-hero-pause]' );

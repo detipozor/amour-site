@@ -3,14 +3,15 @@
  * and drifts against the scroll. Only pictures marked data-parallax take part:
  *   data-parallax=""       everywhere (6% drift);
  *   data-parallax="phone"  only on a phone, stronger (8%), as the room cards at Casa Momo.
- * Off with reduced motion.
+ * Off with reduced motion. Where the browser runs scroll-linked animations, CSS does it on the compositor
+ * (base.css) and this script stays out.
  */
 
-import { onScroll, clamp, reduceMotion } from '@amour/motion';
+import { onScroll, clamp, reduceMotion, scrollDriven } from '@amour/motion';
 
 const pictures = [ ...document.querySelectorAll( 'img[data-parallax]' ) ];
 
-if ( pictures.length && ! reduceMotion() ) {
+if ( pictures.length && ! reduceMotion() && ! scrollDriven ) {
 	onScroll( ( { vh, vw } ) => {
 		const phone = vw < 760;
 		for ( const img of pictures ) {

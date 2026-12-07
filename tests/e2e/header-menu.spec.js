@@ -9,9 +9,10 @@ import { AUTH_FILE } from './auth.js';
 /** Wait until the smooth scroll has glided to where the wheel sent it. */
 const glidedTo = ( page, y ) => page.waitForFunction( ( target ) => Math.abs( window.scrollY - target ) < 2, y );
 
+/** Wait until the timed animations are over (the scroll-linked ones always "run": they follow the scroll). */
 const settle = ( page ) =>
 	page.waitForFunction( () =>
-		document.getAnimations().every( ( a ) => a.playState !== 'running' || a.effect?.getTiming().iterations === Infinity )
+		document.getAnimations().every( ( a ) => a.playState !== 'running' || a.effect?.getTiming().iterations === Infinity || ( typeof ScrollTimeline !== 'undefined' && a.timeline instanceof ScrollTimeline ) )
 	);
 
 const axe = async ( page ) => {

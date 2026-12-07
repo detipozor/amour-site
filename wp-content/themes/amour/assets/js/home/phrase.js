@@ -5,11 +5,12 @@
  * With reduced motion the block is full width and the phrase is lit at once.
  */
 
-import { onScroll, clamp, smooth, reduceMotion } from '@amour/motion';
+import { onScroll, clamp, smooth, reduceMotion, scrollDriven } from '@amour/motion';
 
 const block = document.querySelector( '[data-phrase]' );
 
-if ( block ) {
+// The browser runs both in step with the scroll where it can (home.css); then only reduced motion is left here.
+if ( block && ( ! scrollDriven || reduceMotion() ) ) {
 	onScroll( ( { vh } ) => {
 		if ( reduceMotion() ) {
 			block.style.setProperty( '--ph', '1' );

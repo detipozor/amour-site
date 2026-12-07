@@ -234,7 +234,12 @@ test.describe( 'home: rooms grid (HANDOFF, section 6.6)', () => {
 		const box = await pic.boundingBox();
 		expect( Math.round( box.height / box.width * 100 ) ).toBe( 125 );
 		await expect( page.locator( '.am-unit__alt' ).first() ).toBeHidden();
-		await expect.poll( () => page.locator( '.am-unit__img' ).first().evaluate( ( el ) => el.style.scale ) ).toBe( '1.2' );
+		// Scaled up a little and drifting (by the browser in step with the scroll, or by parallax.js)
+		await expect.poll( () => page.locator( '.am-unit__img' ).first().evaluate( ( el ) => getComputedStyle( el ).scale ) ).toBe( '1.2' );
+		const drift = () => page.locator( '.am-unit__img' ).first().evaluate( ( el ) => getComputedStyle( el ).translate );
+		const before = await drift();
+		await page.evaluate( () => window.scrollBy( 0, 300 ) );
+		await expect.poll( drift ).not.toBe( before );
 	} );
 } );
 

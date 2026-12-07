@@ -8,7 +8,7 @@
  * Phone: closer views and short labels; tablets: short labels, the places fitted beside the card. Not pinned with reduced motion or on short screens: the tabs switch views.
  */
 
-import { onScroll, clamp, smooth, reduceMotion, screenSize } from '@amour/motion';
+import { onScroll, clamp, smooth, reduceMotion, screenSize, nearScreen } from '@amour/motion';
 
 const map = document.querySelector( '[data-map]' );
 
@@ -176,6 +176,7 @@ if ( map ) {
 		roads.forEach( ( road ) => road.classList.toggle( 'is-on', step === 3 && Number( road.dataset.road ) === trip ) );
 	};
 
+	let placedTable = null;
 	const setIntro = ( ix, isIntro ) => {
 		map.classList.toggle( 'is-intro', isIntro );
 		if ( ! isIntro ) {
@@ -186,17 +187,24 @@ if ( map ) {
 		intro.style.background = `color-mix(in srgb, color-mix(in srgb, var(--c-sky) ${ ( k * 100 ).toFixed( 1 ) }%, var(--c-limestone)) ${ ( a * 100 ).toFixed( 1 ) }%, transparent)`;
 		introText.style.opacity = ( 1 - smooth( clamp( ix * 2 ) ) ).toFixed( 3 );
 		const table = phone ? FIGS_PHONE : FIGS;
+		// Place and size change only with the layout (phone or not): written then, not on every frame.
+		const placeNow = table !== placedTable;
+		placedTable = table;
 		figs.forEach( ( fig, i ) => {
 			const q = table[ i ];
 			if ( ! q ) {
-				fig.style.display = 'none';
+				if ( placeNow ) {
+					fig.style.display = 'none';
+				}
 				return;
 			}
-			fig.style.display = '';
-			fig.style.left = q[ 0 ];
-			fig.style.top = q[ 1 ];
-			fig.style.width = q[ 2 ];
-			fig.firstElementChild.style.aspectRatio = q[ 3 ];
+			if ( placeNow ) {
+				fig.style.display = '';
+				fig.style.left = q[ 0 ];
+				fig.style.top = q[ 1 ];
+				fig.style.width = q[ 2 ];
+				fig.firstElementChild.style.aspectRatio = q[ 3 ];
+			}
 			fig.style.transform = `translate(-50%, -50%) translate(${ ( q[ 4 ] * 60 * ix ).toFixed( 1 ) }vw, ${ ( q[ 5 ] * 50 * ix ).toFixed( 1 ) }vh) scale(${ ( 1 + 1.4 * ix ).toFixed( 3 ) })`;
 			fig.style.opacity = ( 1 - smooth( clamp( ( ix - 0.25 ) / 0.6 ) ) ).toFixed( 3 );
 		} );
@@ -268,9 +276,15 @@ if ( map ) {
 	};
 
 	let last = screenSize();
+	// Far from the screen the map waits: no sizes read, no styles written while another block scrolls.
+	const near = nearScreen( map );
+	let drawn = false;
 	onScroll( ( state ) => {
 		last = state;
-		update( state );
+		if ( near() || ! drawn ) {
+			drawn = true;
+			update( state );
+		}
 	} );
 
 	/* Day trips: the place under the pointer, in focus or tapped */

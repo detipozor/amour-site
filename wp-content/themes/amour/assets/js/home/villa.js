@@ -12,7 +12,7 @@
  * Not pinned on short screens (under 480 px) and with reduced motion: the villa stands open.
  */
 
-import { onScroll, clamp, smooth, reduceMotion } from '@amour/motion';
+import { onScroll, clamp, smooth, reduceMotion, nearScreen } from '@amour/motion';
 
 const rooms = document.querySelector( '[data-rooms]' );
 const villa = document.querySelector( '[data-home-villa]' );
@@ -46,6 +46,9 @@ if ( rooms && villa ) {
 	};
 
 	let pinned = null;
+	let lastPinTop = '';
+	const nearRooms = nearScreen( rooms );
+	const nearVilla = nearScreen( villa );
 
 	onScroll( ( { vh, vw } ) => {
 		const want = ! reduceMotion() && vh >= 480;
@@ -58,12 +61,25 @@ if ( rooms && villa ) {
 				return;
 			}
 		}
-		if ( ! pinned ) {
+		if ( ! pinned || ( ! nearRooms() && ! nearVilla() ) ) {
 			return;
 		}
 
-		// The villa card's size in the grid (both parts use it).
+		// Every size is read first, then the styles are written: a read after a write would make the browser
+		// lay the page out again, several times a frame.
 		const docW = document.documentElement.clientWidth;
+		const Hin = pin.offsetHeight;
+		const pinTop = `${ Math.round( vh - Hin ) }px`;
+		if ( pinTop !== lastPinTop ) {
+			lastPinTop = pinTop; // changes only with the screen size
+			pin.style.setProperty( '--pin-top', pinTop );
+		}
+		const roomsTop = rooms.getBoundingClientRect().top;
+		const inTop = pin.getBoundingClientRect().top;
+		const st = card ? card.getBoundingClientRect() : null;
+		const vTop = villa.getBoundingClientRect().top;
+
+		// The villa card's size in the grid (both parts use it).
 		const gut = clamp( vw * 0.04, 16, 56 );
 		const phone = docW < 760;
 		const cardW = phone ? docW - 2 * gut : ( Math.min( docW - 2 * gut, 1240 ) - 24 ) / 2;
@@ -74,18 +90,14 @@ if ( rooms && villa ) {
 		const capShift = wfs * 0.62 + 18;
 
 		/* 1. Rooms */
-		const Hin = pin.offsetHeight;
-		pin.style.setProperty( '--pin-top', `${ Math.round( vh - Hin ) }px` );
-		const rk = clamp( ( -rooms.getBoundingClientRect().top - ( Hin - vh ) - 250 ) / 700 );
+		const rk = clamp( ( -roomsTop - ( Hin - vh ) - 250 ) / 700 );
 		const fe = smooth( rk );
-		const inTop = pin.getBoundingClientRect().top;
 		grid.style.opacity = ( 1 - smooth( clamp( rk / 0.4 ) ) ).toFixed( 3 );
 
 		if ( fly && card ) {
 			card.style.opacity = rk > 0 ? '0' : '';
 			fly.style.opacity = rk > 0 ? '1' : '0';
 			if ( rk > 0 ) {
-				const st = card.getBoundingClientRect();
 				fly.style.left = px( lerp( st.left, ( docW - cardW ) / 2, fe ) );
 				fly.style.top = px( lerp( st.top, ( vh - cardH ) / 2, fe ) - inTop );
 				fly.style.width = px( lerp( st.width, cardW, fe ) );
@@ -112,7 +124,6 @@ if ( rooms && villa ) {
 		} );
 
 		/* 2. Villa */
-		const vTop = villa.getBoundingClientRect().top;
 		const vk = clamp( -vTop / 1100 );
 		const vbg = smooth( clamp( vk / 0.3 ) );
 		const vg = smooth( clamp( ( vk - 0.12 ) / 0.55 ) );

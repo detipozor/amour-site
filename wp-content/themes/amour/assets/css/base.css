@@ -4,6 +4,41 @@
  * Class names follow the boards (am-*), so markup carries over from design/boards as it is.
  */
 
+/*
+ * Scroll progress of the animated blocks, from 0 to 1. Registered as numbers so the browser can animate them in
+ * step with the scroll (animation-timeline, see home.css, pages.css, footer.css); the scripts write the same
+ * values where it cannot.
+ */
+@property --p {
+	syntax: "<number>";
+	inherits: true;
+	initial-value: 0;
+}
+
+@property --ph {
+	syntax: "<number>";
+	inherits: true;
+	initial-value: 0;
+}
+
+@property --q {
+	syntax: "<number>";
+	inherits: true;
+	initial-value: 0;
+}
+
+@property --r {
+	syntax: "<number>";
+	inherits: true;
+	initial-value: 0;
+}
+
+@property --fw {
+	syntax: "<number>";
+	inherits: true;
+	initial-value: 1;
+}
+
 *,
 *::before,
 *::after {
@@ -354,4 +389,49 @@ nav a {
 	color: var(--text-2);
 	font-size: 13px;
 	pointer-events: none;
+}
+
+/* Photo parallax (assets/js/parallax.js): run by the browser in step with the scroll where it can, on the
+   compositor. The picture is scaled up a little and drifts against the scroll while its frame crosses the screen:
+   6% everywhere, 8% for the phone-only ones. The timeline follows the frame, not the picture: the frame clips
+   with overflow: hidden, which makes it a scroll box of its own for a timeline of the picture. */
+@supports (animation-timeline: view()) and (animation-range: entry 0% entry 10vh) {
+
+	@media (prefers-reduced-motion: no-preference) {
+
+		:has(> img[data-parallax]) {
+			view-timeline-name: --am-frame;
+		}
+
+		img[data-parallax=""] {
+			scale: 1.14;
+			animation-name: am-parallax;
+			animation-timing-function: linear;
+			animation-fill-mode: both;
+			animation-timeline: --am-frame;
+			animation-range: cover 0% cover 100%;
+		}
+	}
+
+	@media (prefers-reduced-motion: no-preference) and (max-width: 759.98px) {
+
+		img[data-parallax="phone"] {
+			scale: 1.2;
+			animation-name: am-parallax-phone;
+			animation-timing-function: linear;
+			animation-fill-mode: both;
+			animation-timeline: --am-frame;
+			animation-range: cover 0% cover 100%;
+		}
+	}
+}
+
+@keyframes am-parallax {
+	from { translate: 0 -6%; }
+	to { translate: 0 6%; }
+}
+
+@keyframes am-parallax-phone {
+	from { translate: 0 -8%; }
+	to { translate: 0 8%; }
 }

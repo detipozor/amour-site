@@ -10,6 +10,8 @@ const footer = document.querySelector( '.am-footer' );
 
 if ( footer ) {
 	const still = window.matchMedia( '(prefers-reduced-motion: reduce)' );
+	// As scrollDriven in motion.js: the browser runs the word in step with the scroll itself (footer.css).
+	const scrollDriven = CSS.supports( 'animation-timeline: view()' ) && CSS.supports( 'animation-range: entry 0% entry 10vh' );
 	const clamp = ( v ) => Math.max( 0, Math.min( 1, v ) );
 
 	let visible = false;
@@ -20,6 +22,9 @@ if ( footer ) {
 		if ( still.matches ) {
 			footer.style.setProperty( '--fw', '1' );
 			return;
+		}
+		if ( scrollDriven ) {
+			return; // the browser runs the word in step with the scroll (footer.css)
 		}
 		const vh = window.innerHeight;
 		const top = footer.getBoundingClientRect().top;

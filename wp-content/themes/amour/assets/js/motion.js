@@ -7,6 +7,13 @@ export const reduceMotion = () => window.matchMedia( '(prefers-reduced-motion: r
 
 export const clamp = ( v, min = 0, max = 1 ) => Math.max( min, Math.min( max, v ) );
 
+/**
+ * The browser runs scroll-linked CSS animations itself (animation-timeline): then CSS moves the simple effects in
+ * the same frame as the scroll, and a phone never sees them a frame late. The scripts then only set the final
+ * state for reduced motion. The same test as @supports in the CSS.
+ */
+export const scrollDriven = typeof CSS !== 'undefined' && CSS.supports( 'animation-timeline: view()' ) && CSS.supports( 'animation-range: entry 0% entry 10vh' );
+
 /** The boards' soft curve: slow start, slow finish. */
 export const smooth = ( v ) => v * v * ( 3 - 2 * v );
 
@@ -55,6 +62,27 @@ window.addEventListener( 'resize', () => {
 	resized = true;
 	queue();
 } );
+
+/**
+ * Whether an element is on the screen or within one screen of it, kept by an IntersectionObserver. A block far
+ * away skips its work on scroll, so it neither reads sizes (which makes the browser lay the page out again) nor
+ * writes styles while the visitor scrolls another block.
+ *
+ * @param {Element} el The block.
+ * @return {Function} Returns true while the block is near.
+ */
+export const nearScreen = ( el ) => {
+	let near = true;
+	new IntersectionObserver( ( entries ) => {
+		const was = near;
+		near = entries[ entries.length - 1 ].isIntersecting;
+		// A jump (a link to the block, a fast flick) can land before the observer knows: draw it now.
+		if ( near && ! was ) {
+			queue();
+		}
+	}, { rootMargin: '100% 0px' } ).observe( el );
+	return () => near;
+};
 
 /** The screen as the blocks see it: { vw, vh } with vh as in CSS 100vh (see above). */
 export const screenSize = () => {
