@@ -97,12 +97,15 @@ jobs:
           echo "WordPress on the test copy: ${version:-unknown}"
           # A dry run of an upload with the same command as the deploy: nothing is written.
           mkdir -p "$RUNNER_TEMP/probe" && echo probe > "$RUNNER_TEMP/probe/probe.txt"
-          if out=$(ftp "mirror --reverse --dry-run --no-perms '$RUNNER_TEMP/probe' '$site/wp-content/amour-probe'" 2>&1); then
-            echo "Upload test (dry run): OK"
-          else
-            echo "::warning::Upload test (dry run) failed: $(printf '%s' "$out" | tail -n 3 | tr '\n' ' ')"
-            lftp -d -u "$FTP_USER" --env-password -e "mirror --reverse --dry-run --no-perms '$RUNNER_TEMP/probe' '$site/wp-content/amour-probe'; bye" "$FTP_HOST" 2>&1 | grep -vi 'pass' | tail -n 40
-          fi
+          for opts in "--parallel=1" "--parallel=4"; do
+            if out=$(ftp "mirror --reverse --no-perms --verbose=1 $opts '$RUNNER_TEMP/probe' '$site/wp-content/amour-probe'; rm -r '$site/wp-content/amour-probe'" 2>&1); then
+              echo "Upload test $opts: OK: $(printf '%s' "$out" | tr '\n' ' ')"
+            else
+              echo "::warning::Upload test $opts failed: $(printf '%s' "$out" | tail -n 3 | tr '\n' ' ')"
+              lftp -d -u "$FTP_USER" --env-password -e "mirror --reverse --no-perms $opts '$RUNNER_TEMP/probe' '$site/wp-content/amour-probe'; bye" "$FTP_HOST" 2>&1 | grep -vi 'pass' | tail -n 40
+              ftp "rm -r '$site/wp-content/amour-probe'" > /dev/null 2>&1 || true
+            fi
+          done
           echo "dir=$site" >> "$GITHUB_OUTPUT"
 
       - uses: actions/checkout@v7
