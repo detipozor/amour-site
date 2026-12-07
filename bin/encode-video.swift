@@ -3,7 +3,7 @@
 //   swift bin/encode-video.swift <source.mp4> <out.mp4> <width> <kbit/s> [height]
 //
 //   swift bin/encode-video.swift master.mp4 assets/images/home-hero-video.mp4 1920 1000              // about 2.5 MB for 20 s
-//   swift bin/encode-video.swift master.mp4 assets/images/home-hero-video-phone.mp4 1200 1200 900    // phones, see below
+//   swift bin/encode-video.swift master.mp4 assets/images/home-hero-video-phone.mp4 960 630 720      // phones, 1.5 MB, see below
 //
 // With a height the frame keeps that shape and the source is cut evenly on both sides (centre crop). The phone
 // version is 4:3: in the arch of a phone only the middle of the 16:9 frame shows, so the bits go there.
