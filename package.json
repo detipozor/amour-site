@@ -12,7 +12,7 @@
     "wp:seed": "wp-env run cli wp amour seed --media=/var/www/html/amour-assets/images",
     "wp:live": "bin/live-copy.sh",
     "wp:stop": "wp-env stop",
-    "wp:reset": "wp-env reset && npm run wp:seed",
+    "wp:reset": "wp-env reset && wp-env run cli sh -c 'rm -rf wp-content/uploads/*' && npm run wp:seed",
     "i18n": "bin/i18n.sh",
     "lint": "npm run lint:php && npm run lint:js && npm run lint:css",
     "lint:php": "composer lint",
