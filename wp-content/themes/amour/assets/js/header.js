@@ -78,10 +78,12 @@ if ( header ) {
 		}
 	};
 
+	// The look under the logo is checked just after the frame is drawn, when the page is already laid out: in the
+	// frame itself it would make the browser lay the page out a second time, on every frame of the scroll.
 	const queue = () => {
 		if ( ! queued ) {
 			queued = true;
-			requestAnimationFrame( adapt );
+			requestAnimationFrame( () => setTimeout( adapt, 0 ) );
 		}
 	};
 
