@@ -12,7 +12,7 @@
  * With reduced motion: photos stand open, colours stand still, the details simply stand.
  */
 
-import { onScroll, clamp, reduceMotion } from '@amour/motion';
+import { onScroll, clamp, reduceMotion, scrollDriven } from '@amour/motion';
 
 const page = document.querySelector( '[data-room]' );
 
@@ -92,18 +92,19 @@ if ( page ) {
 			seenOthers.observe( others );
 		}
 
-		/* 1–2. Photos and colour, every frame the page scrolls */
+		/* 1–2. Photos and colour, every frame the page scrolls. Where the browser runs them itself in step with the
+		   scroll (room.css), the script only switches the tone of the details. */
 		let dark = null;
 		onScroll( ( { vh, vw } ) => {
-			const tops = figs.map( ( fig ) => fig.getBoundingClientRect().top );
 			const detTop = details.getBoundingClientRect().top;
-
-			tops.forEach( ( top, i ) => {
-				figs[ i ].style.setProperty( '--k', clamp( ( vh * 0.98 - top ) / ( vh * 0.6 ) ).toFixed( 3 ) );
-			} );
-
 			const t = vw < 760 ? clamp( ( vh * 0.55 - detTop ) / ( vh * 0.3 ) ) : clamp( ( vh * 0.95 - detTop ) / ( vh * 0.35 ) );
-			page.style.setProperty( '--t', t.toFixed( 3 ) );
+			if ( ! scrollDriven ) {
+				const tops = figs.map( ( fig ) => fig.getBoundingClientRect().top );
+				tops.forEach( ( top, i ) => {
+					figs[ i ].style.setProperty( '--k', clamp( ( vh * 0.98 - top ) / ( vh * 0.6 ) ).toFixed( 3 ) );
+				} );
+				page.style.setProperty( '--t', t.toFixed( 3 ) );
+			}
 			const isDark = t < 0.5;
 			if ( isDark !== dark ) {
 				dark = isDark;

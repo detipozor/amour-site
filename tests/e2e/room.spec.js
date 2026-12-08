@@ -55,11 +55,13 @@ test.describe( 'room page (HANDOFF, section 6 "Страница номера"; b
 		const details = page.locator( '[data-room-details]' );
 		await expect( details ).toHaveAttribute( 'data-tone', 'dark' );
 		await putAt( page, '[data-room-details]', 0.8 );
-		const mid = await cssVar( page.locator( '[data-room]' ), '--t' );
+		const mid = await cssVar( details, '--t' );
 		expect( mid ).toBeGreaterThan( 0 );
 		expect( mid ).toBeLessThan( 1 );
+		// The stage above runs into limestone at the same moment
+		expect( await cssVar( page.locator( '[data-room-stage]' ), '--t' ) ).toBeCloseTo( mid, 1 );
 		await putAt( page, '[data-room-details]', 0.2 );
-		expect( await cssVar( page.locator( '[data-room]' ), '--t' ) ).toBe( 1 );
+		expect( await cssVar( details, '--t' ) ).toBe( 1 );
 		await expect( details ).toHaveAttribute( 'data-tone', 'light' );
 		expect( await details.evaluate( ( el ) => getComputedStyle( el ).backgroundColor ) ).toMatch( LIMESTONE );
 	} );
@@ -140,17 +142,20 @@ test.describe( 'room page (HANDOFF, section 6 "Страница номера"; b
 		await page.goto( ROOM );
 		const loc = page.locator( '[data-loc]' );
 		const canvas = page.locator( '[data-loc-canvas]' );
+		// What the visitor sees: the zoom of the map (its transform) and the road and the places fading in
+		const zoom = () => canvas.evaluate( ( el ) => new DOMMatrix( getComputedStyle( el ).transform ).a );
+		const shown = ( selector ) => page.locator( selector ).first().evaluate( ( el ) => Number( getComputedStyle( el ).opacity ) );
 		await putAt( page, '[data-loc]', 0 );
 		await expect( loc ).toHaveClass( /is-pinned/ );
-		expect( await cssVar( canvas, '--z' ) ).toBeCloseTo( 0.6, 1 );
-		expect( await cssVar( canvas, '--road-o' ) ).toBe( 0 );
+		expect( await zoom() ).toBeCloseTo( 0.6, 1 );
+		expect( await shown( '.am-loc__roads' ) ).toBe( 0 );
 		await expect( loc ).toHaveClass( /is-hint/ );
 		await expect( page.locator( '[data-dock]' ) ).toHaveClass( /is-away/ ); // the map is under the capsule
 
 		await at( page, await page.evaluate( () => document.querySelector( '[data-loc]' ).getBoundingClientRect().top + window.scrollY + 760 ) );
-		expect( await cssVar( canvas, '--z' ) ).toBeCloseTo( 6.2, 1 );
-		expect( await cssVar( canvas, '--road-o' ) ).toBe( 1 );
-		expect( await cssVar( canvas, '--spot-o' ) ).toBe( 1 );
+		expect( await zoom() ).toBeCloseTo( 6.2, 1 );
+		expect( await shown( '.am-loc__roads' ) ).toBe( 1 );
+		expect( await shown( '.am-loc__spot:not(.is-main)' ) ).toBe( 1 );
 		const hotel = await page.locator( '.am-loc__spot.is-main' ).boundingBox();
 		expect( hotel.x ).toBeGreaterThan( 0 );
 		expect( hotel.y ).toBeGreaterThan( 0 );
