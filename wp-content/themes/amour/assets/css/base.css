@@ -39,6 +39,44 @@
 	initial-value: 1;
 }
 
+/* Room page: each photo (--k), wine into limestone (--t); court page: court rising (--ce), pinned court (--ck),
+   day into night (--night); location map: the camera's way down (--me, close in when not pinned) */
+@property --k {
+	syntax: "<number>";
+	inherits: true;
+	initial-value: 1;
+}
+
+@property --t {
+	syntax: "<number>";
+	inherits: true;
+	initial-value: 0;
+}
+
+@property --ce {
+	syntax: "<number>";
+	inherits: true;
+	initial-value: 0;
+}
+
+@property --ck {
+	syntax: "<number>";
+	inherits: true;
+	initial-value: 0;
+}
+
+@property --night {
+	syntax: "<number>";
+	inherits: true;
+	initial-value: 0;
+}
+
+@property --me {
+	syntax: "<number>";
+	inherits: true;
+	initial-value: 1;
+}
+
 *,
 *::before,
 *::after {

@@ -8,7 +8,7 @@
  * Not pinned with reduced motion or on short screens: the map stands close in (the CSS default).
  */
 
-import { onScroll, clamp, smooth, reduceMotion } from '@amour/motion';
+import { onScroll, clamp, smooth, reduceMotion, scrollDriven, nearScreen } from '@amour/motion';
 
 const loc = document.querySelector( '[data-loc]' );
 
@@ -39,6 +39,29 @@ if ( loc ) {
 		seen.observe( loc );
 	}
 
+	// Where the browser runs the camera in step with the scroll (room.css), it gets the two views and the hotel
+	// once per screen size; the script then only shows the hint.
+	let given = '';
+	const give = ( far, near ) => {
+		const key = `${ far.z }|${ near.dx }|${ canvas.offsetWidth }`;
+		if ( key === given ) {
+			return;
+		}
+		given = key;
+		const set = ( name, value ) => canvas.style.setProperty( name, String( value ) );
+		set( '--hx', hx );
+		set( '--hy', hy );
+		set( '--far-z', far.z );
+		set( '--far-dx', far.dx );
+		set( '--far-dy', far.dy );
+		set( '--near-z', near.z );
+		set( '--near-dx', near.dx );
+		set( '--near-dy', near.dy );
+		set( '--uw', ( 2400 / canvas.offsetWidth ).toFixed( 4 ) );
+		loc.classList.add( 'is-css' );
+	};
+	const isNear = nearScreen( loc );
+
 	onScroll( ( { vh, vw } ) => {
 		const far = vw <= 760 ? FAR_PHONE : FAR;
 		const near = vw > 760 && vw < 1100 ? NEAR_TABLET : NEAR;
@@ -47,6 +70,14 @@ if ( loc ) {
 			pinned = want;
 			loc.classList.toggle( 'is-pinned', pinned );
 		}
+		if ( scrollDriven ) {
+			give( far, near );
+			if ( isNear() ) {
+				const top = loc.getBoundingClientRect().top;
+				loc.classList.toggle( 'is-hint', pinned && clamp( -top / 760 ) < 0.15 && top < vh );
+			}
+			return;
+		}
 		const top = loc.getBoundingClientRect().top;
 		const mk = pinned ? clamp( -top / 760 ) : 1;
 		const me = smooth( mk );
@@ -54,10 +85,11 @@ if ( loc ) {
 		const ox = ( hx - far.dx ) * far.z + ( ( hx - near.dx ) * near.z - ( hx - far.dx ) * far.z ) * me;
 		const oy = ( hy - far.dy ) * far.z + ( ( hy - near.dy ) * near.z - ( hy - far.dy ) * far.z ) * me;
 
+		const cw = canvas.offsetWidth; // read before the writes below, so the page is not laid out twice
 		canvas.style.setProperty( '--z', z.toFixed( 4 ) );
 		canvas.style.setProperty( '--fx', ( hx - ox / z ).toFixed( 3 ) );
 		canvas.style.setProperty( '--fy', ( hy - oy / z ).toFixed( 3 ) );
-		canvas.style.setProperty( '--u', ( 2400 / ( canvas.offsetWidth * z ) ).toFixed( 4 ) );
+		canvas.style.setProperty( '--u', ( 2400 / ( cw * z ) ).toFixed( 4 ) );
 		canvas.style.setProperty( '--road-o', clamp( ( me - 0.55 ) / 0.35 ).toFixed( 3 ) );
 		canvas.style.setProperty( '--spot-o', clamp( ( me - 0.6 ) / 0.3 ).toFixed( 3 ) );
 		loc.classList.toggle( 'is-hint', pinned && mk < 0.15 && top < vh ); // only once the map is on the screen

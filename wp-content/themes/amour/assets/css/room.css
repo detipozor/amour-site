@@ -972,3 +972,85 @@ a.am-loc__maps:hover {
 		transition: none;
 	}
 }
+
+/* ---------- Scroll-linked effects run by the browser (animation-timeline), as on the home page ----------
+   In step with the scroll, no script in between (room.js and location.js write the same values elsewhere).
+   1. Each photo: k = (0.98vh - top) / 0.6vh.
+   2. Wine into limestone with the details: t = (0.95vh - their top) / 0.35vh, on a phone (0.55vh - top) / 0.3vh.
+      The details start right below the stage, so the stage reads the same moment from its own bottom edge.
+   3. The location map: me = smooth(-top / 760) while pinned; the zoom moves on a log scale and the hotel's offset
+      from the middle evenly (location.js writes the two views and the hotel: --far-*, --near-*, --hx, --hy, --uw). */
+@supports (animation-timeline: view()) and (animation-range: entry 0% entry 10vh) {
+
+	@media (prefers-reduced-motion: no-preference) {
+
+		.am-room.is-live .am-room__fig {
+			animation-name: am-scroll-k;
+			animation-timing-function: linear;
+			animation-fill-mode: both;
+			animation-timeline: view();
+			animation-range: entry 2vh entry 62vh;
+		}
+
+		.am-room.is-live .am-room__stage {
+			animation-name: am-scroll-t;
+			animation-timing-function: linear;
+			animation-fill-mode: both;
+			animation-timeline: view();
+			animation-range: exit 5vh exit 40vh;
+		}
+
+		.am-room.is-live .am-room__details {
+			animation-name: am-scroll-t;
+			animation-timing-function: linear;
+			animation-fill-mode: both;
+			animation-timeline: view();
+			animation-range: entry 5vh entry 40vh;
+		}
+
+		.am-loc.is-pinned {
+			animation-name: am-scroll-me;
+			animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 1);
+			animation-fill-mode: both;
+			animation-timeline: view();
+			animation-range: entry 100vh entry calc(100vh + 760px);
+		}
+
+		.am-loc.is-css .am-loc__canvas {
+			--z: exp(calc(log(var(--far-z)) + (log(var(--near-z)) - log(var(--far-z))) * var(--me)));
+			--ox: calc((var(--hx) - var(--far-dx)) * var(--far-z) + ((var(--hx) - var(--near-dx)) * var(--near-z) - (var(--hx) - var(--far-dx)) * var(--far-z)) * var(--me));
+			--oy: calc((var(--hy) - var(--far-dy)) * var(--far-z) + ((var(--hy) - var(--near-dy)) * var(--near-z) - (var(--hy) - var(--far-dy)) * var(--far-z)) * var(--me));
+			--fx: calc(var(--hx) - var(--ox) / var(--z));
+			--fy: calc(var(--hy) - var(--oy) / var(--z));
+			--u: calc(var(--uw) / var(--z));
+			--road-o: clamp(0, (var(--me) - 0.55) / 0.35, 1);
+			--spot-o: clamp(0, (var(--me) - 0.6) / 0.3, 1);
+		}
+	}
+
+	@media (prefers-reduced-motion: no-preference) and (max-width: 759.98px) {
+
+		.am-room.is-live .am-room__stage {
+			animation-range: exit 45vh exit 75vh;
+		}
+
+		.am-room.is-live .am-room__details {
+			animation-range: entry 45vh entry 75vh;
+		}
+	}
+}
+
+@keyframes am-scroll-k {
+	from { --k: 0; }
+	to { --k: 1; }
+}
+
+@keyframes am-scroll-t {
+	from { --t: 0; }
+	to { --t: 1; }
+}
+
+@keyframes am-scroll-me {
+	from { --me: 0; }
+	to { --me: 1; }
+}

@@ -14,7 +14,7 @@
  * Reduced motion: nothing pinned, no video, no drift; the places still open.
  */
 
-import { onScroll, clamp, smooth, reduceMotion } from '@amour/motion';
+import { onScroll, clamp, smooth, reduceMotion, scrollDriven, nearScreen } from '@amour/motion';
 
 const page = document.querySelector( '[data-estate]' );
 
@@ -176,25 +176,40 @@ if ( page ) {
 		} );
 	}
 
-	/* 1–4. Scroll */
+	/* 1–4. Scroll. Where the browser runs the court and the plan's drift in step with the scroll (estate.css),
+	   the script leaves them alone and only steps the pool and sizes the plan; far from the screen it waits. */
+	const cssCourt = scrollDriven && CSS.supports( 'timeline-scope: --a' );
+	const nearPool = poolPin ? nearScreen( poolPin ) : () => false;
+	const nearPlan = box ? nearScreen( box ) : () => false;
 	let pinned = null;
+	let planW = '';
 	onScroll( ( { vh } ) => {
 		const want = motion && vh >= 480;
 		if ( want !== pinned ) {
 			pinned = want;
 			page.classList.toggle( 'is-pinned', pinned );
+			if ( cssCourt ) {
+				// Not pinned, the court stands as at the end of the day; pinned, the browser runs it.
+				[ [ '--ce', '1' ], [ '--ck', '0' ], [ '--night', '0' ] ].forEach( ( [ name, value ] ) =>
+					pinned ? page.style.removeProperty( name ) : page.style.setProperty( name, value )
+				);
+				box?.style.setProperty( '--plan-ty', '0%' );
+			}
+			box?.style.setProperty( '--plan-sc', pinned ? '1.08' : '1' );
 		}
-		const courtTop = court ? court.getBoundingClientRect().top : 0;
-		const poolTop = poolPin ? poolPin.getBoundingClientRect().top : 0;
-		const plan = box ? box.getBoundingClientRect() : null;
+		const courtTop = court && ! cssCourt ? court.getBoundingClientRect().top : 0;
+		const poolTop = poolPin && pinned && nearPool() ? poolPin.getBoundingClientRect().top : null;
+		const plan = box && ! cssCourt && nearPlan() ? box.getBoundingClientRect() : null;
 
-		const ce = pinned ? clamp( ( vh - courtTop ) / vh ) : 1;
-		const ck = pinned ? clamp( -courtTop / 1000 ) : 0;
-		page.style.setProperty( '--ce', ce.toFixed( 3 ) );
-		page.style.setProperty( '--ck', ck.toFixed( 3 ) );
-		page.style.setProperty( '--night', smooth( clamp( ( ck - 0.3 ) / 0.4 ) ).toFixed( 3 ) );
+		if ( ! cssCourt ) {
+			const ce = pinned ? clamp( ( vh - courtTop ) / vh ) : 1;
+			const ck = pinned ? clamp( -courtTop / 1000 ) : 0;
+			page.style.setProperty( '--ce', ce.toFixed( 3 ) );
+			page.style.setProperty( '--ck', ck.toFixed( 3 ) );
+			page.style.setProperty( '--night', smooth( clamp( ( ck - 0.3 ) / 0.4 ) ).toFixed( 3 ) );
+		}
 
-		if ( poolPin && pinned ) {
+		if ( poolTop !== null ) {
 			setStep( Math.min( points.length - 1, Math.floor( clamp( -poolTop / 1380 ) * 3 ) ) );
 		}
 
@@ -203,10 +218,15 @@ if ( page ) {
 			const docW = document.documentElement.clientWidth;
 			const gut = clamp( window.innerWidth * 0.04, 16, 56 );
 			const free = docW - 2 * gut;
-			box.style.setProperty( '--plan-w', `${ Math.round( pinned ? Math.min( free, Math.max( 560, ( vh - 48 ) * 1.54 ) ) : free ) }px` );
-			const drift = pinned ? clamp( ( vh - plan.top ) / ( vh + plan.height ) ) : 0.5;
-			box.style.setProperty( '--plan-ty', `${ ( pinned ? ( 0.5 - drift ) * 7 : 0 ).toFixed( 2 ) }%` );
-			box.style.setProperty( '--plan-sc', pinned ? '1.08' : '1' );
+			const w = `${ Math.round( pinned ? Math.min( free, Math.max( 560, ( vh - 48 ) * 1.54 ) ) : free ) }px`;
+			if ( w !== planW ) {
+				planW = w; // changes only with the screen size
+				box.style.setProperty( '--plan-w', w );
+			}
+			if ( plan ) {
+				const drift = pinned ? clamp( ( vh - plan.top ) / ( vh + plan.height ) ) : 0.5;
+				box.style.setProperty( '--plan-ty', `${ ( pinned ? ( 0.5 - drift ) * 7 : 0 ).toFixed( 2 ) }%` );
+			}
 		}
 	} );
 }
