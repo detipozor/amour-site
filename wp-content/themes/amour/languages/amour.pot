@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-11T15:54:35+00:00\n"
+"POT-Creation-Date: 2026-12-11T18:59:07+00:00\n"
 "Project-Id-Version: Amour 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/amour\n"
 "X-Domain: amour\n"
@@ -34,19 +34,19 @@ msgstr ""
 
 #: inc/contact-form.php:57
 #: page-contact.php:35
-#: page-contact.php:162
+#: page-contact.php:163
 msgid "Email"
 msgstr ""
 
 #: inc/contact-form.php:58
 #: page-book.php:19
-#: page-contact.php:167
+#: page-contact.php:168
 msgid "Dates"
 msgstr ""
 
 #: inc/contact-form.php:59
 #: page-book.php:56
-#: page-contact.php:171
+#: page-contact.php:172
 #: page-thanks.php:21
 #: template-parts/date-search.php:27
 msgid "Guests"
@@ -100,7 +100,7 @@ msgid "Rooms"
 msgstr ""
 
 #: 404.php:29
-#: page-estate.php:171
+#: page-estate.php:177
 #: page-rooms.php:123
 msgid "Villa Eudora"
 msgstr ""
@@ -335,8 +335,8 @@ msgstr ""
 
 #: page-about.php:22
 #: page-book.php:26
-#: page-contact.php:57
-#: page-estate.php:70
+#: page-contact.php:58
+#: page-estate.php:72
 #: page-faq.php:23
 #: page-guide.php:33
 #: page-legal.php:64
@@ -346,8 +346,8 @@ msgstr ""
 
 #: page-about.php:23
 #: page-book.php:27
-#: page-contact.php:58
-#: page-estate.php:71
+#: page-contact.php:59
+#: page-estate.php:73
 #: page-faq.php:24
 #: page-guide.php:34
 #: page-legal.php:65
@@ -364,7 +364,7 @@ msgid "Book your stay"
 msgstr ""
 
 #: page-about.php:94
-#: page-estate.php:170
+#: page-estate.php:176
 msgid "See the rooms"
 msgstr ""
 
@@ -440,7 +440,7 @@ msgstr ""
 
 #: page-book.php:135
 #: page-book.php:137
-#: page-contact.php:108
+#: page-contact.php:109
 #: page-faq.php:68
 #: page-faq.php:70
 #: page-thanks.php:88
@@ -479,90 +479,90 @@ msgstr ""
 msgid "Hosts on site"
 msgstr ""
 
-#: page-contact.php:45
+#: page-contact.php:46
 msgid "Amour Relax Hotel"
 msgstr ""
 
 #. translators: the villa is about 4 minutes by car from the hotel.
-#: page-contact.php:47
+#: page-contact.php:48
 msgid "Villa Eudora · 4 min"
 msgstr ""
 
-#: page-contact.php:48
+#: page-contact.php:49
 msgid "Chania"
 msgstr ""
 
-#: page-contact.php:49
+#: page-contact.php:50
 msgid "Chania airport"
 msgstr ""
 
 #. translators: 1: first host, 2: second host.
-#: page-contact.php:79
+#: page-contact.php:80
 #, php-format
 msgid "%1$s and %2$s, your hosts"
 msgstr ""
 
-#: page-contact.php:111
+#: page-contact.php:112
 #: template-parts/location.php:71
 #: template-parts/location.php:73
 msgid "Open in Google Maps"
 msgstr ""
 
-#: page-contact.php:117
+#: page-contact.php:118
 msgid "Relief map of Apokoronas: the hotel and the villa in Almyrida, Chania and the airport to the north-west"
 msgstr ""
 
-#: page-contact.php:157
+#: page-contact.php:158
 msgid "Your name"
 msgstr ""
 
-#: page-contact.php:159
+#: page-contact.php:160
 msgid "Please add your name."
 msgstr ""
 
-#: page-contact.php:164
+#: page-contact.php:165
 msgid "Please add an email like name@example.com, so we can reply."
 msgstr ""
 
-#: page-contact.php:168
+#: page-contact.php:169
 msgid "e.g. 14 – 21 May"
 msgstr ""
 
-#: page-contact.php:172
+#: page-contact.php:173
 msgid "e.g. 2 adults"
 msgstr ""
 
-#: page-contact.php:175
+#: page-contact.php:176
 msgid "Message"
 msgstr ""
 
-#: page-contact.php:177
+#: page-contact.php:178
 msgid "Please write a few words."
 msgstr ""
 
-#: page-contact.php:184
+#: page-contact.php:185
 msgid "The message did not go through. Please check the fields, or write to us on WhatsApp."
 msgstr ""
 
-#: page-contact.php:187
+#: page-contact.php:188
 msgid "The message did not go through. Please write to us on WhatsApp."
 msgstr ""
 
-#: page-contact.php:187
+#: page-contact.php:188
 msgid "Send"
 msgstr ""
 
 #. translators: %s: link to the privacy policy.
-#: page-contact.php:191
+#: page-contact.php:192
 #, php-format
 msgid "We use your details only to answer you. %s"
 msgstr ""
 
-#: page-contact.php:191
+#: page-contact.php:192
 msgid "Privacy policy"
 msgstr ""
 
-#: page-estate.php:83
+#: page-estate.php:85
 #: page-room.php:142
 #: page-rooms.php:80
 #: template-parts/date-search.php:29
@@ -570,21 +570,29 @@ msgstr ""
 msgid "Check dates"
 msgstr ""
 
-#: page-estate.php:89
+#: page-estate.php:92
 #: template-parts/home/hero.php:59
 msgid "Pause video"
 msgstr ""
 
-#: page-estate.php:89
+#: page-estate.php:92
+msgid "Pause animation"
+msgstr ""
+
+#: page-estate.php:93
 #: template-parts/home/hero.php:59
 msgid "Play video"
 msgstr ""
 
-#: page-estate.php:116
+#: page-estate.php:93
+msgid "Play animation"
+msgstr ""
+
+#: page-estate.php:122
 msgid "Day"
 msgstr ""
 
-#: page-estate.php:116
+#: page-estate.php:122
 msgid "Night"
 msgstr ""
 
@@ -609,29 +617,29 @@ msgstr ""
 msgid "Relief map of Crete with the hotel in Almyrida and day trips around it"
 msgstr ""
 
-#: page-guide.php:104
+#: page-guide.php:109
 msgid "Open the map"
 msgstr ""
 
-#: page-guide.php:105
+#: page-guide.php:110
 msgid "Close the map"
 msgstr ""
 
-#: page-guide.php:107
+#: page-guide.php:112
 msgid "Scroll to zoom, drag to move"
 msgstr ""
 
-#: page-guide.php:108
+#: page-guide.php:113
 msgid "Pinch to zoom, tap a place"
 msgstr ""
 
 #. translators: 1: place, 2: drive time, 3: distance.
-#: page-guide.php:201
+#: page-guide.php:206
 #, php-format
 msgid "%1$s: %2$s, %3$s. Point at it or focus it to see the road from the hotel."
 msgstr ""
 
-#: page-guide.php:214
+#: page-guide.php:219
 msgid "The road from the hotel"
 msgstr ""
 
@@ -829,27 +837,27 @@ msgstr ""
 msgid "Places on the photo"
 msgstr ""
 
-#: template-parts/home/map.php:54
+#: template-parts/home/map.php:55
 msgid "Day trip"
 msgstr ""
 
-#: template-parts/home/map.php:55
+#: template-parts/home/map.php:56
 msgid "Open the Crete guide"
 msgstr ""
 
-#: template-parts/home/map.php:62
+#: template-parts/home/map.php:63
 msgid "Relief map of Crete with Amour Relax Hotel and Villa Eudora in Almyrida and day trips around them"
 msgstr ""
 
-#: template-parts/home/map.php:65
+#: template-parts/home/map.php:66
 msgid "Where we are: the hotel, the villa and day trips on a map of Crete"
 msgstr ""
 
-#: template-parts/home/map.php:172
+#: template-parts/home/map.php:170
 msgid "Map views"
 msgstr ""
 
-#: template-parts/home/map.php:179
+#: template-parts/home/map.php:177
 #: template-parts/location.php:52
 msgid "Scroll to come closer"
 msgstr ""
