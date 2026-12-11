@@ -2,25 +2,25 @@
 # This file is distributed under the Proprietary.
 msgid ""
 msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-11T11:13:57+00:00\n"
 "Project-Id-Version: Amour 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/amour\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-01T09:30:45+00:00\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: amour\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: amour-core.php
+#: amour-core.php:3
 msgid "Amour Core"
 msgstr ""
 
 #. Description of the plugin
-#: amour-core.php
+#: amour-core.php:4
 msgid "Content model and site tools for Amour Relax Hotel and Villa Eudora: settings, content types, local seed data."
 msgstr ""
 
@@ -63,17 +63,17 @@ msgid "The form has expired. Please go back, reload the page and send it again."
 msgstr ""
 
 #. Theme Name of the theme
-#: style.css
+#: style.css:2
 msgid "Amour"
 msgstr ""
 
 #. Theme URI of the theme
-#: style.css
+#: style.css:3
 msgid "https://amourrelaxhotel.com/"
 msgstr ""
 
 #. Description of the theme
-#: style.css
+#: style.css:4
 msgid "Theme for Amour Relax Hotel and Villa Eudora, Almyrida, Crete."
 msgstr ""
 
@@ -288,7 +288,6 @@ msgstr ""
 msgid "Check-in"
 msgstr ""
 
-#. translators: %s: time, for example 14:00.
 #: inc/content.php:553
 #, php-format
 msgid "From %s"
@@ -299,7 +298,6 @@ msgstr ""
 msgid "Check-out"
 msgstr ""
 
-#. translators: %s: time, for example 11:00.
 #: inc/content.php:555
 #, php-format
 msgid "By %s"
@@ -323,6 +321,16 @@ msgstr ""
 
 #: inc/content.php:713
 msgid "by car"
+msgstr ""
+
+#. translators: 1: description of the picture, 2: "AI-modified photo".
+#: inc/content.php:831
+#, php-format
+msgid "%1$s (%2$s)"
+msgstr ""
+
+#: inc/content.php:831
+msgid "AI-modified photo"
 msgstr ""
 
 #: page-about.php:22
@@ -451,7 +459,6 @@ msgstr ""
 msgid "Thank you. We reply by email within %s."
 msgstr ""
 
-#. translators: %s: how soon the hosts reply, for example 24 hours.
 #: page-contact.php:28
 msgid "Thank you. We reply by email."
 msgstr ""
@@ -551,7 +558,6 @@ msgstr ""
 msgid "We use your details only to answer you. %s"
 msgstr ""
 
-#. translators: %s: link to the privacy policy.
 #: page-contact.php:191
 msgid "Privacy policy"
 msgstr ""
@@ -672,7 +678,6 @@ msgstr ""
 msgid "Questions about this page? Write to %1$s or %2$s."
 msgstr ""
 
-#. translators: 1: email address, 2: link to the contact page.
 #: page-legal.php:116
 msgid "contact us"
 msgstr ""
@@ -752,7 +757,6 @@ msgstr ""
 msgid "At the hotel"
 msgstr ""
 
-#. translators: %s: the climate resilience fee for one night, paid at the hotel.
 #: page-thanks.php:24
 #, php-format
 msgid "Climate fee %s a night"
@@ -859,7 +863,6 @@ msgstr ""
 msgid "Read all reviews on Booking.com"
 msgstr ""
 
-#. translators: 1: heading of the block, 2: score out of 10.
 #: template-parts/home/reviews.php:32
 #, php-format
 msgid "%1$s: %2$s out of 10 on Booking.com"

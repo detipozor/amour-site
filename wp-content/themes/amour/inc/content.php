@@ -815,3 +815,21 @@ function amour_faq() {
 function amour_is_legal() {
 	return amour_is_page( 'privacy-policy' ) || amour_is_page( 'cookies' ) || amour_is_page( 'booking-terms' );
 }
+
+/**
+ * The description of a picture made with AI says so for screen readers, after its translation (priority 20).
+ * No mark on the picture itself: Kostiantyn's decision of 11.12 (HANDOFF, section 19). The box "Made with AI"
+ * of the media library decides, see amour-core/inc/ai-photos.php.
+ *
+ * @param array<string, string> $attr       Image attributes.
+ * @param WP_Post               $attachment Attachment.
+ * @return array<string, string>
+ */
+function amour_ai_alt( $attr, $attachment ) {
+	if ( ! empty( $attr['alt'] ) && ! is_admin() && function_exists( 'amour_is_ai_photo' ) && amour_is_ai_photo( (int) $attachment->ID ) ) {
+		/* translators: 1: description of the picture, 2: "AI-modified photo". */
+		$attr['alt'] = sprintf( __( '%1$s (%2$s)', 'amour' ), $attr['alt'], __( 'AI-modified photo', 'amour' ) );
+	}
+	return $attr;
+}
+add_filter( 'wp_get_attachment_image_attributes', 'amour_ai_alt', 20, 2 );

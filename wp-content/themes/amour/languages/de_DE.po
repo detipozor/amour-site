@@ -1,31 +1,79 @@
 msgid ""
 msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: de_DE\n"
+"Language-Team: \n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-11T11:13:58+00:00\n"
+"POT-Creation-Date: 2026-11-25T11:16:59+00:00\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Project-Id-Version: Amour 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/amour\n"
-"Last-Translator: \n"
-"Language-Team: \n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-25T11:16:59+00:00\n"
-"PO-Revision-Date: 2026-11-25 12:00+0100\n"
-"Language: de_DE\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: amour\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#. Plugin Name of the plugin
+#: amour-core.php:3
+msgid "Amour Core"
+msgstr ""
+
+#. Description of the plugin
+#: amour-core.php:4
+msgid "Content model and site tools for Amour Relax Hotel and Villa Eudora: settings, content types, local seed data."
+msgstr ""
+
+#: inc/contact-form.php:54
+msgid "A message from the contact page:"
+msgstr ""
+
+#: inc/contact-form.php:56
+msgid "Name"
+msgstr ""
+
+#: inc/contact-form.php:57
+#: page-contact.php:35
+#: page-contact.php:162
+msgid "Email"
+msgstr "E-Mail"
+
+#: inc/contact-form.php:58
+#: page-book.php:19
+#: page-contact.php:167
+msgid "Dates"
+msgstr "Reisedaten"
+
+#: inc/contact-form.php:59
+#: page-book.php:56
+#: page-contact.php:171
+#: page-thanks.php:21
+#: template-parts/date-search.php:27
+msgid "Guests"
+msgstr "Gäste"
+
+#. translators: %s: guest's name.
+#: inc/contact-form.php:69
+#, php-format
+msgid "Website: a message from %s"
+msgstr ""
+
+#: inc/contact-form.php:99
+msgid "The form has expired. Please go back, reload the page and send it again."
+msgstr "Das Formular ist abgelaufen. Bitte gehen Sie zurück, laden Sie die Seite neu und senden Sie es noch einmal."
 
 #. Theme Name of the theme
-#: style.css
+#: style.css:2
 msgid "Amour"
 msgstr ""
 
 #. Theme URI of the theme
-#: style.css
+#: style.css:3
 msgid "https://amourrelaxhotel.com/"
 msgstr ""
 
 #. Description of the theme
-#: style.css
+#: style.css:4
 msgid "Theme for Amour Relax Hotel and Villa Eudora, Almyrida, Crete."
 msgstr "Theme für das Amour Relax Hotel und die Villa Eudora, Almyrida, Kreta."
 
@@ -140,6 +188,20 @@ msgstr "Klimaabgabe zahlbar im Hotel"
 msgid "Free cancellation until %s days before arrival · climate fee paid at the hotel"
 msgstr "Kostenlose Stornierung bis %s Tage vor Anreise · Klimaabgabe zahlbar im Hotel"
 
+#. translators: a day in the calendar: 1: weekday, 2: day, 3: month, e.g. Mon 1 Mar.
+#: inc/booking.php:124
+#, php-format
+msgctxt "calendar day"
+msgid "%1$s %2$s %3$s"
+msgstr "%1$s, %2$s. %3$s"
+
+#. translators: a date: 1: day, 2: month, e.g. 1 March.
+#: inc/booking.php:126
+#, php-format
+msgctxt "date"
+msgid "%1$s %2$s"
+msgstr "%1$s. %2$s"
+
 #: inc/booking.php:127
 #: page-book.php:48
 #: page-book.php:52
@@ -226,7 +288,6 @@ msgstr "ab %s € pro Nacht"
 msgid "Check-in"
 msgstr "Check-in"
 
-#. translators: %s: time, for example 14:00.
 #: inc/content.php:553
 #, php-format
 msgid "From %s"
@@ -237,7 +298,6 @@ msgstr "Ab %s Uhr"
 msgid "Check-out"
 msgstr "Check-out"
 
-#. translators: %s: time, for example 11:00.
 #: inc/content.php:555
 #, php-format
 msgid "By %s"
@@ -262,6 +322,16 @@ msgstr "bis Xyloskalo"
 #: inc/content.php:713
 msgid "by car"
 msgstr "mit dem Auto"
+
+#. translators: 1: description of the picture, 2: "AI-modified photo".
+#: inc/content.php:831
+#, php-format
+msgid "%1$s (%2$s)"
+msgstr "%1$s (%2$s)"
+
+#: inc/content.php:831
+msgid "AI-modified photo"
+msgstr "Mit KI verändertes Foto"
 
 #: page-about.php:22
 #: page-book.php:26
@@ -298,12 +368,6 @@ msgstr "Ihren Aufenthalt buchen"
 msgid "See the rooms"
 msgstr "Zimmer ansehen"
 
-#: inc/contact-form.php:58
-#: page-book.php:19
-#: page-contact.php:167
-msgid "Dates"
-msgstr "Reisedaten"
-
 #: page-book.php:19
 #: page-thanks.php:20
 #: template-parts/home/rooms.php:37
@@ -333,14 +397,6 @@ msgstr "Anreise"
 #: template-parts/date-search.php:26
 msgid "Leave"
 msgstr "Abreise"
-
-#: inc/contact-form.php:59
-#: page-book.php:56
-#: page-contact.php:171
-#: page-thanks.php:21
-#: template-parts/date-search.php:27
-msgid "Guests"
-msgstr "Gäste"
 
 #: page-book.php:60
 msgid "Fewer guests"
@@ -397,6 +453,16 @@ msgstr "Auf WhatsApp schreiben"
 msgid "Booking terms"
 msgstr "Buchungsbedingungen"
 
+#. translators: %s: how soon the hosts reply, for example 24 hours.
+#: page-contact.php:28
+#, php-format
+msgid "Thank you. We reply by email within %s."
+msgstr "Vielen Dank. Wir antworten per E-Mail innerhalb von %s."
+
+#: page-contact.php:28
+msgid "Thank you. We reply by email."
+msgstr "Vielen Dank. Wir antworten per E-Mail."
+
 #: page-contact.php:33
 msgid "WhatsApp"
 msgstr "WhatsApp"
@@ -404,12 +470,6 @@ msgstr "WhatsApp"
 #: page-contact.php:34
 msgid "Phone"
 msgstr "Telefon"
-
-#: inc/contact-form.php:57
-#: page-contact.php:35
-#: page-contact.php:162
-msgid "Email"
-msgstr "E-Mail"
 
 #: page-contact.php:36
 msgid "Address"
@@ -480,12 +540,6 @@ msgstr "Nachricht"
 msgid "Please write a few words."
 msgstr "Bitte schreiben Sie ein paar Worte."
 
-#. translators: %s: how soon the hosts reply, for example 24 hours.
-#: page-contact.php:28
-#, php-format
-msgid "Thank you. We reply by email within %s."
-msgstr "Vielen Dank. Wir antworten per E-Mail innerhalb von %s."
-
 #: page-contact.php:184
 msgid "The message did not go through. Please check the fields, or write to us on WhatsApp."
 msgstr "Die Nachricht wurde nicht gesendet. Bitte prüfen Sie die Felder oder schreiben Sie uns auf WhatsApp."
@@ -504,7 +558,6 @@ msgstr "Senden"
 msgid "We use your details only to answer you. %s"
 msgstr "Wir verwenden Ihre Angaben nur, um Ihnen zu antworten. %s"
 
-#. translators: %s: link to the privacy policy.
 #: page-contact.php:191
 msgid "Privacy policy"
 msgstr "Datenschutzerklärung"
@@ -587,6 +640,15 @@ msgstr "%1$s: %2$s, %3$s. Zeigen Sie darauf oder wählen Sie es aus, um die Rout
 msgid "The road from the hotel"
 msgstr "Die Route ab dem Hotel"
 
+#: page-legal.php:69
+msgid "This page is only in English for now."
+msgstr "Diese Seite gibt es vorerst nur auf Englisch."
+
+#: page-legal.php:74
+msgctxt "date format, see php.net/date"
+msgid "j F Y"
+msgstr "j. F Y"
+
 #. translators: %s: date.
 #: page-legal.php:79
 #, php-format
@@ -616,7 +678,6 @@ msgstr "Auf dieser Seite"
 msgid "Questions about this page? Write to %1$s or %2$s."
 msgstr "Fragen zu dieser Seite? Schreiben Sie an %1$s oder %2$s."
 
-#. translators: 1: email address, 2: link to the contact page.
 #: page-legal.php:116
 msgid "contact us"
 msgstr "kontaktieren Sie uns"
@@ -696,7 +757,6 @@ msgstr "Bezahlt"
 msgid "At the hotel"
 msgstr "Im Hotel"
 
-#. translators: %s: the climate resilience fee for one night, paid at the hotel.
 #: page-thanks.php:24
 #, php-format
 msgid "Climate fee %s a night"
@@ -713,6 +773,10 @@ msgstr "Check-in ab %1$s Uhr, Check-out bis %2$s Uhr."
 #, php-format
 msgid "Thank you, %s"
 msgstr "Vielen Dank, %s"
+
+#: page-thanks.php:51
+msgid "Thank you"
+msgstr "Vielen Dank"
 
 #: page-thanks.php:90
 msgid "Plan your days"
@@ -799,7 +863,6 @@ msgstr "Scrollen Sie, um näher heranzukommen"
 msgid "Read all reviews on Booking.com"
 msgstr "Alle Bewertungen auf Booking.com lesen"
 
-#. translators: 1: heading of the block, 2: score out of 10.
 #: template-parts/home/reviews.php:32
 #, php-format
 msgid "%1$s: %2$s out of 10 on Booking.com"
@@ -864,63 +927,3 @@ msgstr "Schlafzimmer"
 #: template-parts/villa-house.php:78
 msgid "Drawing of the villa: ground floor, upper floor and the garden with the pool"
 msgstr "Zeichnung der Villa: Erdgeschoss, Obergeschoss und der Garten mit dem Pool"
-
-#: inc/contact-form.php:99
-msgid "The form has expired. Please go back, reload the page and send it again."
-msgstr "Das Formular ist abgelaufen. Bitte gehen Sie zurück, laden Sie die Seite neu und senden Sie es noch einmal."
-
-#. Plugin Name of the plugin
-#: amour-core.php
-msgid "Amour Core"
-msgstr ""
-
-#. Description of the plugin
-#: amour-core.php
-msgid "Content model and site tools for Amour Relax Hotel and Villa Eudora: settings, content types, local seed data."
-msgstr ""
-
-#: inc/contact-form.php:54
-msgid "A message from the contact page:"
-msgstr ""
-
-#: inc/contact-form.php:56
-msgid "Name"
-msgstr ""
-
-#. translators: %s: guest's name.
-#: inc/contact-form.php:69
-#, php-format
-msgid "Website: a message from %s"
-msgstr ""
-
-#: page-legal.php:69
-msgid "This page is only in English for now."
-msgstr "Diese Seite gibt es vorerst nur auf Englisch."
-
-#. translators: a day in the calendar: 1: weekday, 2: day, 3: month, e.g. Mon 1 Mar.
-#: inc/booking.php:124
-#, php-format
-msgctxt "calendar day"
-msgid "%1$s %2$s %3$s"
-msgstr "%1$s, %2$s. %3$s"
-
-#. translators: a date: 1: day, 2: month, e.g. 1 March.
-#: inc/booking.php:126
-#, php-format
-msgctxt "date"
-msgid "%1$s %2$s"
-msgstr "%1$s. %2$s"
-
-#: page-legal.php:74
-msgctxt "date format, see php.net/date"
-msgid "j F Y"
-msgstr "j. F Y"
-
-#: page-thanks.php:51
-msgid "Thank you"
-msgstr "Vielen Dank"
-
-#. translators: %s: how soon the hosts reply, for example 24 hours.
-#: page-contact.php:28
-msgid "Thank you. We reply by email."
-msgstr "Vielen Dank. Wir antworten per E-Mail."

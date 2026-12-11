@@ -319,7 +319,7 @@ book = head('Book your stay · Amour Relax Hotel') + f"""
 # ---------------------------------------------------------------- About
 PHIL = 'We believe a place to stay should feel like a home, not a hotel corridor. Your own kitchen, your own terrace, stone and olive trees around you, nothing that shouts. A quiet base to live by your own rhythm and to set out to see Crete.'
 GAL = [
-    {'src': '/_blob/deb2647ed7b0e40eb233a905c0be42ac', 'alt': 'A serve into the low sun on the hotel court', 'cap': 'Our court at sunset', 'ar': '3 / 4', 'mt': '0px'},
+    {'src': '/_blob/deb2647ed7b0e40eb233a905c0be42ac', 'alt': 'A game on the hotel court in the evening light, seen through the fence', 'cap': 'Our court at sunset', 'ar': '3 / 4', 'mt': '0px'},
     {'src': '/_blob/94833f4f7f37f38c5ee6ed7578db4a52', 'alt': 'Stone stairs with amphorae at golden hour', 'cap': 'The stairs to the pool', 'ar': '4 / 5', 'mt': '120px'},
     {'src': '/_blob/1c8b6c14e093b7b1da7fc5f2887bcb7c', 'alt': 'Queen bed, sitting corner and the door to the terrace', 'cap': 'One of the nine rooms', 'ar': '3 / 4', 'mt': '40px'},
 ]
