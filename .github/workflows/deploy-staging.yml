@@ -1,8 +1,8 @@
 # HANDOFF, section 18: a merge into staging updates the test copy beta.amourrelaxhotel.com over FTPS (the host gives
 # FTP only, to the beta folder). Up go the theme, the amour-core plugin, Secure Custom Fields and Polylang, the
-# language files and the photos; the photos and languages come from a fill of the site here, the same fill
-# bin/beta-db.sh makes on the Mac for the database that the hosting specialist imports once (docs/test-copy.md).
-# The access lives in the GitHub secrets; until it is there, a run only says so.
+# language files and the photos, all from a fill of the site here; then the database of the same fill (texts,
+# captions, the places of the photos), loaded on the server by a one-time program (bin/beta-import.php).
+# The access lives in the GitHub secrets (docs/test-copy.md); until it is there, a run only says so.
 # Run it by hand (Actions → Deploy to the test copy → Run workflow) with "check" ticked to test the access only.
 name: Deploy to the test copy
 
@@ -33,6 +33,10 @@ jobs:
       FTP_USER: ${{ secrets.STAGING_FTP_USER }}
       LFTP_PASSWORD: ${{ secrets.STAGING_FTP_PASSWORD }}
       FTP_DIR: ${{ secrets.STAGING_FTP_DIR }}
+      # The login of the password-protected folder, the one the browser asks for: the database step calls the site.
+      HTTP_USER: ${{ secrets.STAGING_HTTP_USER }}
+      HTTP_PASSWORD: ${{ secrets.STAGING_HTTP_PASSWORD }}
+      SITE_URL: https://beta.amourrelaxhotel.com
     steps:
       - name: Check the access
         id: access
@@ -103,7 +107,24 @@ jobs:
             echo "::error::The test upload failed: $(printf '%s' "$out" | tail -n 3 | tr '\n' ' ')"
             exit 1
           fi
+          # The login of the folder, for the database step: the home page must open with it.
+          if [ -z "$HTTP_USER" ] || [ -z "$HTTP_PASSWORD" ]; then
+            echo "::notice::No login of the folder in the GitHub secrets yet (STAGING_HTTP_USER, STAGING_HTTP_PASSWORD): files only, texts and captions stay as they are."
+          else
+            auth=$(printf '%s:%s' "$HTTP_USER" "$HTTP_PASSWORD" | base64 -w0)
+            echo "::add-mask::$auth"
+            code=$(printf 'header = "Authorization: Basic %s"\n' "$auth" | curl -sS -K - -o /dev/null -w '%{http_code}' --max-time 30 "$SITE_URL/") || code=000
+            if [ "$code" = 200 ]; then
+              echo "Login of the folder: OK."
+            elif [ "$code" = 401 ]; then
+              echo "::error::The site does not take the login of the folder: check STAGING_HTTP_USER and STAGING_HTTP_PASSWORD."
+              exit 1
+            else
+              echo "::warning::The home page of the test copy answered $code with the login of the folder."
+            fi
+          fi
           echo "dir=$site" >> "$GITHUB_OUTPUT"
+          echo "prefix=$prefix" >> "$GITHUB_OUTPUT"
 
       - uses: actions/checkout@v7
         if: steps.access.outputs.ready == 'true' && !inputs.check
@@ -189,3 +210,72 @@ jobs:
           EOF
           ftp "put '$f' -o '$SITE/.htaccess'"
           echo "Added the WordPress block to .htaccess."
+
+      # Texts, captions and the places of the photos live in the database, out of the reach of FTP. A one-time
+      # program goes up with the database of the same fill, loads it on the server and removes itself
+      # (bin/beta-import.php). The users of the test copy stay; edits made in its admin give way to the content
+      # from the repository. Never for the live site.
+      - name: Texts and captions (the database)
+        if: steps.access.outputs.ready == 'true' && !inputs.check
+        env:
+          SITE: ${{ steps.site.outputs.dir }}
+          PREFIX: ${{ steps.site.outputs.prefix }}
+        run: |
+          if [ -z "$HTTP_USER" ] || [ -z "$HTTP_PASSWORD" ]; then
+            echo "::notice::Files are up, texts and captions are not: the login of the folder is not in the GitHub secrets yet (STAGING_HTTP_USER, STAGING_HTTP_PASSWORD; docs/test-copy.md, step 1)."
+            exit 0
+          fi
+          if [ "$PREFIX" != "wp_" ]; then
+            echo "::error::The tables on the test copy start with '${PREFIX:-?}', the fill here with wp_: the database is not loaded."
+            exit 1
+          fi
+          ftp() { lftp -u "$FTP_USER" --env-password -e "$1; bye" "$FTP_HOST"; }
+          wp() { npx wp-env run cli wp "$@" 2> /dev/null; }
+          host="${SITE_URL#https://}"
+          work="$RUNNER_TEMP/sync"
+          umask 077
+          mkdir -p "$work"
+          # The fill becomes the database of the test copy: its address, hidden from search engines, no users.
+          wp option update blog_public 0 > /dev/null
+          wp transient delete --all > /dev/null
+          wp search-replace 'http://localhost:8888' "$SITE_URL" --all-tables --quiet
+          wp search-replace 'http:\/\/localhost:8888' "${SITE_URL//\//\\/}" --all-tables --quiet
+          wp search-replace 'localhost:8888' "$host" --all-tables --quiet
+          wp db export - --add-drop-table --exclude_tables=wp_users,wp_usermeta > "$work/db.sql"
+          if grep -q 'localhost:8888' "$work/db.sql" || ! grep -q '^CREATE TABLE `wp_options`' "$work/db.sql"; then
+            echo "::error::The database of the fill is not ready for the test copy (local addresses or no options table)."
+            exit 1
+          fi
+          echo "Database of the fill: $(grep -c '^CREATE TABLE' "$work/db.sql") tables without the users, $(du -h "$work/db.sql" | cut -f1)."
+          gzip -9 "$work/db.sql"
+          # A new code and a new folder name for every run; the program takes only this code.
+          token=$(openssl rand -hex 32)
+          echo "::add-mask::$token"
+          printf '%s' "$token" > "$RUNNER_TEMP/sync-token"
+          folder="amour-sync-$(openssl rand -hex 12)"
+          hash=$(printf '%s' "$token" | sha256sum | cut -d' ' -f1)
+          sed -e "s/__AMOUR_TOKEN_SHA256__/$hash/" -e "s/__AMOUR_HOST__/$host/" -e "s/__AMOUR_ENV__/staging/" \
+            "$GITHUB_WORKSPACE/bin/beta-import.php" > "$work/index.php"
+          if ! out=$(ftp "mirror --reverse --no-perms '$work' '$SITE/wp-content/$folder'" 2>&1); then
+            echo "::error::The database did not go up: $(printf '%s' "$out" | tail -n 3 | tr '\n' ' ')"
+            exit 1
+          fi
+          auth=$(printf '%s:%s' "$HTTP_USER" "$HTTP_PASSWORD" | base64 -w0)
+          echo "::add-mask::$auth"
+          code=$(printf 'header = "Authorization: Basic %s"\n' "$auth" | curl -sS -K - -o "$RUNNER_TEMP/sync.json" -w '%{http_code}' \
+            --max-time 300 --data-urlencode "token@$RUNNER_TEMP/sync-token" "$SITE_URL/wp-content/$folder/index.php") || code=000
+          rm -f "$RUNNER_TEMP/sync-token"
+          # The program removes its folder itself; this makes sure of it.
+          ftp "rm -r -f '$SITE/wp-content/$folder'" > /dev/null 2>&1 || true
+          answer=$(head -c 600 "$RUNNER_TEMP/sync.json" 2> /dev/null || true)
+          if [ "$code" != 200 ] || ! grep -q '"ok":true' "$RUNNER_TEMP/sync.json"; then
+            echo "::error::The database was not loaded (HTTP $code): ${answer:-no answer}. The site stays as it was."
+            exit 1
+          fi
+          echo "Database loaded: $answer"
+          home=$(printf 'header = "Authorization: Basic %s"\n' "$auth" | curl -sS -K - -o /dev/null -w '%{http_code}' --max-time 30 "$SITE_URL/") || home=000
+          if [ "$home" != 200 ]; then
+            echo "::error::After the load the home page of the test copy answers $home."
+            exit 1
+          fi
+          echo "The home page opens: OK."
