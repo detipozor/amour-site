@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-11T11:13:57+00:00\n"
+"POT-Creation-Date: 2026-12-11T15:54:35+00:00\n"
 "Project-Id-Version: Amour 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/amour\n"
 "X-Domain: amour\n"
@@ -100,7 +100,7 @@ msgid "Rooms"
 msgstr ""
 
 #: 404.php:29
-#: page-estate.php:176
+#: page-estate.php:171
 #: page-rooms.php:123
 msgid "Villa Eudora"
 msgstr ""
@@ -364,7 +364,7 @@ msgid "Book your stay"
 msgstr ""
 
 #: page-about.php:94
-#: page-estate.php:175
+#: page-estate.php:170
 msgid "See the rooms"
 msgstr ""
 
@@ -570,26 +570,21 @@ msgstr ""
 msgid "Check dates"
 msgstr ""
 
-#: page-estate.php:85
-#: page-estate.php:87
-msgid "Book a court slot on WhatsApp"
-msgstr ""
-
-#: page-estate.php:94
+#: page-estate.php:89
 #: template-parts/home/hero.php:59
 msgid "Pause video"
 msgstr ""
 
-#: page-estate.php:94
+#: page-estate.php:89
 #: template-parts/home/hero.php:59
 msgid "Play video"
 msgstr ""
 
-#: page-estate.php:121
+#: page-estate.php:116
 msgid "Day"
 msgstr ""
 
-#: page-estate.php:121
+#: page-estate.php:116
 msgid "Night"
 msgstr ""
 
@@ -920,10 +915,6 @@ msgstr ""
 msgid "All rooms and the villa"
 msgstr ""
 
-#: template-parts/villa-house.php:29
+#: template-parts/villa-house.php:25
 msgid "Bedrooms"
-msgstr ""
-
-#: template-parts/villa-house.php:78
-msgid "Drawing of the villa: ground floor, upper floor and the garden with the pool"
 msgstr ""

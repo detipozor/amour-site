@@ -2,7 +2,7 @@
 /**
  * A room page (boards Room-standard, Room-deluxe, Room-superior; design/generators/room_template.html;
  * HANDOFF, section 6 "Страница номера"). Used for every page under /rooms/ and for the villa
- * (boards Villa-v2, Villa-v2-b: the same in the villa's colours, with its bedrooms, floors and gatherings
+ * (boards Villa-v2, Villa-v2-b: the same in the villa's colours, with its bedrooms and gatherings
  * after the details; amour_room_template()).
  *
  * 1. The wine screen: the huge name stands while the photos rise over it, left and right in turn; each comes in

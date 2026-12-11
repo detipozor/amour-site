@@ -6,7 +6,7 @@ msgstr ""
 "Language-Team: \n"
 "Last-Translator: \n"
 "MIME-Version: 1.0\n"
-"PO-Revision-Date: 2026-12-11T11:13:58+00:00\n"
+"PO-Revision-Date: 2026-12-11T15:54:36+00:00\n"
 "POT-Creation-Date: 2026-11-25T11:16:59+00:00\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Project-Id-Version: Amour 0.1.0\n"
@@ -100,7 +100,7 @@ msgid "Rooms"
 msgstr "Zimmer"
 
 #: 404.php:29
-#: page-estate.php:176
+#: page-estate.php:171
 #: page-rooms.php:123
 msgid "Villa Eudora"
 msgstr ""
@@ -364,7 +364,7 @@ msgid "Book your stay"
 msgstr "Ihren Aufenthalt buchen"
 
 #: page-about.php:94
-#: page-estate.php:175
+#: page-estate.php:170
 msgid "See the rooms"
 msgstr "Zimmer ansehen"
 
@@ -570,26 +570,21 @@ msgstr "Datenschutzerklärung"
 msgid "Check dates"
 msgstr "Verfügbarkeit prüfen"
 
-#: page-estate.php:85
-#: page-estate.php:87
-msgid "Book a court slot on WhatsApp"
-msgstr "Platz per WhatsApp reservieren"
-
-#: page-estate.php:94
+#: page-estate.php:89
 #: template-parts/home/hero.php:59
 msgid "Pause video"
 msgstr "Video pausieren"
 
-#: page-estate.php:94
+#: page-estate.php:89
 #: template-parts/home/hero.php:59
 msgid "Play video"
 msgstr "Video abspielen"
 
-#: page-estate.php:121
+#: page-estate.php:116
 msgid "Day"
 msgstr "Tag"
 
-#: page-estate.php:121
+#: page-estate.php:116
 msgid "Night"
 msgstr "Nacht"
 
@@ -920,10 +915,6 @@ msgstr "Weitere Unterkünfte"
 msgid "All rooms and the villa"
 msgstr "Alle Zimmer und die Villa"
 
-#: template-parts/villa-house.php:29
+#: template-parts/villa-house.php:25
 msgid "Bedrooms"
 msgstr "Schlafzimmer"
-
-#: template-parts/villa-house.php:78
-msgid "Drawing of the villa: ground floor, upper floor and the garden with the pool"
-msgstr "Zeichnung der Villa: Erdgeschoss, Obergeschoss und der Garten mit dem Pool"

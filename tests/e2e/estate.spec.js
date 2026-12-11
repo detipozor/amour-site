@@ -22,10 +22,10 @@ test.describe( 'Court and pool (board Estate)', () => {
 	test( 'the first screen from the admin, with the court video and its Pause button (WCAG 2.2.2)', async ( { page } ) => {
 		await page.goto( ESTATE );
 		await expect( page.locator( 'h1' ) ).toHaveText( 'Game, set, sunset' );
-		await expect( page.locator( '.am-es-hero__facts' ) ).toHaveText( 'Free · floodlit · rackets to borrow · [07:00–23:00] · [surface]' );
+		await expect( page.locator( '.am-es-hero__facts' ) ).toHaveText( 'Free · floodlit · rackets to borrow · 07:00–23:00 · hard court' );
 		await expect( page.locator( '.am-es-hero' ).getByRole( 'link', { name: 'Check dates' } ) ).toHaveAttribute( 'href', /\/book\/$/ );
-		await expect( page.locator( '.am-es-hero__wa' ) ).toHaveText( 'Book a court slot on WhatsApp' );
-		await expect( page.locator( '.am-es-hero__wa' ) ).toHaveAttribute( 'href', 'https://wa.me/306973338667' );
+		// No court slot on WhatsApp on the first screen (Kostiantyn, 11.12).
+		await expect( page.locator( '.am-es-hero__actions a' ) ).toHaveCount( 1 );
 		await expect( page.locator( '.am-es-hero__video' ) ).toHaveAttribute( 'src', /court-video.*\.mp4$/ );
 		const pause = page.locator( '[data-es-pause]' );
 		await expect( pause ).toHaveAccessibleName( 'Pause video' );

@@ -43,7 +43,6 @@ for ( const size of [ { width: 768, height: 1024 }, { width: 1024, height: 768 }
 			await twoInARow( page, '.am-room__facts .am-room__fact' );
 			await twoInARow( page, '.am-others__grid > li' );
 			await page.goto( '/villa-eudora/' );
-			await stacked( page, '.am-villa-floors__fig', '.am-villa-floors__text' );
 			await stacked( page, '.am-villa-events__text', '.am-villa-events__fig' );
 		} );
 

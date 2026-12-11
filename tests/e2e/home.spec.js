@@ -165,9 +165,11 @@ test.describe( 'home: A day at Amour (HANDOFF, section 6.5)', () => {
 		expect( await page.locator( '.am-day__card[data-k="1"] img' ).evaluate( ( el ) => getComputedStyle( el ).filter ) ).toContain( 'grayscale' );
 	} );
 
-	test( 'the menu item "A day at Amour" lands on this block', async ( { page } ) => {
-		await page.goto( '/#a-day-at-amour' );
-		await expect( page.locator( '#a-day-at-amour' ) ).toBeAttached();
+	test( 'the menu item "A day at Amour" opens the home page from its first screen (Kostiantyn, 11.12)', async ( { page } ) => {
+		await page.goto( '/questions/' );
+		await page.getByRole( 'button', { name: 'Menu', exact: true } ).click();
+		const link = page.getByRole( 'dialog', { name: 'Menu' } ).getByRole( 'link', { name: /A day at Amour/ } );
+		await expect( link ).toHaveAttribute( 'href', 'http://localhost:8888/' );
 	} );
 
 	test( 'phone: pinned as on the board, the next arch peeks in at the edge, the scroll moves the strip', async ( { page } ) => {

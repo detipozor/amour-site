@@ -6,7 +6,7 @@ msgstr ""
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
-"PO-Revision-Date: 2026-12-11T11:14:02+00:00\n"
+"PO-Revision-Date: 2026-12-11T15:54:40+00:00\n"
 "POT-Creation-Date: 2026-11-25T14:43:01+00:00\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>=20) ? 1 : 2);\n"
 "Project-Id-Version: Amour 0.1.0\n"
@@ -100,7 +100,7 @@ msgid "Rooms"
 msgstr "Pokoje"
 
 #: 404.php:29
-#: page-estate.php:176
+#: page-estate.php:171
 #: page-rooms.php:123
 msgid "Villa Eudora"
 msgstr ""
@@ -366,7 +366,7 @@ msgid "Book your stay"
 msgstr "Zarezerwuj pobyt"
 
 #: page-about.php:94
-#: page-estate.php:175
+#: page-estate.php:170
 msgid "See the rooms"
 msgstr "Zobacz pokoje"
 
@@ -573,26 +573,21 @@ msgstr "Polityka prywatności"
 msgid "Check dates"
 msgstr "Sprawdź terminy"
 
-#: page-estate.php:85
-#: page-estate.php:87
-msgid "Book a court slot on WhatsApp"
-msgstr "Zarezerwuj kort przez WhatsApp"
-
-#: page-estate.php:94
+#: page-estate.php:89
 #: template-parts/home/hero.php:59
 msgid "Pause video"
 msgstr "Wstrzymaj wideo"
 
-#: page-estate.php:94
+#: page-estate.php:89
 #: template-parts/home/hero.php:59
 msgid "Play video"
 msgstr "Odtwórz wideo"
 
-#: page-estate.php:121
+#: page-estate.php:116
 msgid "Day"
 msgstr "Dzień"
 
-#: page-estate.php:121
+#: page-estate.php:116
 msgid "Night"
 msgstr "Noc"
 
@@ -923,10 +918,6 @@ msgstr "Inne noclegi"
 msgid "All rooms and the villa"
 msgstr "Wszystkie pokoje i willa"
 
-#: template-parts/villa-house.php:29
+#: template-parts/villa-house.php:25
 msgid "Bedrooms"
 msgstr "Sypialnie"
-
-#: template-parts/villa-house.php:78
-msgid "Drawing of the villa: ground floor, upper floor and the garden with the pool"
-msgstr "Rysunek willi: parter, piętro i ogród z basenem"

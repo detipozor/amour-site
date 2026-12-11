@@ -123,16 +123,6 @@
 	gap: 14px 22px;
 }
 
-.am-es-hero__wa {
-	color: var(--c-limestone);
-	font-size: 15px;
-	font-weight: 500;
-}
-
-a.am-es-hero__wa:hover {
-	color: var(--c-tamarisk);
-}
-
 .am-es-hero__pause {
 	position: absolute;
 	right: var(--gutter);

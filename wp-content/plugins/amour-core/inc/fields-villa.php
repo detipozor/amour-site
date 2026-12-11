@@ -1,7 +1,7 @@
 <?php
 /**
  * Fields of the villa page that a room does not have (HANDOFF, section 9: "Вилла"; boards Villa-v2, Villa-v2-b):
- * the bedrooms, how the house works floor by floor, weddings and gatherings, the villa's map.
+ * the bedrooms, weddings and gatherings, the villa's map.
  * The rest of the page (first screen, photos, the house, details, price) uses the room fields.
  *
  * @package Amour
@@ -95,37 +95,6 @@ function amour_register_villa_fields() {
 						),
 					),
 				),
-
-				$tab( 'floors', __( 'Floor by floor', 'amour' ) ),
-				$text( 'floors_label', 'villa_floors_label', __( 'Label (capitals)', 'amour' ) ),
-				$text( 'floors_title', 'villa_floors_title', __( 'Heading', 'amour' ) ),
-				array(
-					'key'          => 'field_amour_villa_floors',
-					'name'         => 'villa_floors',
-					'label'        => __( 'Ground floor, upper floor, outside', 'amour' ),
-					'type'         => 'repeater',
-					'layout'       => 'table',
-					'min'          => 3,
-					'max'          => 3,
-					'instructions' => __( 'In this order: the drawing lights up the part you point at.', 'amour' ),
-					'sub_fields'   => array(
-						array(
-							'key'   => 'field_amour_villa_floor_name',
-							'name'  => 'name',
-							'label' => __( 'Name', 'amour' ),
-							'type'  => 'text',
-						),
-						array(
-							'key'   => 'field_amour_villa_floor_text',
-							'name'  => 'text',
-							'label' => __( 'What is there', 'amour' ),
-							'type'  => 'textarea',
-							'rows'  => 2,
-						),
-					),
-				),
-				$image( 'plan', 'villa_plan', __( 'Floor plan from the architect (replaces the drawing)', 'amour' ) ),
-				$text( 'floors_caption', 'villa_floors_caption', __( 'Caption under the drawing', 'amour' ) ),
 
 				$tab( 'events', __( 'Weddings and gatherings', 'amour' ) ),
 				$text( 'events_label', 'villa_events_label', __( 'Label (capitals)', 'amour' ) ),

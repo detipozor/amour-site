@@ -3,7 +3,8 @@
  * Court and pool (board Estate; HANDOFF, section 6 "Court and pool"). Used for the page /court-and-pool/ in every
  * language (amour_room_template()).
  *
- * 1. First screen: the court video, "Game, set, sunset", the facts, Check dates and a court slot on WhatsApp.
+ * 1. First screen: the court video, "Game, set, sunset", the facts and Check dates (the WhatsApp court slot button
+ *    is gone: Kostiantyn, 11.12; docs/edits-11-12.md).
  *    It stays while the court rises over it and darkens under it.
  * 2. The court, pinned for 1000 px: the serve in the low sun turns into the lit court at night.
  * 3. The pool: three points, pinned for 3 × 460 px; each brings its photo up from the bottom.
@@ -22,7 +23,6 @@ $amour_video  = (int) $amour_f( 'video' );
 $amour_poster = (int) $amour_f( 'poster' );
 $amour_court  = array_pad( preg_split( '/\R/', trim( (string) $amour_f( 'court_title' ) ) ), 2, '' );
 $amour_points = array_values( array_filter( (array) $amour_f( 'pool_points' ), static fn( $p ) => ! empty( $p['title'] ) ) );
-$amour_wa     = amour_contacts()['whatsapp'];
 $amour_img    = static fn( $id, $classes, $sizes = '100vw', $alt = null ) => $id ? wp_get_attachment_image(
 	$id,
 	'full',
@@ -81,11 +81,6 @@ $amour_img    = static fn( $id, $classes, $sizes = '100vw', $alt = null ) => $id
 						<?php endif; ?>
 						<div class="am-es-hero__actions">
 							<a class="am-btn" href="<?php echo esc_url( amour_page_url( 'book' ) ); ?>" data-amour-cal="arr"><?php esc_html_e( 'Check dates', 'amour' ); ?></a>
-							<?php if ( $amour_wa['url'] ) : ?>
-								<a class="am-es-hero__wa" href="<?php echo esc_url( $amour_wa['url'] ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Book a court slot on WhatsApp', 'amour' ); ?></a>
-							<?php elseif ( '' !== amour_or_placeholder( '', 'x' ) ) : ?>
-								<span class="am-es-hero__wa"><?php echo esc_html( '[' . __( 'Book a court slot on WhatsApp', 'amour' ) . ']' ); ?></span>
-							<?php endif; ?>
 						</div>
 					</div>
 				</div>

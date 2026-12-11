@@ -93,149 +93,6 @@
 	transition-delay: calc(var(--i) * 0.08s);
 }
 
-/* ---------- How the house works ---------- */
-.am-villa-floors {
-	padding: var(--sec-m) var(--gutter);
-}
-
-.am-villa-floors__in {
-	display: grid;
-	grid-template-columns: repeat(12, minmax(0, 1fr));
-	gap: 32px;
-	align-items: center;
-}
-
-.am-villa-floors__fig {
-	display: flex;
-	flex-direction: column;
-	grid-column: 1 / span 7;
-	gap: 14px;
-	margin: 0;
-}
-
-.am-villa-floors__pic {
-	overflow: hidden;
-	border-radius: var(--r-media);
-}
-
-.am-villa-floors__pic img,
-.am-house {
-	display: block;
-	width: 100%;
-	height: auto;
-}
-
-.am-villa-floors__fig figcaption {
-	color: var(--text-2);
-	font-size: 14px;
-}
-
-/* The drawing in the villa's palette; the floor in focus lights up */
-.am-house__sky { fill: color-mix(in srgb, var(--c-foam) 45%, var(--c-paper)); }
-.am-house__waves path { fill: none; stroke: color-mix(in srgb, var(--c-foam), var(--c-sea) 14%); stroke-width: 1.4; }
-.am-house__ground { fill: var(--c-rule); }
-.am-house__pool { fill: color-mix(in srgb, var(--c-sea) 62%, var(--c-foam)); }
-.am-house__ripple { fill: none; stroke: var(--c-foam); stroke-width: 2; stroke-linecap: round; }
-.am-house__line { fill: none; stroke: var(--c-depth); }
-.am-house__line--table { stroke-width: 5; stroke-linecap: round; }
-.am-house__line--legs { stroke-width: 3; }
-.am-house__line--roof { stroke-width: 5; stroke-linecap: square; }
-.am-house__chairs { fill: var(--c-depth); }
-.am-house__tree path { fill: none; stroke: var(--c-body); stroke-width: 5; }
-.am-house__tree ellipse { fill: color-mix(in srgb, var(--c-body) 42%, var(--c-rule)); }
-.am-house__tree .am-house__leaf { fill: color-mix(in srgb, var(--c-body) 55%, var(--c-rule)); }
-.am-house__windows { fill: var(--c-sea); }
-
-.am-house__floor {
-	fill: var(--c-limestone);
-	stroke: var(--c-depth);
-	stroke-width: 2.5;
-	transition: fill 0.4s;
-}
-
-.am-house__garden {
-	fill: var(--accent-soft);
-	opacity: 0;
-	transition: opacity 0.4s;
-}
-
-.am-house__label {
-	fill: var(--c-muted);
-	font-family: var(--font-body);
-	font-size: 13px;
-	font-weight: 500;
-	letter-spacing: 0.2em;
-	transition: fill 0.4s;
-}
-
-.am-villa-floors[data-on="0"] .am-house__floor[data-zone="0"],
-.am-villa-floors[data-on="1"] .am-house__floor[data-zone="1"] {
-	fill: var(--accent-soft);
-}
-
-.am-villa-floors[data-on="2"] .am-house__garden {
-	opacity: 1;
-}
-
-.am-villa-floors[data-on="0"] .am-house__label[data-zone="0"],
-.am-villa-floors[data-on="1"] .am-house__label[data-zone="1"],
-.am-villa-floors[data-on="2"] .am-house__label[data-zone="2"] {
-	fill: var(--accent);
-}
-
-.am-villa-floors__text {
-	display: flex;
-	flex-direction: column;
-	grid-column: 9 / span 4;
-	gap: 24px;
-}
-
-.am-villa-floors__title {
-	margin: 0;
-	font-size: 44px;
-	line-height: 1.1;
-}
-
-.am-villa-floors__list {
-	display: flex;
-	flex-direction: column;
-}
-
-.am-villa-floor {
-	display: flex;
-	flex-direction: column;
-	gap: 6px;
-	margin: 0;
-	padding: 14px 0;
-	border: 0;
-	background: none;
-	color: var(--text);
-	font-family: inherit;
-	font-size: inherit;
-	font-weight: inherit;
-	line-height: inherit;
-	text-align: left;
-	cursor: pointer;
-}
-
-.am-villa-floor__name {
-	color: var(--text-2);
-	font-family: var(--font-label);
-	font-size: 13px;
-	letter-spacing: 0.2em;
-	text-transform: uppercase;
-	transition: color 0.3s;
-}
-
-.am-villa-floor[aria-pressed="true"] .am-villa-floor__name {
-	color: var(--accent);
-}
-
-.am-villa-floor__text {
-	font-size: 17px;
-	line-height: 1.5;
-}
-
 /* ---------- Weddings and gatherings ---------- */
 .am-villa-events {
 	position: relative;
@@ -439,22 +296,14 @@ a.am-villa-events__wa:hover {
    card grids two in a row, fact tables in two columns, pinned blocks as on a desktop ---------- */
 @media (min-width: 761px) and (max-width: 1100px) {
 
-	.am-villa-floors__in,
 	.am-villa-events__in {
 		grid-template-columns: minmax(0, 1fr);
 		gap: 32px;
 	}
 
-	.am-villa-floors__fig,
-	.am-villa-floors__text,
 	.am-villa-events__text,
 	.am-villa-events__fig {
 		grid-column: 1 / -1;
-	}
-
-	.am-villa-floors__fig,
-	.am-villa-floors__text {
-		max-width: 680px;
 	}
 
 	.am-villa-events__fig {
@@ -472,42 +321,22 @@ a.am-villa-events__wa:hover {
 		font-size: 44px;
 	}
 
-	.am-villa-floors__in,
 	.am-villa-events__in {
 		grid-template-columns: minmax(0, 1fr);
 		gap: 28px;
+		padding: 96px var(--gutter);
 	}
 
-	.am-villa-floors__fig,
-	.am-villa-floors__text,
 	.am-villa-events__text,
 	.am-villa-events__fig {
 		grid-column: 1 / -1;
-	}
-
-	.am-villa-floors__title {
-		font-size: 36px;
 	}
 
 	.am-villa-events::before {
 		background: color-mix(in srgb, var(--c-ink) 66%, transparent);
 	}
 
-	.am-villa-events__in {
-		padding: 96px var(--gutter);
-	}
-
 	.am-villa-events__title {
 		font-size: 40px;
-	}
-}
-
-@media (prefers-reduced-motion: reduce) {
-
-	.am-house__floor,
-	.am-house__garden,
-	.am-house__label,
-	.am-villa-floor__name {
-		transition: none;
 	}
 }

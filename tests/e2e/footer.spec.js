@@ -34,6 +34,15 @@ test.describe( 'footer (HANDOFF, section 5; boards About and Villa-v2-b)', () =>
 		await expect.poll( async () => Number( await footer( page ).evaluate( ( el ) => getComputedStyle( el ).getPropertyValue( '--fw' ) ) ) ).toBeGreaterThan( 0.9 );
 	} );
 
+	test( 'hotel: the olives fill the whole footer, down under the big word (Kostiantyn, 11.12)', async ( { page } ) => {
+		await page.goto( '/about-us/' );
+		const f = footer( page );
+		await f.scrollIntoViewIfNeeded();
+		const last = await f.locator( '.am-footer__field:not(.am-footer__lens) span' ).last().boundingBox();
+		const word = await f.locator( '.am-footer__word' ).boundingBox();
+		expect( last.y + last.height ).toBeGreaterThan( word.y + word.height / 2 );
+	} );
+
 	test( 'the olives light up under the cursor', async ( { page } ) => {
 		await page.goto( '/about-us/' );
 		await footer( page ).scrollIntoViewIfNeeded();
