@@ -741,7 +741,7 @@
 	z-index: 3;
 	overflow: hidden;
 	border-radius: var(--radius-arch) var(--radius-arch) var(--r-card) var(--r-card);
-	background: var(--c-depth);
+	background: var(--c-foam); /* light under the photo, never a dark box before it loads */
 	opacity: 0;
 	pointer-events: none;
 }
@@ -827,6 +827,17 @@
 	height: 100vh;
 }
 
+/* Pinned, the villa follows three numbers from 0 to 1 (the scroll timeline below, or assets/js/home/villa.js):
+   --vbg the background, --vg the arch opening, --vt the text; the script gives the card's size once per screen.
+   Limestone thins over the foam: only an opacity changes with the scroll, not a colour. */
+.am-villa.is-pinned .am-villa__pin::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: var(--c-limestone);
+	opacity: calc(1 - var(--vbg));
+}
+
 .am-villa__arch {
 	position: absolute;
 	top: 50%;
@@ -834,8 +845,54 @@
 	width: 100%;
 	height: 100%;
 	overflow: hidden;
-	background: var(--c-depth);
+	background: var(--c-foam);
 	transform: translate(-50%, -50%);
+}
+
+/* The arch grows from the card to the whole screen; its round top flattens evenly from the card's own arch */
+.am-villa.is-pinned .am-villa__arch {
+	--vr: calc(var(--arch-k, 0) * (1 - var(--vg)));
+	width: calc(var(--card-w, 100%) + (100% - var(--card-w, 100%)) * var(--vg));
+	height: calc(var(--card-h, 100%) + (100% - var(--card-h, 100%)) * var(--vg));
+	border-radius: calc(999px * var(--vr)) calc(999px * var(--vr)) calc(24px * var(--vr)) calc(24px * var(--vr));
+}
+
+.am-villa.is-pinned .am-villa__arch img {
+	transform: scale(calc(1.12 - 0.08 * var(--vg)));
+}
+
+/* "Room for" / "everyone" part to the sides and fade as the arch opens */
+.am-villa.is-pinned .am-vword,
+.am-villa.is-pinned .am-vcap {
+	--vwo: clamp(0, var(--vg) * 1.6, 1);
+	opacity: calc(1 - var(--vwo) * var(--vwo) * (3 - 2 * var(--vwo)));
+}
+
+.am-villa.is-pinned .am-vword {
+	font-size: var(--wfs);
+}
+
+.am-villa.is-pinned .am-vword--l {
+	top: calc(50% - var(--word-shift));
+	transform: translate(calc(-28vw * var(--vg)), -50%);
+}
+
+.am-villa.is-pinned .am-vword--r {
+	top: calc(50% + var(--word-shift));
+	transform: translate(calc(28vw * var(--vg)), -50%);
+}
+
+.am-villa.is-pinned .am-vcap {
+	top: calc(50% + var(--cap-shift));
+	max-width: var(--cap-w);
+}
+
+.am-villa.is-pinned .am-vcap--l {
+	transform: translateX(calc(-28vw * var(--vg)));
+}
+
+.am-villa.is-pinned .am-vcap--r {
+	transform: translateX(calc(28vw * var(--vg)));
 }
 
 .am-villa__arch img {
@@ -852,7 +909,7 @@
 	position: absolute;
 	inset: 0;
 	background: var(--c-depth);
-	opacity: calc(0.5 * var(--vt, 1));
+	opacity: calc(0.5 * var(--vt));
 }
 
 .am-villa__text {
@@ -866,8 +923,8 @@
 	justify-content: space-between;
 	gap: 24px 40px;
 	color: var(--c-limestone);
-	opacity: var(--vt, 1);
-	transform: translateY(calc(30px * (1 - var(--vt, 1))));
+	opacity: var(--vt);
+	transform: translateY(calc(30px * (1 - var(--vt))));
 }
 
 .am-villa__main {
@@ -1860,6 +1917,16 @@ a.am-review__source:hover {
 			animation-range: entry 0% entry 100vh;
 		}
 
+		/* The villa, pinned for 1100 px (k = -top / 1100): vbg = smooth(k / 0.3), vg = smooth((k - 0.12) / 0.55),
+		   vt = smooth((k - 0.72) / 0.2) (assets/js/home/villa.js). Inset 0, as the map below. */
+		[data-home-villa] {
+			animation-name: am-scroll-vbg, am-scroll-vg, am-scroll-vt;
+			animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 1);
+			animation-fill-mode: both;
+			animation-timeline: view(block 0px);
+			animation-range: contain 0px contain 330px, contain 132px contain 737px, contain 792px contain 1012px;
+		}
+
 		/* The map's opening: mi = smooth((-top - 20) / 420), while the map is pinned (assets/js/home/map.js).
 		   Inset 0: the page's scroll-padding (room for the header at anchor jumps) must not shift it. */
 		[data-map] {
@@ -1903,6 +1970,21 @@ a.am-review__source:hover {
 @keyframes am-scroll-r {
 	from { --r: 0; }
 	to { --r: 1; }
+}
+
+@keyframes am-scroll-vbg {
+	from { --vbg: 0; }
+	to { --vbg: 1; }
+}
+
+@keyframes am-scroll-vg {
+	from { --vg: 0; }
+	to { --vg: 1; }
+}
+
+@keyframes am-scroll-vt {
+	from { --vt: 0; }
+	to { --vt: 1; }
 }
 
 @keyframes am-scroll-mi {

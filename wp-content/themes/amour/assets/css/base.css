@@ -84,6 +84,26 @@
 	initial-value: 1;
 }
 
+/* Home villa (assets/js/home/villa.js): the background (--vbg), the arch opening (--vg), the text (--vt);
+   all open when the villa is not pinned */
+@property --vbg {
+	syntax: "<number>";
+	inherits: true;
+	initial-value: 1;
+}
+
+@property --vg {
+	syntax: "<number>";
+	inherits: true;
+	initial-value: 1;
+}
+
+@property --vt {
+	syntax: "<number>";
+	inherits: true;
+	initial-value: 1;
+}
+
 *,
 *::before,
 *::after {
