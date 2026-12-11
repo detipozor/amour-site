@@ -111,6 +111,7 @@ bin/beta-db.sh abc_
 - **«no WP_ENVIRONMENT_TYPE 'staging'».** Нет строки в `wp-config.php`, см. «Уже готово».
 - **Ошибка сертификата (certificate verification).** Сертификат FTP-сервера не прошел проверку. Напиши Claude Code: отключать проверку без причины не будем.
 - **«No login of the folder in the GitHub secrets yet».** Файлы выложены, база нет: добавь `STAGING_HTTP_USER` и `STAGING_HTTP_PASSWORD`, шаг 1.
+- **«The secret … has more than one line».** В секрет вставили две строки, например логин и пароль вместе. В каждом секрете — только одно значение. Пробелы и перенос строки по краям логина папки выкладка убирает сама.
 - **«The site does not take the login of the folder».** Неверный логин или пароль папки в этих секретах.
 - **«The database was not loaded».** Рядом — ответ программы. Сайт остался прежним, временная папка удалена. Частые причины: хостинг не дает запускать PHP в `wp-content`, или в `wp-config.php` нет `staging`. Напиши Claude Code.
 - **Нет картинок.** Выкладка не прошла до конца. Запусти ее вручную, шаг 3.
