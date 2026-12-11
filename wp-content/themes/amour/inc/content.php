@@ -312,6 +312,27 @@ function amour_page_field( $name, $post_id = null ) {
 }
 
 /**
+ * The villa's price and Booking.com score, for the block that sends families and groups to it (the Rooms page):
+ * the price from the villa page (its "From € a night" field), the score and its page from Hotel settings.
+ * Empty strings where nothing is set yet.
+ *
+ * @return array{price: string, score: string, url: string}
+ */
+function amour_villa_offer() {
+	$villa = get_page_by_path( 'villa-eudora' );
+	$id    = 0;
+	if ( $villa ) {
+		$id = function_exists( 'pll_get_post' ) && pll_get_post( $villa->ID ) ? (int) pll_get_post( $villa->ID ) : (int) $villa->ID;
+	}
+	$score = (string) amour_option( 'amour_villa_booking_score' );
+	return array(
+		'price' => $id ? (string) amour_page_field( 'price_from', $id ) : '',
+		'score' => is_numeric( $score ) ? number_format_i18n( (float) $score, 1 ) : $score, // 9,5 in German and Polish
+		'url'   => (string) amour_option( 'amour_villa_booking_url' ),
+	);
+}
+
+/**
  * Stroke icons of the card facts (board Main-v2, IC).
  */
 const AMOUR_FACT_ICONS = array(

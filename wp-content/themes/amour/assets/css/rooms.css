@@ -171,53 +171,14 @@
 	padding: 14px 0;
 }
 
-/* ---------- Families and groups: the villa (in its own colours) ---------- */
+/* ---------- Families and groups: the villa in its own colours, on the arch panel (components/arch-panel.css) ---------- */
 .am-rl-family {
-	position: relative;
-	min-height: 760px;
 	margin-bottom: 160px;
-	padding: 120px var(--gutter);
-	overflow: hidden;
-	background: var(--deep);
-	color: var(--c-limestone);
 }
 
-.am-rl-family__bg {
-	position: absolute;
-	inset: 0;
-	z-index: 0;
-	display: block;
-	width: 100%;
-	height: 100%;
-	object-fit: cover;
-	object-position: 50% 45%;
-}
-
-/* A flat shade of the deep sea over the photo (the board's gradient is against the brand rules) */
-.am-rl-family::before {
-	content: "";
-	position: absolute;
-	inset: 0;
-	z-index: 1;
-	background: color-mix(in srgb, var(--c-depth) 74%, transparent);
-}
-
-.am-rl-family__in {
-	position: relative;
-	z-index: 2;
-	display: grid;
-	grid-template-columns: repeat(12, minmax(0, 1fr));
-	gap: 32px;
-	align-items: center;
-	min-height: 520px;
-}
-
-.am-rl-family__text {
-	display: flex;
-	flex-direction: column;
-	grid-column: 1 / span 6;
-	align-items: flex-start;
-	gap: 24px;
+/* The dinner photo is wide: the arch shows its left part, the table under the lights and the people at it */
+.am-rl-family .am-ap__arch img {
+	object-position: 12% 50%;
 }
 
 .am-rl-family__logo {
@@ -226,79 +187,6 @@
 	height: 72px;
 	margin: -12px 0 -8px -14px;
 	color: var(--c-limestone);
-}
-
-.am-rl-family__title {
-	margin: 0;
-	font-family: var(--font-head);
-	font-size: clamp(40px, 4.6vw, 68px);
-	font-weight: 400;
-	line-height: 1.04;
-	letter-spacing: -0.03em;
-}
-
-.am-rl-family__line {
-	max-width: 520px;
-	color: color-mix(in srgb, var(--c-limestone) 88%, transparent);
-}
-
-.am-rl-family__facts {
-	display: grid;
-	grid-template-columns: repeat(3, auto);
-	gap: 0 40px;
-	margin: 8px 0 12px;
-}
-
-.am-rl-family__facts > div {
-	display: flex;
-	flex-direction: column;
-	gap: 4px;
-	padding-top: 14px;
-}
-
-.am-rl-family__facts dt {
-	color: var(--c-foam);
-	font-family: var(--font-label);
-	font-size: 13px;
-	letter-spacing: 0.2em;
-	text-transform: uppercase;
-}
-
-.am-rl-family__facts dd {
-	margin: 0;
-	font-family: var(--font-head);
-	font-size: 40px;
-	line-height: 1;
-	letter-spacing: -0.025em;
-}
-
-.am-rl-family__fig {
-	display: flex;
-	flex-direction: column;
-	grid-column: 9 / span 4;
-	align-self: end;
-	gap: 12px;
-	margin: 0;
-}
-
-.am-rl-family__arch {
-	display: block;
-	overflow: hidden;
-	aspect-ratio: 3 / 4;
-	border-radius: 999px 999px 20px 20px;
-	box-shadow: 0 30px 60px color-mix(in srgb, var(--c-ink) 35%, transparent);
-}
-
-.am-rl-family__arch img {
-	display: block;
-	width: 100%;
-	height: 100%;
-	object-fit: cover;
-}
-
-.am-rl-family__fig figcaption {
-	color: color-mix(in srgb, var(--c-limestone) 85%, transparent);
-	font-size: 14px;
 }
 
 /* ---------- Good to know ---------- */
@@ -409,8 +297,7 @@
 @media (min-width: 761px) and (max-width: 1100px) {
 
 	.am-rl-open__grid,
-	.am-rl-every__in,
-	.am-rl-family__in {
+	.am-rl-every__in {
 		grid-template-columns: minmax(0, 1fr);
 		gap: 24px;
 	}
@@ -418,21 +305,12 @@
 	.am-rl-open__title,
 	.am-rl-open__text,
 	.am-rl-every__title,
-	.am-rl-every__list,
-	.am-rl-family__text,
-	.am-rl-family__fig {
+	.am-rl-every__list {
 		grid-column: 1 / -1;
 	}
 
-	.am-rl-open__text,
-	.am-rl-family__line {
+	.am-rl-open__text {
 		max-width: 620px;
-	}
-
-	/* The villa: the text across, the arch under it */
-	.am-rl-family__fig {
-		width: min(340px, 48%);
-		margin-top: 24px;
 	}
 }
 
@@ -440,8 +318,7 @@
 
 	.am-rl-open__grid,
 	.am-rl-room,
-	.am-rl-every__in,
-	.am-rl-family__in {
+	.am-rl-every__in {
 		grid-template-columns: minmax(0, 1fr);
 		gap: 24px;
 	}
@@ -453,9 +330,7 @@
 	.am-rl-room.is-flip .am-rl-room__pic,
 	.am-rl-room.is-flip .am-rl-room__text,
 	.am-rl-every__title,
-	.am-rl-every__list,
-	.am-rl-family__text,
-	.am-rl-family__fig {
+	.am-rl-every__list {
 		grid-row: auto;
 		grid-column: 1 / -1;
 	}
@@ -478,19 +353,10 @@
 
 	.am-rl-family {
 		margin-bottom: 96px;
-		padding: 88px var(--gutter);
 	}
 
-	.am-rl-family::before {
-		background: color-mix(in srgb, var(--c-depth) 84%, transparent);
-	}
-
-	.am-rl-family__facts {
-		gap: 0 28px;
-	}
-
-	.am-rl-family__facts dd {
-		font-size: 32px;
+	.am-rl-family__logo {
+		height: 60px;
 	}
 
 	.am-rl-know__grid {

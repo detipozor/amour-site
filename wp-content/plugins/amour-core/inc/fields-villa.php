@@ -101,7 +101,29 @@ function amour_register_villa_fields() {
 				$text( 'events_title', 'villa_events_title', __( 'Heading (each line on its own line)', 'amour' ), 'textarea' ),
 				$text( 'events_text', 'villa_events_text', __( 'Text', 'amour' ), 'textarea' ),
 				$text( 'events_button', 'villa_events_button', __( 'Button', 'amour' ), 'link', array( 'instructions' => __( 'For example Plan a gathering, to the contact page. "Write on WhatsApp" next to it uses the WhatsApp number from Hotel settings.', 'amour' ) ) ),
-				$image( 'events_bg', 'villa_events_bg', __( 'Photo behind', 'amour' ) ),
+				array(
+					'key'          => 'field_amour_villa_events_facts',
+					'name'         => 'villa_events_facts',
+					'label'        => __( 'Three figures', 'amour' ),
+					'type'         => 'repeater',
+					'layout'       => 'table',
+					'max'          => 4,
+					'button_label' => __( 'Add a figure', 'amour' ),
+					'sub_fields'   => array(
+						array(
+							'key'   => 'field_amour_villa_events_fact_label',
+							'name'  => 'label',
+							'label' => __( 'What (capitals)', 'amour' ),
+							'type'  => 'text',
+						),
+						array(
+							'key'   => 'field_amour_villa_events_fact_value',
+							'name'  => 'value',
+							'label' => __( 'Figure', 'amour' ),
+							'type'  => 'text',
+						),
+					),
+				),
 				$image( 'events_photo', 'villa_events_photo', __( 'Photo in the arch (upright)', 'amour' ) ),
 				$text( 'events_caption', 'villa_events_caption', __( 'Caption under the arch', 'amour' ) ),
 
