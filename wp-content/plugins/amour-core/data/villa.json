@@ -160,10 +160,27 @@
  ],
  "events_label": "Weddings and gatherings",
  "events_title": "Long tables,\nlong evenings",
- "events_text": "Small weddings, birthdays and family reunions: up to [..] guests at one table above the bay.",
- "events_bg": "167426f58d62fe435700966790505f2a",
- "events_photo": "0ea0b22b4b66cdb9570c69b36d15f3c2",
- "events_caption": "Dinner at sunset on the terrace",
+ "events_text": "Small weddings, birthdays and family reunions at one long table above the bay. Send us the date, how many at the table and how many staying, and we will write back.",
+ "events_facts": [
+  {
+   "label": "At the table",
+   "value": "[..]"
+  },
+  {
+   "label": "Sleeps",
+   "value": "11"
+  },
+  {
+   "label": "To the sea",
+   "value": "≈250 m"
+  },
+  {
+   "label": "Hotel by car",
+   "value": "4 min"
+  }
+ ],
+ "events_photo": "9989fe9c7d128b11170156869f218802",
+ "events_caption": "The terrace table at night, the bay behind",
  "near": [
   {
    "place": "Amour Relax Hotel",

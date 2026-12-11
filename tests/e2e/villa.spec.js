@@ -37,12 +37,16 @@ test.describe( 'villa page (HANDOFF, section 6 "Вилла"; boards Villa-v2, Vi
 		expect( await page.locator( '[data-villa-beds]' ).evaluate( ( el ) => el.nextElementSibling?.id ) ).toBe( 'gatherings' );
 	} );
 
-	test( 'Weddings and gatherings at #gatherings: the heading comes up in view, Plan a gathering, WhatsApp', async ( { page } ) => {
+	test( 'Weddings and gatherings at #gatherings: the heading comes up in view, four figures, Ask about your date, WhatsApp', async ( { page } ) => {
 		await page.goto( VILLA );
 		const events = page.locator( '#gatherings' );
 		await expect( events ).toHaveClass( /is-ready/ );
 		await expect( events.getByRole( 'heading', { level: 2 } ) ).toHaveText( /Long tables,\s*long evenings/ );
-		await expect( events.getByRole( 'link', { name: 'Plan a gathering' } ) ).toHaveAttribute( 'href', /\/contacts\/$/ );
+		await expect( events.locator( 'dt' ) ).toHaveText( [ 'At the table', 'Sleeps', 'To the sea', 'Hotel by car' ] );
+		await expect( events.locator( '.am-ap__price' ) ).toHaveText( 'Stay from €477 a night for the whole villa' ); // the stay, not the event
+		await expect( events.locator( 'dd' ) ).toHaveText( [ '[..]', '11', '≈250 m', '4 min' ] );
+		await expect( events.locator( '.am-ap__arch img' ) ).toHaveAttribute( 'src', /a-long-table-at-the-villa-at/ );
+		await expect( events.getByRole( 'link', { name: 'Ask about your date' } ) ).toHaveAttribute( 'href', /\/contacts\/$/ );
 		await expect( events.locator( '.am-villa-events__wa' ) ).toHaveText( 'Write on WhatsApp' );
 		await expect( events.locator( '.am-villa-events__wa' ) ).toHaveAttribute( 'href', /^https:\/\/wa\.me\/306973338667/ );
 		await events.scrollIntoViewIfNeeded();
@@ -68,7 +72,7 @@ test.describe( 'villa page (HANDOFF, section 6 "Вилла"; boards Villa-v2, Vi
 		await expect( others.getByRole( 'link', { name: /All rooms at the hotel/ } ) ).toHaveAttribute( 'href', /\/rooms\/$/ );
 	} );
 
-	test( 'phone: the bedrooms scroll sideways with a finger, the gatherings in one column', async ( { page } ) => {
+	test( 'phone: the bedrooms scroll sideways with a finger, the gatherings in one column, the arch on top', async ( { page } ) => {
 		await page.setViewportSize( { width: 390, height: 844 } );
 		await page.goto( VILLA );
 		const list = page.locator( '.am-villa-beds__list' );
@@ -76,9 +80,14 @@ test.describe( 'villa page (HANDOFF, section 6 "Вилла"; boards Villa-v2, Vi
 		await expect( list ).toHaveAttribute( 'tabindex', '0' ); // the keyboard reaches it
 		await expect( list ).toHaveAccessibleName( 'Bedrooms' );
 		expect( await page.evaluate( () => document.documentElement.scrollWidth - document.documentElement.clientWidth ) ).toBeLessThanOrEqual( 0 );
+		await page.locator( '#gatherings' ).scrollIntoViewIfNeeded();
+		await page.waitForTimeout( 400 );
 		const text = await page.locator( '.am-villa-events__text' ).boundingBox();
-		const fig = await page.locator( '.am-villa-events__fig' ).boundingBox();
-		expect( fig.y ).toBeGreaterThan( text.y + text.height - 1 );
+		const fig = await page.locator( '#gatherings .am-ap__fig' ).boundingBox();
+		const panel = await page.locator( '#gatherings .am-ap__panel' ).boundingBox();
+		expect( fig.y + fig.height ).toBeLessThan( text.y + 1 );
+		expect( fig.y ).toBeLessThan( panel.y ); // over the panel's edge
+		expect( fig.width ).toBeLessThanOrEqual( 300 ); // the button is not pushed a screen down
 	} );
 
 	test( 'axe: the bedrooms, the gatherings', async ( { page } ) => {
@@ -97,5 +106,6 @@ test.describe( 'villa page (HANDOFF, section 6 "Вилла"; boards Villa-v2, Vi
 		await expect( page.locator( '#gatherings' ) ).not.toHaveClass( /is-ready/ );
 		await expect( page.locator( '[data-villa-beds]' ) ).not.toHaveClass( /is-ready/ );
 		expect( await page.locator( '.am-villa-events__arch' ).evaluate( ( el ) => getComputedStyle( el ).clipPath ) ).toBe( 'none' );
+		expect( await page.locator( '#gatherings .am-ap__fig' ).evaluate( ( el ) => getComputedStyle( el ).animationName ) ).toBe( 'none' );
 	} );
 } );

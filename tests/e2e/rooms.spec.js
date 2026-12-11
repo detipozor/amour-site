@@ -35,9 +35,22 @@ test.describe( 'Rooms page (board Rooms)', () => {
 		await expect( family ).toHaveAttribute( 'data-theme', 'eudora' );
 		await expect( family.getByRole( 'img', { name: 'Villa Eudora' } ) ).toBeVisible();
 		await expect( family.getByRole( 'heading', { level: 2 } ) ).toHaveText( 'Travelling as a family or a group?' );
-		await expect( family.locator( 'dt' ) ).toHaveText( [ 'Bedrooms', 'Guests', 'To the hotel' ] );
-		await expect( family.locator( 'dd' ) ).toHaveText( [ '5', '11', '4 min' ] );
-		await expect( family.getByRole( 'link', { name: 'Discover the villa' } ) ).toHaveAttribute( 'href', /\/villa-eudora\/$/ );
+		await expect( family.locator( 'dt' ) ).toHaveText( [ 'Bedrooms', 'Guests', 'To the sea', 'Hotel by car' ] );
+		await expect( family.locator( 'dd' ) ).toHaveText( [ '5', '11', '≈250 m', '4 min' ] );
+		// A flat panel with the photo in an arch, no photo behind (Kostiantyn, 11.12); the price from the villa page,
+		// the score from Hotel settings, linked to Booking.com.
+		await expect( family.locator( '.am-ap__panel' ) ).toHaveAttribute( 'data-tone', 'dark' );
+		await expect( family.locator( 'img' ) ).toHaveCount( 1 ); // only the arch: no photo behind
+		await expect( family.locator( '.am-ap__offer' ) ).toContainText( 'From €477 a night for the whole villa' );
+		await expect( family.getByRole( 'link', { name: '9.5 out of 10 on Booking.com' } ) ).toHaveAttribute( 'href', /booking\.com\/hotel\/gr\/eudora/ );
+		await expect( family.getByRole( 'link', { name: 'See the villa and dates' } ) ).toHaveAttribute( 'href', /\/villa-eudora\/$/ );
+		await expect( family.getByRole( 'link', { name: 'Write on WhatsApp' } ) ).toHaveAttribute( 'href', /^https:\/\/wa\.me\// );
+		// The arch steps over the top of the panel.
+		await family.scrollIntoViewIfNeeded();
+		await page.waitForTimeout( 400 );
+		const panel = await family.locator( '.am-ap__panel' ).boundingBox();
+		const arch = await family.locator( '.am-ap__arch' ).boundingBox();
+		expect( arch.y ).toBeLessThan( panel.y - 40 );
 
 		const notes = page.locator( '.am-rl-note' );
 		await expect( notes ).toHaveCount( 6 );
