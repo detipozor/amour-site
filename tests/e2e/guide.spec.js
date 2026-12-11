@@ -35,6 +35,7 @@ test.describe( 'Crete guide (board Guide)', () => {
 		await open.click();
 		await expect( map( page ) ).toHaveClass( /is-full/ );
 		await expect( map( page ) ).toHaveAttribute( 'role', 'dialog' );
+		await expect( page.locator( '.am-gd-clouds' ) ).toHaveCount( 0 ); // no clouds on the flights (11.12)
 		await expect( page.locator( '[data-gd-close]' ) ).toBeFocused();
 		await expect( page.locator( '.am-gd-hint__desk' ) ).toBeVisible();
 

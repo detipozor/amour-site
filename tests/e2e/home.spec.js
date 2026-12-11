@@ -441,6 +441,32 @@ test.describe( 'home: map (HANDOFF, section 6.8)', () => {
 		expect( serious.map( ( v ) => `${ v.id }: ${ v.help } (${ v.nodes.length })` ) ).toEqual( [] );
 	} );
 
+	test( 'the opening goes with the scroll: the photos fold into the island, the paper thins away, no clouds (11.12)', async ( { page } ) => {
+		const mi = () => map( page ).evaluate( ( el ) => Number( getComputedStyle( el ).getPropertyValue( '--mi' ) ) );
+		const paper = () => page.locator( '.am-map__intro' ).evaluate( ( el ) => Number( getComputedStyle( el, '::before' ).opacity ) );
+		await page.goto( '/' );
+		await expect( page.locator( '.am-clouds' ) ).toHaveCount( 0 );
+		await goTo( page, mapAt, 0 );
+		await expect.poll( mi ).toBeLessThan( 0.02 );
+		expect( await paper() ).toBe( 1 );
+		// Halfway through its 20–440 px the map shows through the paper, the photos still on it.
+		await goTo( page, mapAt, 230 / 2300 );
+		await expect.poll( mi ).toBeGreaterThan( 0.4 );
+		expect( await mi() ).toBeLessThan( 0.6 );
+		expect( await paper() ).toBeGreaterThan( 0.1 );
+		expect( await paper() ).toBeLessThan( 0.6 );
+		await goTo( page, mapAt, 0.2 );
+		await expect.poll( mi ).toBe( 1 );
+		expect( await paper() ).toBe( 0 );
+	} );
+
+	test( 'the hotel and the villa stand where Google Maps has them (bin/map-places.py)', async ( { page } ) => {
+		await page.goto( '/' );
+		const spot = ( kind ) => page.locator( `.am-pin[data-kind="${ kind }"]` ).evaluate( ( el ) => [ parseFloat( el.style.left ), parseFloat( el.style.top ) ] );
+		expect( await spot( 'hotel' ) ).toEqual( [ 26.348, 33.509 ] );
+		expect( await spot( 'villa' ) ).toEqual( [ 26.655, 33.621 ] );
+	} );
+
 	test( 'reduced motion: nothing pinned, no opening, the tabs switch the views', async ( { page } ) => {
 		await page.emulateMedia( { reducedMotion: 'reduce' } );
 		await page.goto( '/' );

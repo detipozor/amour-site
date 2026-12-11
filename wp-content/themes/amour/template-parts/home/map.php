@@ -1,7 +1,8 @@
 <?php
 /**
  * The map on the home page (board Main-v2-b, "Home map"; HANDOFF, section 6.8). Pinned full screen for 2300 px:
- * an opening — the places part, the camera drops through the clouds onto the island — then four views:
+ * an opening — the photos of places fold into the island while the map comes out from under the paper and the
+ * camera draws back (no clouds: Kostiantyn, 11.12) — then four views:
  * the whole of Crete, the hotel, the villa, day trips (point at or tap a place to see the road there).
  * Tabs at the bottom jump between the views; the card at the bottom right tells about the view or the place.
  * Phone: closer views, short labels, the card without a photo. Not pinned with reduced motion: the tabs switch views.
@@ -107,8 +108,6 @@ $amour_map_alt   = __( 'Relief map of Crete with Amour Relax Hotel and Villa Eud
 				<?php endforeach; ?>
 			</div>
 
-			<div class="am-clouds am-clouds--flight" data-map-clouds aria-hidden="true"><span></span><span></span><span></span></div>
-
 			<div class="am-map__intro" data-map-intro aria-hidden="true">
 				<?php foreach ( array_slice( $amour_intro_photos, 0, 6 ) as $amour_i => $amour_photo ) : ?>
 					<figure class="am-map__fig" data-fig="<?php echo (int) $amour_i; ?>">
@@ -132,7 +131,6 @@ $amour_map_alt   = __( 'Relief map of Crete with Amour Relax Hotel and Villa Eud
 						<?php endif; ?>
 					</figure>
 				<?php endforeach; ?>
-				<div class="am-clouds am-clouds--intro"><span></span><span></span><span></span></div>
 				<div class="am-map__intro-text">
 					<?php if ( $amour_intro_label ) : ?>
 						<p class="am-eyebrow"><?php echo esc_html( $amour_intro_label ); ?></p>

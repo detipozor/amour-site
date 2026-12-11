@@ -21,8 +21,9 @@ if ( loc ) {
 	const FAR = { z: 0.6, dx: 72, dy: 50 };
 	const FAR_PHONE = { z: 0.8, dx: 30.5, dy: 50 };
 	// Close in: the hotel a little right of the middle; on a tablet the card is wider for the screen, so further left.
-	const NEAR = { z: 6.2, dx: 25, dy: 31 };
-	const NEAR_TABLET = { z: 6.2, dx: 28, dy: 31 };
+	// Set for the hotel where Google Maps has it (11.12): the beach is east of it now, its label clear of the card.
+	const NEAR = { z: 6.2, dx: 25.8, dy: 31 };
+	const NEAR_TABLET = { z: 6.2, dx: 28.6, dy: 31 };
 	let pinned = null;
 
 	if ( ! reduceMotion() ) {

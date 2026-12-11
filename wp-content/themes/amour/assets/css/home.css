@@ -921,6 +921,8 @@
 }
 
 .am-map.is-pinned {
+	/* The card and the tabs come last in the opening, once the island is there (--mi: assets/js/home/map.js) */
+	--map-o: clamp(0, (var(--mi) - 0.6) / 0.4, 1);
 	height: calc(100vh + 2300px);
 }
 
@@ -960,7 +962,12 @@
 	transform-origin: 0 0;
 	transform: translate(calc(var(--fx) * var(--z) * -1%), calc(var(--fy) * var(--z) * -1%)) scale(var(--z));
 	transition: transform 1.3s cubic-bezier(0.65, 0, 0.25, 1);
-	opacity: var(--map-o, 1);
+}
+
+/* The opening (--mi 0 → 1, assets/js/home/map.js): the camera draws back onto the whole island. `scale` works
+   about the middle of the screen (the canvas's own corner sits there) and is not part of the views' transition. */
+.am-map.is-pinned .am-map__canvas {
+	scale: calc(1.16 - 0.16 * var(--mi));
 }
 
 .am-map__img {
@@ -1149,61 +1156,22 @@
 	white-space: nowrap;
 }
 
-/* Clouds: soft blots of paper, blurred (no gradients: brand rule) */
-.am-clouds {
-	position: absolute;
-	inset: 0;
-	z-index: 3;
-	overflow: hidden;
-	pointer-events: none;
-}
-
-.am-clouds > span {
-	position: absolute;
-	top: -10%;
-	bottom: -10%;
-	width: 70%;
-	border-radius: 50%;
-	background: var(--c-paper);
-	opacity: 0;
-	filter: blur(60px);
-	will-change: transform, opacity;
-}
-
-.am-clouds > span:nth-child(1) {
-	left: -15%;
-}
-
-.am-clouds > span:nth-child(2) {
-	right: -15%;
-}
-
-.am-clouds > span:nth-child(3) {
-	left: 15%;
-}
-
-/* Flying between the whole island and a place: two names per animation so it restarts each time */
-.am-clouds--flight.is-a > span:nth-child(1) { animation: am-cloud-l-a 1.3s cubic-bezier(0.4, 0, 0.2, 1) both; }
-.am-clouds--flight.is-b > span:nth-child(1) { animation: am-cloud-l-b 1.3s cubic-bezier(0.4, 0, 0.2, 1) both; }
-.am-clouds--flight.is-a > span:nth-child(2) { animation: am-cloud-r-a 1.3s cubic-bezier(0.4, 0, 0.2, 1) both; }
-.am-clouds--flight.is-b > span:nth-child(2) { animation: am-cloud-r-b 1.3s cubic-bezier(0.4, 0, 0.2, 1) both; }
-.am-clouds--flight.is-a > span:nth-child(3) { animation: am-cloud-c-a 1.3s cubic-bezier(0.4, 0, 0.2, 1) both; }
-.am-clouds--flight.is-b > span:nth-child(3) { animation: am-cloud-c-b 1.3s cubic-bezier(0.4, 0, 0.2, 1) both; }
-
-@keyframes am-cloud-l-a { 0% { opacity: 0; transform: translateX(15%) scale(0.8); } 38% { opacity: 1; } 100% { opacity: 0; transform: translateX(-70%) scale(2.4); } }
-@keyframes am-cloud-l-b { 0% { opacity: 0; transform: translateX(15%) scale(0.8); } 38% { opacity: 1; } 100% { opacity: 0; transform: translateX(-70%) scale(2.4); } }
-@keyframes am-cloud-r-a { 0% { opacity: 0; transform: translateX(-15%) scale(0.8); } 38% { opacity: 1; } 100% { opacity: 0; transform: translateX(70%) scale(2.4); } }
-@keyframes am-cloud-r-b { 0% { opacity: 0; transform: translateX(-15%) scale(0.8); } 38% { opacity: 1; } 100% { opacity: 0; transform: translateX(70%) scale(2.4); } }
-@keyframes am-cloud-c-a { 0% { opacity: 0; transform: scale(0.6); } 42% { opacity: 0.92; transform: scale(1.3); } 100% { opacity: 0; transform: scale(2.8); } }
-@keyframes am-cloud-c-b { 0% { opacity: 0; transform: scale(0.6); } 42% { opacity: 0.92; transform: scale(1.3); } 100% { opacity: 0; transform: scale(2.8); } }
-
-/* Opening: the places first, then they part and the camera drops through the clouds */
+/* Opening: the places on paper, then the photos fold into the island and the paper thins away over the map.
+   No clouds (Kostiantyn, 11.12): the map stays in sight, so the eye keeps its bearings. */
 .am-map__intro {
 	position: absolute;
 	inset: 0;
 	z-index: 7;
 	pointer-events: none;
 	visibility: hidden;
+}
+
+.am-map__intro::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: var(--c-limestone);
+	opacity: calc(1 - clamp(0, (var(--mi) - 0.12) / 0.55, 1));
 }
 
 .am-map.is-intro .am-map__intro {
@@ -1216,6 +1184,8 @@
 	flex-direction: column;
 	gap: 10px;
 	margin: 0;
+	transform: translate(-50%, -50%) translate(calc(var(--gx, 0) * 0.82vw * var(--mi)), calc(var(--gy, 0) * 0.82vh * var(--mi))) scale(calc(1 - 0.72 * var(--mi)));
+	opacity: calc(1 - clamp(0, (var(--mi) - 0.45) / 0.4, 1));
 }
 
 .am-map__fig-pic {
@@ -1244,7 +1214,8 @@
 	top: 50%;
 	left: 50%;
 	text-align: center;
-	transform: translate(-50%, -50%);
+	transform: translate(-50%, -50%) scale(calc(1 - 0.06 * var(--mi)));
+	opacity: calc(1 - clamp(0, var(--mi) / 0.3, 1));
 }
 
 .am-map__intro-text .am-eyebrow {
@@ -1490,10 +1461,6 @@
 	.am-pin,
 	.am-far {
 		transition: none;
-	}
-
-	.am-clouds {
-		display: none;
 	}
 }
 
@@ -1893,6 +1860,16 @@ a.am-review__source:hover {
 			animation-range: entry 0% entry 100vh;
 		}
 
+		/* The map's opening: mi = smooth((-top - 20) / 420), while the map is pinned (assets/js/home/map.js).
+		   Inset 0: the page's scroll-padding (room for the header at anchor jumps) must not shift it. */
+		[data-map] {
+			animation-name: am-scroll-mi;
+			animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 1);
+			animation-fill-mode: both;
+			animation-timeline: view(block 0px);
+			animation-range: contain 20px contain 440px;
+		}
+
 		/* The huge reviews heading: 260 px in, then 0.3 px to the left for every pixel the block rises */
 		[data-reviews] {
 			view-timeline-name: --am-reviews;
@@ -1926,6 +1903,11 @@ a.am-review__source:hover {
 @keyframes am-scroll-r {
 	from { --r: 0; }
 	to { --r: 1; }
+}
+
+@keyframes am-scroll-mi {
+	from { --mi: 0; }
+	to { --mi: 1; }
 }
 
 @keyframes am-scroll-reviews {

@@ -77,6 +77,13 @@
 	initial-value: 1;
 }
 
+/* Home map: its opening (--mi), the island in place when the map is not pinned */
+@property --mi {
+	syntax: "<number>";
+	inherits: true;
+	initial-value: 1;
+}
+
 *,
 *::before,
 *::after {

@@ -406,7 +406,7 @@
 
 /* The camera: the whole map, moved and scaled so the point --fx, --fy (in %) sits in the middle, at zoom --z */
 .am-loc__canvas {
-	--fx: 25;
+	--fx: 25.8; /* as NEAR in assets/js/location.js */
 	--fy: 31;
 	--z: 6.2;
 	--u: 0.27;
