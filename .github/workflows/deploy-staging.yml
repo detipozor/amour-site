@@ -41,6 +41,20 @@ jobs:
       - name: Check the access
         id: access
         run: |
+          # A secret pasted with two lines (a login and a password together) breaks the login; say which one.
+          bad=""
+          for name in FTP_HOST FTP_USER LFTP_PASSWORD HTTP_USER HTTP_PASSWORD; do
+            value="${!name}"
+            value="${value#"${value%%[![:space:]]*}"}"
+            value="${value%"${value##*[![:space:]]}"}"
+            case "$value" in
+              *$'\n'* | *$'\r'*)
+                secret="STAGING_${name/LFTP_/FTP_}"
+                echo "::error::The secret $secret has more than one line: put only one value there, without the other."
+                bad=1 ;;
+            esac
+          done
+          [ -z "$bad" ] || exit 1
           if [ -z "$FTP_HOST" ] || [ -z "$FTP_USER" ] || [ -z "$LFTP_PASSWORD" ]; then
             echo "::notice::No FTP access to the test copy in the GitHub secrets yet (docs/test-copy.md): nothing to upload."
             echo "ready=false" >> "$GITHUB_OUTPUT"
@@ -107,6 +121,10 @@ jobs:
             echo "::error::The test upload failed: $(printf '%s' "$out" | tail -n 3 | tr '\n' ' ')"
             exit 1
           fi
+          # Spaces and line breaks at the ends of the folder login are a slip of the paste, not part of it.
+          trim() { local v="$1"; v="${v#"${v%%[![:space:]]*}"}"; printf '%s' "${v%"${v##*[![:space:]]}"}"; }
+          HTTP_USER=$(trim "$HTTP_USER")
+          HTTP_PASSWORD=$(trim "$HTTP_PASSWORD")
           # The login of the folder, for the database step: the home page must open with it.
           if [ -z "$HTTP_USER" ] || [ -z "$HTTP_PASSWORD" ]; then
             echo "::notice::No login of the folder in the GitHub secrets yet (STAGING_HTTP_USER, STAGING_HTTP_PASSWORD): files only, texts and captions stay as they are."
@@ -221,6 +239,9 @@ jobs:
           SITE: ${{ steps.site.outputs.dir }}
           PREFIX: ${{ steps.site.outputs.prefix }}
         run: |
+          trim() { local v="$1"; v="${v#"${v%%[![:space:]]*}"}"; printf '%s' "${v%"${v##*[![:space:]]}"}"; }
+          HTTP_USER=$(trim "$HTTP_USER")
+          HTTP_PASSWORD=$(trim "$HTTP_PASSWORD")
           if [ -z "$HTTP_USER" ] || [ -z "$HTTP_PASSWORD" ]; then
             echo "::notice::Files are up, texts and captions are not: the login of the folder is not in the GitHub secrets yet (STAGING_HTTP_USER, STAGING_HTTP_PASSWORD; docs/test-copy.md, step 1)."
             exit 0
