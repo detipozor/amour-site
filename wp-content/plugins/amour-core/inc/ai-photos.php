@@ -65,7 +65,7 @@ function amour_register_ai_photo_field() {
 					'label'        => __( 'Made with AI', 'amour' ),
 					'type'         => 'true_false',
 					'ui'           => 1,
-					'instructions' => __( 'On: the site marks the picture "AI-modified photo" in its corner (EU AI Act, article 50). Turn it on for every picture made or changed with AI, and off for our own photos.', 'amour' ),
+					'instructions' => __( 'On: the description of the picture ends with "AI-modified photo" for screen readers (EU AI Act, article 50); nothing is shown on the picture. Turn it on for every picture made or changed with AI, and off for our own photos.', 'amour' ),
 				),
 			),
 		)

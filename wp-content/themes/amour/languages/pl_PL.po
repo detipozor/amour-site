@@ -6,7 +6,7 @@ msgstr ""
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
-"PO-Revision-Date: 2026-12-11T10:56:06+00:00\n"
+"PO-Revision-Date: 2026-12-11T11:14:02+00:00\n"
 "POT-Creation-Date: 2026-11-25T14:43:01+00:00\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>=20) ? 1 : 2);\n"
 "Project-Id-Version: Amour 0.1.0\n"
@@ -325,16 +325,15 @@ msgstr "do Xyloskalo"
 msgid "by car"
 msgstr "samochodem"
 
-#: inc/content.php:832
-#: inc/content.php:846
-msgid "AI-modified photo"
-msgstr "Zdjęcie zmienione przez AI"
-
 #. translators: 1: description of the picture, 2: "AI-modified photo".
-#: inc/content.php:846
+#: inc/content.php:831
 #, php-format
 msgid "%1$s (%2$s)"
 msgstr "%1$s (%2$s)"
+
+#: inc/content.php:831
+msgid "AI-modified photo"
+msgstr "Zdjęcie zmienione przez AI"
 
 #: page-about.php:22
 #: page-book.php:26

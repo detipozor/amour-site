@@ -474,36 +474,3 @@ nav a {
 	to { translate: 0 8%; }
 }
 
-/*
- * The mark on a picture made with AI (decision 11.12; EU AI Act, article 50): in the bottom corner of the frame that
- * holds the picture, seen at first view and never in the way of a tap. The arches round only their top, so the
- * bottom corner is always inside the frame.
- */
-.am-ai-mark {
-	position: absolute;
-	right: 12px;
-	bottom: 12px;
-	z-index: 1;
-	padding: 3px 10px;
-	border-radius: var(--r-pill);
-	background: color-mix(in srgb, var(--c-paper) 88%, transparent);
-	color: var(--c-dark);
-	font-family: var(--font-body);
-	font-size: 12px;
-	font-weight: 500;
-	line-height: 1.4;
-	white-space: nowrap;
-	pointer-events: none;
-}
-
-.am-ai-mark::before {
-	content: attr(data-label);
-}
-
-/*
- * A frame with its photo in the flow (About, Book, Other rooms…) holds the mark in its own corner.
- * Zero weight: a frame that sets its own position (absolute, sticky…) keeps it.
- */
-:where(:has(> .am-ai-mark)) {
-	position: relative;
-}

@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-11T10:56:02+00:00\n"
+"POT-Creation-Date: 2026-12-11T11:13:57+00:00\n"
 "Project-Id-Version: Amour 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/amour\n"
 "X-Domain: amour\n"
@@ -323,15 +323,14 @@ msgstr ""
 msgid "by car"
 msgstr ""
 
-#: inc/content.php:832
-#: inc/content.php:846
-msgid "AI-modified photo"
-msgstr ""
-
 #. translators: 1: description of the picture, 2: "AI-modified photo".
-#: inc/content.php:846
+#: inc/content.php:831
 #, php-format
 msgid "%1$s (%2$s)"
+msgstr ""
+
+#: inc/content.php:831
+msgid "AI-modified photo"
 msgstr ""
 
 #: page-about.php:22

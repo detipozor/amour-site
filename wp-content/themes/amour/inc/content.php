@@ -817,25 +817,9 @@ function amour_is_legal() {
 }
 
 /**
- * A picture made with AI carries its mark in the corner, seen at first view (decision 11.12; EU AI Act, article 50).
- * The box "Made with AI" of the media library decides, see amour-core/inc/ai-photos.php. The mark follows the
- * picture into whatever frame holds it; screen readers hear it at the end of the picture's description.
- *
- * @param string $html Image markup.
- * @param int    $id   Attachment id.
- * @return string
- */
-function amour_ai_mark( $html, $id ) {
-	if ( '' === $html || is_admin() || ! function_exists( 'amour_is_ai_photo' ) || ! amour_is_ai_photo( (int) $id ) ) {
-		return $html;
-	}
-	// The words come from CSS (data-label): the mark is a note on the photo, not part of the name of a link around it.
-	return $html . '<span class="am-ai-mark" data-label="' . esc_attr__( 'AI-modified photo', 'amour' ) . '" aria-hidden="true"></span>';
-}
-add_filter( 'wp_get_attachment_image', 'amour_ai_mark', 10, 2 );
-
-/**
- * The description of a picture made with AI says so too, after its translation (priority 20).
+ * The description of a picture made with AI says so for screen readers, after its translation (priority 20).
+ * No mark on the picture itself: Kostiantyn's decision of 11.12 (HANDOFF, section 19). The box "Made with AI"
+ * of the media library decides, see amour-core/inc/ai-photos.php.
  *
  * @param array<string, string> $attr       Image attributes.
  * @param WP_Post               $attachment Attachment.

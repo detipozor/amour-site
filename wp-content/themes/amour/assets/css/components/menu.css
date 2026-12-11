@@ -133,16 +133,6 @@
 	transform: none;
 }
 
-/* The mark of a picture made with AI (base.css) comes and goes with its picture */
-.am-menu__arch .am-ai-mark {
-	opacity: 0;
-	transition: opacity 0.6s ease;
-}
-
-.am-menu__arch img.is-active + .am-ai-mark {
-	opacity: 1;
-}
-
 .am-menu__line {
 	margin: 0;
 	/* 18 px as on the board; when the stage shrinks on a tablet, the line never reads smaller than 15 px */
