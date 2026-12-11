@@ -60,6 +60,17 @@ test.describe( 'Court and pool (board Estate)', () => {
 		expect( await page.locator( '.am-es-point__body' ).first().evaluate( ( el ) => getComputedStyle( el ).opacity ) ).toBe( '0.85' );
 	} );
 
+	test( 'the pool photos load before their step, so each one comes up every time (11.12)', async ( { page } ) => {
+		await page.goto( ESTATE );
+		const imgs = page.locator( '.am-es-pool__img' );
+		// A screen above the pool: all three are on their way, none waits for its step.
+		await past( page, '[data-es-pool-pin]', -900 );
+		await expect.poll( () => imgs.evaluateAll( ( list ) => list.map( ( i ) => i.loading ) ) ).toEqual( [ 'eager', 'eager', 'eager' ] );
+		await expect.poll( () => imgs.evaluateAll( ( list ) => list.every( ( i ) => i.complete && i.naturalWidth > 0 ) ) ).toBe( true );
+		await past( page, '[data-es-pool-pin]', 600 );
+		await expect( page.locator( '.am-es-pool__img--1' ) ).toHaveClass( /is-shown/ );
+	} );
+
 	test( 'from above: pointing at a name previews the place, a click keeps it, a click on the photo closes it', async ( { page } ) => {
 		await page.goto( ESTATE );
 		const box = page.locator( '[data-es-plan-box]' );

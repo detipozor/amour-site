@@ -273,6 +273,28 @@ test.describe( 'home: rooms → villa (HANDOFF, section 6.7)', () => {
 		await expect( page.getByRole( 'link', { name: 'Weddings and gatherings' } ) ).toHaveAttribute( 'href', /\/villa-eudora\/#gatherings$/ );
 	} );
 
+	test( 'the arch takes over the flying card exactly, with its photo already there, and opens with the scroll (11.12)', async ( { page } ) => {
+		await page.goto( '/' );
+		await goTo( page, roomsAt, 0.5 );
+		// The photo loads while the rooms are on screen: neither the card nor the arch is ever an empty box.
+		await expect.poll( () => page.locator( '[data-rooms-fly] img, [data-villa-arch] img' ).evaluateAll( ( list ) => list.every( ( i ) => i.complete && i.naturalWidth > 0 ) ) ).toBe( true );
+		await goTo( page, villaAt, -2 / 1100 );
+		const fly = await page.locator( '[data-rooms-fly]' ).boundingBox();
+		await goTo( page, villaAt, 2 / 1100 );
+		const arch = await page.locator( '[data-villa-arch]' ).boundingBox();
+		for ( const key of [ 'x', 'y', 'width', 'height' ] ) {
+			expect( Math.abs( arch[ key ] - fly[ key ] ), key ).toBeLessThan( 2 );
+		}
+		// Halfway: vg = smooth((0.4 − 0.12) / 0.55) ≈ 0.53, the background already foam.
+		await goTo( page, villaAt, 0.4 );
+		const vg = await page.locator( '[data-villa-pin]' ).evaluate( ( el ) => Number( getComputedStyle( el ).getPropertyValue( '--vg' ) ) );
+		expect( vg ).toBeGreaterThan( 0.45 );
+		expect( vg ).toBeLessThan( 0.6 );
+		const half = await page.locator( '[data-villa-arch]' ).boundingBox();
+		expect( half.width ).toBeGreaterThan( fly.width + 100 );
+		expect( half.width ).toBeLessThan( 1440 - 100 );
+	} );
+
 	test( 'phone: the words stand above and below the card', async ( { page } ) => {
 		await page.setViewportSize( { width: 390, height: 844 } );
 		await page.goto( '/' );

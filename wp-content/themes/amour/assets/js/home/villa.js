@@ -7,12 +7,16 @@
  * 2. Villa: starts exactly there (it overlaps the end of the rooms block by one screen), pinned for 1100 px:
  *    the background turns from limestone to foam, the words part and fade, the arch opens to the whole screen
  *    (its top flattens), then the line, the button and the facts come up over a flat shade.
+ *    Where it can, the browser runs this part with the scroll (home.css, animation-timeline: --vbg, --vg, --vt);
+ *    the script gives it the card's size once per screen size. Elsewhere the script writes the three numbers.
+ *    (Kostiantyn, 11.12: it came in jerks; the photo also starts loading while the rooms are still on screen,
+ *    so no empty arch shows.)
  *
  * The arch only ever grows: grid card → middle → full screen, so both parts use the same card size.
  * Not pinned on short screens (under 480 px) and with reduced motion: the villa stands open.
  */
 
-import { onScroll, clamp, smooth, reduceMotion, nearScreen } from '@amour/motion';
+import { onScroll, clamp, smooth, reduceMotion, nearScreen, scrollDriven } from '@amour/motion';
 
 const rooms = document.querySelector( '[data-rooms]' );
 const villa = document.querySelector( '[data-home-villa]' );
@@ -37,16 +41,28 @@ if ( rooms && villa ) {
 	const roomWords = words( pin );
 	const villaWords = words( vpin );
 
+	const villaText = vpin.querySelector( '[data-villa-text]' );
+
 	const clearStyles = () => {
-		[ pin, grid, fly, flyImg, card, vpin, arch, archImg, ...Object.values( roomWords ), ...Object.values( villaWords ) ]
+		[ pin, grid, fly, flyImg, card, villa, vpin, villaText, arch, archImg, ...Object.values( roomWords ), ...Object.values( villaWords ) ]
 			.filter( Boolean )
 			.forEach( ( el ) => el.removeAttribute( 'style' ) );
 		vpin.dataset.tone = 'dark'; // the open photo is under the header
-		vpin.style.setProperty( '--vt', '1' );
+		// The villa stands open: its numbers at 1 here, whatever the scroll timeline says.
+		[ '--vbg', '--vg', '--vt' ].forEach( ( name ) => vpin.style.setProperty( name, '1' ) );
+		lastSizes = '';
+		shown = null;
+		tone = null;
+		textOn = null;
 	};
 
 	let pinned = null;
 	let lastPinTop = '';
+	let lastSizes = '';
+	let loading = false;
+	let shown = null;
+	let tone = null;
+	let textOn = null;
 	const nearRooms = nearScreen( rooms );
 	const nearVilla = nearScreen( villa );
 
@@ -60,9 +76,20 @@ if ( rooms && villa ) {
 				clearStyles();
 				return;
 			}
+			[ '--vbg', '--vg', '--vt' ].forEach( ( name ) => vpin.style.removeProperty( name ) );
 		}
 		if ( ! pinned || ( ! nearRooms() && ! nearVilla() ) ) {
 			return;
+		}
+		// The villa photo is lazy: once the rooms are near, load it, so the flying card and the arch are never empty.
+		if ( ! loading ) {
+			loading = true;
+			[ flyImg, archImg ].filter( Boolean ).forEach( ( img ) => {
+				// "auto" sizes (WordPress, for lazy images) take the width on screen, and the flying card has none
+				// yet: the browser would size the photo to nothing. The written sizes go instead.
+				img.sizes = img.sizes.replace( /^auto,\s*/, '' );
+				img.loading = 'eager';
+			} );
 		}
 
 		// Every size is read first, then the styles are written: a read after a write would make the browser
@@ -123,39 +150,42 @@ if ( rooms && villa ) {
 			el.style.transform = `translateX(${ x.toFixed( 0 ) }px)`;
 		} );
 
-		/* 2. Villa */
+		/* 2. Villa. Its look comes from CSS (home.css, "Villa"): the sizes here, once per screen size, ... */
+		const sizes = [ cardW, cardH, wfs, wordShift, capShift, capW ].map( ( v ) => v.toFixed( 1 ) ).join( '|' );
+		if ( sizes !== lastSizes ) {
+			lastSizes = sizes;
+			const set = ( name, value ) => vpin.style.setProperty( name, value );
+			set( '--card-w', px( cardW ) );
+			set( '--card-h', px( cardH ) );
+			set( '--arch-k', ( cardW / 1998 ).toFixed( 4 ) ); // the card's 999 px arch, as the browser fits it
+			set( '--wfs', px( wfs ) );
+			set( '--word-shift', px( wordShift ) );
+			set( '--cap-shift', px( capShift ) );
+			set( '--cap-w', px( capW ) );
+		}
+		// ... and the three numbers, where the browser cannot run them with the scroll.
 		const vk = clamp( -vTop / 1100 );
-		const vbg = smooth( clamp( vk / 0.3 ) );
 		const vg = smooth( clamp( ( vk - 0.12 ) / 0.55 ) );
 		const vt = smooth( clamp( ( vk - 0.72 ) / 0.2 ) );
+		if ( ! scrollDriven ) {
+			villa.style.setProperty( '--vbg', smooth( clamp( vk / 0.3 ) ).toFixed( 4 ) );
+			villa.style.setProperty( '--vg', vg.toFixed( 4 ) );
+			villa.style.setProperty( '--vt', vt.toFixed( 4 ) );
+		}
 
-		vpin.style.visibility = vTop <= 1 ? 'visible' : 'hidden';
-		vpin.style.background = `color-mix(in srgb, var(--c-foam) ${ ( vbg * 100 ).toFixed( 1 ) }%, var(--c-limestone))`;
-		vpin.dataset.tone = vg > 0.6 ? 'dark' : 'light';
-		vpin.style.setProperty( '--vt', vt.toFixed( 3 ) );
-		vpin.querySelector( '[data-villa-text]' ).style.pointerEvents = vt > 0.5 ? 'auto' : 'none';
-
-		arch.style.width = `calc(${ px( cardW ) } + (100% - ${ px( cardW ) }) * ${ vg.toFixed( 4 ) })`;
-		arch.style.height = `calc(${ px( cardH ) } + (100% - ${ px( cardH ) }) * ${ vg.toFixed( 4 ) })`;
-		const top = vg < 0.02 ? '999px 999px' : `${ Math.round( 180 * ( 1 - vg ) ) }px ${ Math.round( 180 * ( 1 - vg ) ) }px`;
-		const bottom = Math.round( 24 * ( 1 - vg ) );
-		arch.style.borderRadius = `${ top } ${ bottom }px ${ bottom }px`;
-		archImg.style.transform = `scale(${ ( 1.12 - 0.08 * vg ).toFixed( 4 ) })`;
-
-		const vwo = ( 1 - smooth( clamp( vg * 1.6 ) ) ).toFixed( 3 );
-		const placeVillaWord = ( el, offset, sign ) => {
-			el.style.top = `calc(50% + ${ px( offset ) })`;
-			el.style.fontSize = px( wfs );
-			el.style.opacity = vwo;
-			el.style.transform = `translate(calc(${ sign * 28 }vw * ${ vg.toFixed( 4 ) }), -50%)`;
-		};
-		placeVillaWord( villaWords.l, -wordShift, -1 );
-		placeVillaWord( villaWords.r, wordShift, 1 );
-		[ [ villaWords.cl, -1 ], [ villaWords.cr, 1 ] ].forEach( ( [ el, sign ] ) => {
-			el.style.top = `calc(50% + ${ px( capShift ) })`;
-			el.style.maxWidth = px( capW );
-			el.style.opacity = vwo;
-			el.style.transform = `translateX(calc(${ sign * 28 }vw * ${ vg.toFixed( 4 ) }))`;
-		} );
+		// Written only when they change: the villa shows once it covers the rooms, the header turns light over the
+		// photo, and the button takes clicks once it is there.
+		if ( shown !== vTop <= 1 ) {
+			shown = vTop <= 1;
+			vpin.style.visibility = shown ? 'visible' : 'hidden';
+		}
+		if ( tone !== vg > 0.6 ) {
+			tone = vg > 0.6;
+			vpin.dataset.tone = tone ? 'dark' : 'light';
+		}
+		if ( textOn !== vt > 0.5 ) {
+			textOn = vt > 0.5;
+			villaText.style.pointerEvents = textOn ? 'auto' : 'none';
+		}
 	} );
 }

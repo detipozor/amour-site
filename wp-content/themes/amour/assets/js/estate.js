@@ -7,7 +7,9 @@
  * 2. The court, pinned for 1000 px (ck): the serve in the low sun turns into the lit court at night from 30% to
  *    70% of the way (night, eased); the day line fades back, the night line comes up; the dot runs Day → Night.
  * 3. The pool, pinned for 3 × 460 px: one point and one photo per step; the photo comes up from the bottom.
- *    Not pinned: pointing at or focusing a point shows its photo.
+ *    Not pinned: pointing at or focusing a point shows its photo. The photos are lazy and hidden until their
+ *    step, so a browser would not load them before: they load once the pool is near, and a photo still on its
+ *    way comes up when it is there (Kostiantyn, 11.12: the pool "worked every other time").
  * 4. From above: pointing at a name previews the place, a click keeps it open, a click on the photo closes it;
  *    a phone opens the first place from the start. The photo drifts 3.5% against the scroll.
  * 5. Headings and texts come up softly once in view.
@@ -75,6 +77,14 @@ if ( page ) {
 
 	/* 3. The pool: which point is up */
 	let step = -1;
+	const reveal = ( img, i ) => {
+		const on = i <= step;
+		if ( on && ! img.complete ) {
+			img.addEventListener( 'load', () => img.classList.toggle( 'is-shown', i <= step ), { once: true } );
+			return;
+		}
+		img.classList.toggle( 'is-shown', on );
+	};
 	const setStep = ( k ) => {
 		if ( k === step ) {
 			return;
@@ -82,11 +92,24 @@ if ( page ) {
 		step = k;
 		poolPin.dataset.step = String( k );
 		points.forEach( ( p, i ) => p.classList.toggle( 'is-on', i === k ) );
-		pictures.forEach( ( p, i ) => p.classList.toggle( 'is-shown', i <= k ) );
+		pictures.forEach( reveal );
 		count.textContent = `0${ k + 1 }`;
 	};
 	if ( poolPin ) {
 		setStep( 0 );
+		// Within a screen and a half of the pool, its photos start loading.
+		const soon = new IntersectionObserver(
+			( [ entry ] ) => {
+				if ( entry.isIntersecting ) {
+					pictures.forEach( ( img ) => {
+						img.loading = 'eager';
+					} );
+					soon.disconnect();
+				}
+			},
+			{ rootMargin: '150% 0px' }
+		);
+		soon.observe( poolPin );
 		points.forEach( ( p, i ) => {
 			[ 'mouseenter', 'focusin' ].forEach( ( type ) =>
 				p.addEventListener( type, () => {
