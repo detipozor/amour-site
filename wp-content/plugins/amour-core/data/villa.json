@@ -1,6 +1,7 @@
 {
  "kicker": "Villa · Almyrida",
  "meta": "5 bedrooms · up to 11 guests · private pool · 256 m²",
+ "price_from": 477,
  "cue": "Scroll to see the house",
  "details_title": "The house",
  "desc_label": "The villa",
@@ -157,23 +158,6 @@
    "blob": "dd7407346b382c32c287b9d7aec8c6bb"
   }
  ],
- "floors_label": "Floor by floor",
- "floors_title": "How the house works",
- "floors": [
-  {
-   "name": "Ground floor",
-   "text": "Open-plan living room, kitchen and dining room opening onto the terrace; bedroom 1 with its own bathroom, a guest WC and a storage room."
-  },
-  {
-   "name": "Upper floor",
-   "text": "Bedrooms 2 to 5, each with its own bathroom; three open onto a balcony with views of the sea and the mountains."
-  },
-  {
-   "name": "Outside",
-   "text": "Private pool with sunbeds, a barbecue area, a wooden pergola, an outdoor oven, a lawn and parking. A stone wall runs round the whole plot."
-  }
- ],
- "floors_caption": "[Schematic. The floor plan from the architect comes here.]",
  "events_label": "Weddings and gatherings",
  "events_title": "Long tables,\nlong evenings",
  "events_text": "Small weddings, birthdays and family reunions: up to [..] guests at one table above the bay.",

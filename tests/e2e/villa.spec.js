@@ -25,27 +25,16 @@ test.describe( 'villa page (HANDOFF, section 6 "Вилла"; boards Villa-v2, Vi
 		const all = page.locator( '#am-room-all' );
 		await expect( all.locator( '.am-room__fact', { hasText: 'Minimum stay' } ) ).toBeVisible();
 		await expect( all.locator( '.am-room__fact', { hasText: 'Check-in' } ).locator( 'dd' ) ).toHaveText( 'From 14:00' ); // the villa's own field
-		await expect( page.locator( '.am-dock__price' ) ).toHaveText( 'From €[price] a night for the whole villa' );
+		await expect( page.locator( '.am-dock__price' ) ).toHaveText( 'From €477 a night for the whole villa' );
 	} );
 
-	test( 'Five bedrooms, and the house floor by floor: the drawing lights up the floor in focus', async ( { page } ) => {
+	test( 'Five bedrooms, then straight to the gatherings: no "How the house works" (Kostiantyn, 11.12)', async ( { page } ) => {
 		await page.goto( VILLA );
 		await expect( page.getByRole( 'heading', { level: 2, name: 'Five bedrooms' } ) ).toBeVisible();
 		await expect( page.locator( '.am-villa-bed h3' ) ).toHaveText( [ 'Bedroom 1', 'Bedroom 2', 'Bedroom 3', 'Bedroom 4', 'Bedroom 5' ] );
-
-		const floors = page.locator( '[data-villa-floors]' );
-		await expect( floors.getByRole( 'img', { name: /Drawing of the villa/ } ) ).toBeAttached();
-		const buttons = floors.getByRole( 'button' );
-		await expect( buttons ).toHaveCount( 3 );
-		await expect( buttons.first() ).toHaveAttribute( 'aria-pressed', 'true' );
-		await expect( floors ).toHaveAttribute( 'data-on', '0' );
-		await buttons.nth( 1 ).hover();
-		await expect( floors ).toHaveAttribute( 'data-on', '1' );
-		await expect( buttons.nth( 1 ) ).toHaveAttribute( 'aria-pressed', 'true' );
-		await expect( buttons.first() ).toHaveAttribute( 'aria-pressed', 'false' );
-		await buttons.nth( 2 ).focus();
-		await expect( floors ).toHaveAttribute( 'data-on', '2' );
-		await expect.poll( () => floors.locator( '.am-house__garden' ).evaluate( ( el ) => getComputedStyle( el ).opacity ) ).toBe( '1' ); // after its fade
+		await expect( page.getByRole( 'heading', { name: 'How the house works' } ) ).toHaveCount( 0 );
+		await expect( page.locator( '[data-villa-floors]' ) ).toHaveCount( 0 );
+		expect( await page.locator( '[data-villa-beds]' ).evaluate( ( el ) => el.nextElementSibling?.id ) ).toBe( 'gatherings' );
 	} );
 
 	test( 'Weddings and gatherings at #gatherings: the heading comes up in view, Plan a gathering, WhatsApp', async ( { page } ) => {
@@ -92,9 +81,9 @@ test.describe( 'villa page (HANDOFF, section 6 "Вилла"; boards Villa-v2, Vi
 		expect( fig.y ).toBeGreaterThan( text.y + text.height - 1 );
 	} );
 
-	test( 'axe: the bedrooms, the floors, the gatherings', async ( { page } ) => {
+	test( 'axe: the bedrooms, the gatherings', async ( { page } ) => {
 		await page.goto( VILLA );
-		await page.locator( '[data-villa-floors]' ).scrollIntoViewIfNeeded();
+		await page.locator( '[data-villa-beds]' ).scrollIntoViewIfNeeded();
 		await page.waitForTimeout( 900 );
 		expect( await axe( page ) ).toEqual( [] );
 		await page.locator( '#gatherings' ).scrollIntoViewIfNeeded();
@@ -102,13 +91,11 @@ test.describe( 'villa page (HANDOFF, section 6 "Вилла"; boards Villa-v2, Vi
 		expect( await axe( page ) ).toEqual( [] );
 	} );
 
-	test( 'reduced motion: the bedrooms and the gatherings simply stand, the floors still light up', async ( { page } ) => {
+	test( 'reduced motion: the bedrooms and the gatherings simply stand', async ( { page } ) => {
 		await page.emulateMedia( { reducedMotion: 'reduce' } );
 		await page.goto( VILLA );
 		await expect( page.locator( '#gatherings' ) ).not.toHaveClass( /is-ready/ );
 		await expect( page.locator( '[data-villa-beds]' ) ).not.toHaveClass( /is-ready/ );
 		expect( await page.locator( '.am-villa-events__arch' ).evaluate( ( el ) => getComputedStyle( el ).clipPath ) ).toBe( 'none' );
-		await page.locator( '[data-villa-floors]' ).getByRole( 'button' ).nth( 1 ).click();
-		await expect( page.locator( '[data-villa-floors]' ) ).toHaveAttribute( 'data-on', '1' );
 	} );
 } );

@@ -29,7 +29,8 @@ test.describe( 'German pages', () => {
 		const menu = page.getByRole( 'dialog' );
 		await expect( menu.getByRole( 'link', { name: 'Zimmer', exact: true } ) ).toHaveAttribute( 'href', /\/de\/zimmer\/$/ );
 		await expect( menu.getByRole( 'link', { name: 'Villa Eudora', exact: true } ) ).toHaveAttribute( 'href', /\/de\/ferienvilla-eudora\/$/ );
-		await expect( menu.getByText( 'Neun Zimmer, jedes mit eigener Küche und Terrasse.' ) ).toBeAttached();
+		// On the home page "Ein Tag im Amour" is the current item (it leads here since 11.12): its line is shown.
+		await expect( menu.locator( '.am-menu__line' ) ).toHaveText( 'Der Frühstückskorb, der Tennisplatz bei Sonnenuntergang, Abende auf den Terrassen.' );
 		await page.keyboard.press( 'Escape' );
 		const footer = page.locator( 'footer' );
 		// The footer columns are named after the German menus (decision 25.11).

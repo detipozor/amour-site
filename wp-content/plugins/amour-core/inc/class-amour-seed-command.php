@@ -128,7 +128,8 @@ class Amour_Seed_Command {
 			array(
 				array( 'Rooms', 'rooms', 'd727d557c1b81f70ef2da9c77753cec0', 'Nine rooms, each with its own kitchen and terrace.' ),
 				array( 'Villa Eudora', 'villa-eudora', '5a3bd934ace28fc571185ce354dcf308', 'Five bedrooms and its own pool, four minutes from the hotel.' ),
-				array( 'A day at Amour', '#a-day-at-amour', 'deb2647ed7b0e40eb233a905c0be42ac', 'The breakfast basket, the court at sunset, evenings on the terraces.' ),
+				// The home page from its first screen, not its fifth block (Kostiantyn, 11.12).
+				array( 'A day at Amour', 'home', 'deb2647ed7b0e40eb233a905c0be42ac', 'The breakfast basket, the court at sunset, evenings on the terraces.' ),
 				array( 'Court and pool', 'court-and-pool', '94833f4f7f37f38c5ee6ed7578db4a52', 'Stone terraces, a pool and our own court among olive groves.' ),
 				array( 'Crete guide', 'crete-guide', '6388b6418cdb641f6bd8e7b2792479ef', 'Beaches, villages and gorges, with drive times from the hotel.' ),
 				array( 'About us', 'about-us', '16e92c844577adb7ca466250469281b0', 'Who looks after you in Almyrida.' ),
@@ -861,7 +862,7 @@ class Amour_Seed_Command {
 			'field_amour_home_day_frames'       => $this->day_frames(),
 			'field_amour_home_rooms_title'      => "Stay like\nyou live here",
 			'field_amour_home_villa_words'      => "Room for\neveryone",
-			'field_amour_home_villa_captions'   => "The villa next door\n4 minutes from the hotel",
+			'field_amour_home_villa_captions'   => "The villa next door\n≈250 m from the sea",
 			'field_amour_home_villa_title'      => "Five bedrooms,\none long table",
 			'field_amour_home_villa_meta'       => 'Up to 11 guests · own pool · 256 m²',
 			'field_amour_home_villa_button'     => 'Discover the villa',
@@ -1217,6 +1218,8 @@ class Amour_Seed_Command {
 			'field_amour_room_details_title'   => $v['details_title'],
 			'field_amour_room_desc_label'      => $v['desc_label'],
 			'field_amour_room_description'     => $v['description'],
+			// From €477 a night for the whole house (Kostiantyn, 11.12): a rough figure until the engine gives prices.
+			'field_amour_price_from'           => $v['price_from'],
 			'field_amour_room_gallery'         => $rows(
 				$v['photos'],
 				array(
@@ -1242,16 +1245,6 @@ class Amour_Seed_Command {
 					'field_amour_villa_bedroom_photo' => $blob,
 				)
 			),
-			'field_amour_villa_floors_label'   => $v['floors_label'],
-			'field_amour_villa_floors_title'   => $v['floors_title'],
-			'field_amour_villa_floors'         => $rows(
-				$v['floors'],
-				array(
-					'field_amour_villa_floor_name' => 'name',
-					'field_amour_villa_floor_text' => 'text',
-				)
-			),
-			'field_amour_villa_floors_caption' => $v['floors_caption'],
 			'field_amour_villa_events_label'   => $v['events_label'],
 			'field_amour_villa_events_title'   => $v['events_title'],
 			'field_amour_villa_events_text'    => $v['events_text'],

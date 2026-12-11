@@ -15,7 +15,8 @@
 	contain-intrinsic-size: auto 760px;
 }
 
-/* ---------- The field: olive pictograms with a slow diagonal wave ---------- */
+/* ---------- The field: olive pictograms with a slow diagonal wave ----------
+   The rows spread over the whole footer, down under the big word, as on the boards (Kostiantyn, 11.12). */
 
 .am-footer__field {
 	position: absolute;
@@ -23,7 +24,6 @@
 	display: grid;
 	grid-template-columns: repeat(var(--olive-cols, 16), minmax(0, 1fr));
 	gap: 40px 30px;
-	align-content: start;
 	padding: 40px;
 	pointer-events: none;
 }
