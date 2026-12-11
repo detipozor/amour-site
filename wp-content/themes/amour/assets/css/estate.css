@@ -212,6 +212,15 @@ a.am-es-hero__wa:hover {
 	transform: scale(calc(1.08 - 0.06 * var(--ck)));
 }
 
+/* The mark of a picture made with AI (base.css) fades with its photo, day to night */
+.am-es-court__img--day + .am-ai-mark {
+	opacity: calc(1 - var(--night));
+}
+
+.am-es-court__img--night + .am-ai-mark {
+	opacity: var(--night);
+}
+
 .am-es-court__shade {
 	position: absolute;
 	inset: 0;
@@ -423,6 +432,20 @@ a.am-es-hero__wa:hover {
 
 .am-es-pool__img.is-shown {
 	clip-path: inset(0 0 0 0);
+}
+
+/* The mark of a picture made with AI (base.css) shows only while its photo is the one on top */
+.am-es-pool__photo .am-ai-mark {
+	opacity: 0;
+	transition: opacity 0.4s ease;
+}
+
+.am-es-pool__img.is-shown + .am-ai-mark {
+	opacity: 1;
+}
+
+.am-es-pool__photo .am-ai-mark:has(~ .am-es-pool__img.is-shown) {
+	opacity: 0;
 }
 
 /* The first photo is the aerial: closer in on the pool */

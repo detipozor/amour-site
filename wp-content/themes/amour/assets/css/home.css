@@ -628,6 +628,22 @@
 	opacity: 1;
 }
 
+/* The mark of a picture made with AI (base.css) follows the photo in view: the second one shows on hover */
+.am-unit__pic .am-ai-mark {
+	transition: opacity 0.6s ease;
+}
+
+.am-unit__alt + .am-ai-mark,
+.am-unit:hover .am-unit__img + .am-ai-mark,
+.am-unit:focus-visible .am-unit__img + .am-ai-mark {
+	opacity: 0;
+}
+
+.am-unit:hover .am-unit__alt + .am-ai-mark,
+.am-unit:focus-visible .am-unit__alt + .am-ai-mark {
+	opacity: 1;
+}
+
 .am-unit__row {
 	display: flex;
 	flex-wrap: wrap;
@@ -1296,6 +1312,16 @@
 }
 
 .am-map__card-pics img.is-on {
+	opacity: 1;
+}
+
+/* The mark of a picture made with AI (base.css) comes and goes with its picture */
+.am-map__card-pics .am-ai-mark {
+	opacity: 0;
+	transition: opacity 0.6s ease;
+}
+
+.am-map__card-pics img.is-on + .am-ai-mark {
 	opacity: 1;
 }
 

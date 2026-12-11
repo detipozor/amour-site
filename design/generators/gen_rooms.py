@@ -24,7 +24,7 @@ CARDS = {
   'standard': {'name': 'Standard', 'href': 'Room-standard.dc.html', 'src': B('2b59c90b2750bdb3ac2476355da8d974'), 'alt': 'Standard Queen Room with fresh linen', 'c1': 'about 20 m²', 'c2': '2 guests'},
   'deluxe': {'name': 'Deluxe', 'href': 'Room-deluxe.dc.html', 'src': B('fd095be6630808380801bf1a11f4b2b1'), 'alt': 'Deluxe Queen Room with a sitting corner and a queen bed', 'c1': '32 m²', 'c2': 'pool view'},
   'superior': {'name': 'Superior', 'href': 'Room-superior.dc.html', 'src': B('0b0dc5985e0129c7969b7aad231dd75f'), 'alt': 'Guests on a Superior Room terrace looking over the bay', 'c1': 'sea view', 'c2': '2 guests'},
-  'villa': {'name': 'Villa Eudora', 'href': 'Villa-v2.dc.html', 'src': B('2aac80822b69d3836096e30d8c7de6da'), 'alt': 'The villa pool at dusk', 'c1': '5 bedrooms', 'c2': 'own pool'}}
+  'villa': {'name': 'Villa Eudora', 'href': 'Villa-v2.dc.html', 'src': B('2aac80822b69d3836096e30d8c7de6da'), 'alt': 'A guest resting at the edge of the villa pool at dusk, the lit stone house behind', 'c1': '5 bedrooms', 'c2': 'own pool'}}
 STAY = [
   {'icon': 'calendar', 'k': 'Check-in', 'v': 'From 14:00'},
   {'icon': 'calendar', 'k': 'Check-out', 'v': 'By 11:00'},
@@ -69,7 +69,7 @@ ROOMS = {
            {'src': B('0b0dc5985e0129c7969b7aad231dd75f'), 'ar': '3 / 4', 'cap': 'Golden hour on the terrace', 'alt': 'Two guests with wine on the terrace above the bay'},
            {'src': B('6f164c147ab703fd3ec7aa63bd120a57'), 'ar': '3 / 2', 'cap': 'Coffee with a view of the bay', 'alt': 'Two guests having coffee on the terrace with the bay behind them'},
            {'src': B('32e28806b605d17f5d198c1110f270d3'), 'ar': '3 / 4', 'cap': 'Bedroom', 'alt': 'A guest on the queen bed in a bright room'},
-           {'src': B('16175242e07136a77226dd8cb574b487'), 'ar': '3 / 4', 'cap': 'Evening on the terrace', 'alt': 'Two guests looking out over the olive groves from the terrace'}],
+           {'src': B('16175242e07136a77226dd8cb574b487'), 'ar': '3 / 4', 'cap': 'Midday on the terrace', 'alt': 'Two guests on a room terrace looking over the olive groves to the bay, seen from inside'}],
    feats=[F('area', 'Room size', '[m²]'), F('guests', 'Guests', '2 · recommended 12+'), F('bed', 'Bed', 'Queen, [160 × 200 cm]'),
           F('bath', 'Bathroom', '[Shower]'), F('kitchen', 'Kitchen', 'Kitchen: [hob, fridge, kettle]'), F('terrace', 'Outside', 'Private terrace with a table for two'),
           F('sea-view', 'View', 'Sea view over the bay'), F('air-conditioning', 'Air conditioning', '[Yes]'), F('wifi', 'Wi-Fi', '[Free]'),

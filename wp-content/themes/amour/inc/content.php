@@ -815,3 +815,37 @@ function amour_faq() {
 function amour_is_legal() {
 	return amour_is_page( 'privacy-policy' ) || amour_is_page( 'cookies' ) || amour_is_page( 'booking-terms' );
 }
+
+/**
+ * A picture made with AI carries its mark in the corner, seen at first view (decision 11.12; EU AI Act, article 50).
+ * The box "Made with AI" of the media library decides, see amour-core/inc/ai-photos.php. The mark follows the
+ * picture into whatever frame holds it; screen readers hear it at the end of the picture's description.
+ *
+ * @param string $html Image markup.
+ * @param int    $id   Attachment id.
+ * @return string
+ */
+function amour_ai_mark( $html, $id ) {
+	if ( '' === $html || is_admin() || ! function_exists( 'amour_is_ai_photo' ) || ! amour_is_ai_photo( (int) $id ) ) {
+		return $html;
+	}
+	// The words come from CSS (data-label): the mark is a note on the photo, not part of the name of a link around it.
+	return $html . '<span class="am-ai-mark" data-label="' . esc_attr__( 'AI-modified photo', 'amour' ) . '" aria-hidden="true"></span>';
+}
+add_filter( 'wp_get_attachment_image', 'amour_ai_mark', 10, 2 );
+
+/**
+ * The description of a picture made with AI says so too, after its translation (priority 20).
+ *
+ * @param array<string, string> $attr       Image attributes.
+ * @param WP_Post               $attachment Attachment.
+ * @return array<string, string>
+ */
+function amour_ai_alt( $attr, $attachment ) {
+	if ( ! empty( $attr['alt'] ) && ! is_admin() && function_exists( 'amour_is_ai_photo' ) && amour_is_ai_photo( (int) $attachment->ID ) ) {
+		/* translators: 1: description of the picture, 2: "AI-modified photo". */
+		$attr['alt'] = sprintf( __( '%1$s (%2$s)', 'amour' ), $attr['alt'], __( 'AI-modified photo', 'amour' ) );
+	}
+	return $attr;
+}
+add_filter( 'wp_get_attachment_image_attributes', 'amour_ai_alt', 20, 2 );
