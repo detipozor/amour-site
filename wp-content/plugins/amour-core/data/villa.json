@@ -134,27 +134,27 @@
   {
    "name": "Bedroom 1",
    "text": "[King bed] · Own bathroom · Door to the terrace",
-   "blob": "2b59c90b2750bdb3ac2476355da8d974"
+   "blob": "1e8e5785d0c9465cac5fd1b469838677"
   },
   {
    "name": "Bedroom 2",
    "text": "[King bed] · Own bathroom · [Sea-view balcony]",
-   "blob": "80e77fe1010b549279e89e9a35d5b698"
+   "blob": "7c949087dcaf2b246c0a83008e1d0d45"
   },
   {
    "name": "Bedroom 3",
    "text": "[Double bed] · Own bathroom · [Sea-view balcony]",
-   "blob": "1c8b6c14e093b7b1da7fc5f2887bcb7c"
+   "blob": "4015b5a0c4a33d9e6b859f08f415397e"
   },
   {
    "name": "Bedroom 4",
    "text": "[Two singles] · Own bathroom · [Sea-view balcony]",
-   "blob": "fd095be6630808380801bf1a11f4b2b1"
+   "blob": "b5c3f6565b2f2a9e533fc8ddd6df3987"
   },
   {
    "name": "Bedroom 5",
    "text": "[Two singles] · Own bathroom",
-   "blob": "32e28806b605d17f5d198c1110f270d3"
+   "blob": "dd7407346b382c32c287b9d7aec8c6bb"
   }
  ],
  "floors_label": "Floor by floor",

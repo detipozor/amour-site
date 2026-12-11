@@ -1186,7 +1186,7 @@ class Amour_Seed_Command {
 	 * The villa page (data/villa.json, from design/generators/gen_villa.py and the boards Villa-v2, Villa-v2-b):
 	 * the room fields (first screen, photos, the house, details with the villa's own stay rules) and the villa's
 	 * own (bedrooms, floor by floor, weddings and gatherings, the map card). Only when the page is empty.
-	 * The bedroom photos are the board's stand-ins from the hotel rooms, until the villa bedrooms are shot.
+	 * The bedroom photos are the villa's own, from its listing on pafos-ike.gr (11.12), until the villa bedrooms are shot.
 	 *
 	 * @param int $id Villa page id.
 	 */

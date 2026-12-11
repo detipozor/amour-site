@@ -18,7 +18,7 @@ FOOT = {
   'legal': ['Villa Eudora · [Owner company] · [Address]', 'Villa licence [MHTE or AMA number]'],
   'legalLinks': [{'label': 'Privacy', 'href': 'Legal.dc.html#privacy'}, {'label': 'Cookies', 'href': 'Legal.dc.html#cookies'}, {'label': 'Terms', 'href': 'Legal.dc.html#terms'}]}
 def F(icon, k, v): return {'icon': icon, 'k': k, 'v': v}
-BR = [('2b59c90b2750bdb3ac2476355da8d974', 'A queen bed with fresh linen'), ('80e77fe1010b549279e89e9a35d5b698', 'A bright bedroom with a sitting corner'), ('1c8b6c14e093b7b1da7fc5f2887bcb7c', 'A bedroom with a door to the terrace'), ('fd095be6630808380801bf1a11f4b2b1', 'A bedroom with a sofa by the window'), ('32e28806b605d17f5d198c1110f270d3', 'A guest on the bed in a bright room')]
+BR = [('1e8e5785d0c9465cac5fd1b469838677', 'A villa bedroom with a glass door open to the terrace'), ('7c949087dcaf2b246c0a83008e1d0d45', 'A villa bedroom with tall windows, a chandelier and a door to the balcony'), ('4015b5a0c4a33d9e6b859f08f415397e', 'A villa bedroom with a white bed and a door to the balcony with a hanging chair'), ('b5c3f6565b2f2a9e533fc8ddd6df3987', 'A villa bedroom with a rose headboard and a door to the balcony over the hills'), ('dd7407346b382c32c287b9d7aec8c6bb', 'A villa bedroom with fitted wardrobes and a row of windows')]
 D = {
   'deep': 'var(--deep)', 'deepRgb': [31, 58, 71], 'bgRgb': [242, 234, 219], 'blank': B('136a761c27b957778f5fa1fdbbe7982f'),
   'title': 'Eudora', 'kicker': 'Villa · Almyrida', 'meta': '5 bedrooms · up to [11] guests · private pool · 256 m²', 'cue': 'Scroll to see the house',
@@ -47,7 +47,7 @@ D = {
     {'name': 'Standard', 'href': 'Room-standard.dc.html', 'src': B('2b59c90b2750bdb3ac2476355da8d974'), 'alt': 'Standard Queen Room with fresh linen', 'c1': 'about 20 m²', 'c2': '2 guests'},
     {'name': 'Deluxe', 'href': 'Room-deluxe.dc.html', 'src': B('fd095be6630808380801bf1a11f4b2b1'), 'alt': 'Deluxe Queen Room with a sitting corner', 'c1': '32 m²', 'c2': 'pool view'},
     {'name': 'Superior', 'href': 'Room-superior.dc.html', 'src': B('0b0dc5985e0129c7969b7aad231dd75f'), 'alt': 'Superior Queen Room terrace over the bay', 'c1': 'sea view', 'c2': '2 guests'}],
-  # stand-in photos from the hotel rooms until the villa bedrooms are shot
+  # the villa's own bedroom photos from its listing on pafos-ike.gr (11.12), until the villa bedrooms are shot
   'bedrooms': [{'n': 'Bedroom ' + str(i + 1), 't': t, 'd': '%.2fs' % (i * 0.08), 'src': '/_blob/' + BR[i][0], 'alt': BR[i][1]} for i, t in enumerate(
       ['[King bed] · [own bathroom] · [sea view]', '[King bed] · [own bathroom]', '[Double bed] · [balcony]', '[Two singles]', '[Two singles] · [garden side]'])],
   'floors': [{'k': 'Ground floor', 'v': '[Living room], kitchen and dining room opening onto the terrace; [bedroom 1 with its own bathroom].'},
