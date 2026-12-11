@@ -4,10 +4,10 @@
  * The map. In the page it shows the whole island in a frame; a click or tap (or "Open the map") opens it on the
  * whole screen. There it zooms with the wheel or two fingers around the point under them (up to 3×, a phone 6×),
  * moves with a drag (the map always covers the frame: no edge of sea in sight), and goes back to the whole island
- * on a double click. A place flies the map to it — through clouds from the whole island, with a small lift from
- * close up — and opens its card. Pointing at or focusing a place draws the road there.
+ * on a double click. A place flies the map to it — a smooth flight from the whole island, a small lift from close
+ * up; no clouds (Kostiantyn, 11.12) — and opens its card. Pointing at or focusing a place draws the road there.
  * The keyboard: Tab goes through the places, Enter opens one; in the open map + and − zoom, the arrows move it,
- * Esc closes it. With reduced motion the moves are instant and there are no clouds.
+ * Esc closes it. With reduced motion the moves are instant.
  *
  * Days out: once in view the roads draw themselves, then the cards turn to the photo and the drive time.
  */
@@ -21,7 +21,6 @@ if ( map ) {
 	const plane = map.querySelector( '[data-gd-plane]' );
 	const pins = [ ...map.querySelectorAll( '.am-gd-pin' ) ];
 	const roads = [ ...map.querySelectorAll( '.am-gd-road-on' ) ];
-	const clouds = map.querySelector( '[data-gd-clouds]' );
 	const card = map.querySelector( '[data-gd-card]' );
 	const cardPics = [ ...card.querySelectorAll( 'img' ) ];
 	const field = ( name ) => card.querySelector( `[data-gd-card-${ name }]` );
@@ -32,7 +31,7 @@ if ( map ) {
 	const phone = () => window.innerWidth < 760;
 	const zMax = () => ( phone() ? 6 : 3 );
 
-	const s = { full: false, touched: false, z: 1, tx: 0, ty: 0, pin: Number( pins[ 0 ]?.dataset.i ?? 0 ), card: false, anim: 'base', fly: 0 };
+	const s = { full: false, touched: false, z: 1, tx: 0, ty: 0, pin: Number( pins[ 0 ]?.dataset.i ?? 0 ), card: false, anim: 'base' };
 	let drag = null;
 	let pinch = null;
 	const fingers = new Map();
@@ -80,14 +79,7 @@ if ( map ) {
 		render();
 	};
 	const later = ( ms, fn ) => timers.push( window.setTimeout( fn, ms ) );
-	const flyTo = ( patch ) => {
-		s.fly += 1;
-		if ( ! reduceMotion() ) {
-			clouds.classList.toggle( 'is-a', s.fly % 2 === 1 );
-			clouds.classList.toggle( 'is-b', s.fly % 2 === 0 );
-		}
-		set( { anim: 'fly', ...patch } );
-	};
+	const flyTo = ( patch ) => set( { anim: 'fly', ...patch } );
 
 	/* Open and close the whole-screen map */
 	const open = () => {
@@ -116,7 +108,7 @@ if ( map ) {
 	openBtn.addEventListener( 'click', open );
 	closeBtn.addEventListener( 'click', close );
 
-	/* A place: from the whole island fly through clouds; from close up glide over with a small lift */
+	/* A place: from the whole island fly to it; from close up glide over with a small lift */
 	const select = ( i ) => {
 		const pin = byIndex( i );
 		if ( ! pin ) {

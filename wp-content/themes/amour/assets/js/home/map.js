@@ -1,14 +1,17 @@
 /**
  * The map on the home page (board Main-v2-b, renderVals: "Home map", gi, gPins, gc, gTabs).
  * Pinned for 2300 px (gp from 0 to 1):
- *   gp < 0.14  the opening: photos of places, then they part and the camera drops through the clouds;
+ *   20–440 px  the opening (--mi from 0 to 1): the photos of places fold into the island, the paper over the map
+ *              thins away and the camera draws back onto the whole island (Kostiantyn, 11.12: smoother and longer
+ *              than the board's 250 px, no clouds). Where it can, the browser runs it with the scroll (home.css,
+ *              animation-timeline); elsewhere this script writes --mi.
  *   gp < 0.30  view 0, the whole island;  < 0.52  view 1, the hotel;  < 0.72  view 2, the villa;  else  view 3, day trips.
- * The camera moves between views with a CSS transition; between the island and a place it flies through clouds.
+ * The camera glides between views with a CSS transition.
  * Day trips: pointing at, focusing or tapping a place draws the road there and tells about it in the card.
  * Phone: closer views and short labels; tablets: short labels, the places fitted beside the card. Not pinned with reduced motion or on short screens: the tabs switch views.
  */
 
-import { onScroll, clamp, smooth, reduceMotion, screenSize, nearScreen } from '@amour/motion';
+import { onScroll, clamp, smooth, reduceMotion, screenSize, nearScreen, scrollDriven } from '@amour/motion';
 
 const map = document.querySelector( '[data-map]' );
 
@@ -18,9 +21,6 @@ if ( map ) {
 	const canvas = map.querySelector( '[data-map-canvas]' );
 	const intro = map.querySelector( '[data-map-intro]' );
 	const figs = [ ...intro.querySelectorAll( '[data-fig]' ) ];
-	const introClouds = [ ...intro.querySelectorAll( '.am-clouds > span' ) ];
-	const introText = intro.querySelector( '.am-map__intro-text' );
-	const flight = map.querySelector( '[data-map-clouds]' );
 	const card = map.querySelector( '[data-map-card]' );
 	const cardBody = card.querySelector( '[data-card-body]' );
 	const cardField = ( name ) => card.querySelector( `[data-card="${ name }"]` );
@@ -30,23 +30,30 @@ if ( map ) {
 	const villa = pins.find( ( pin ) => pin.dataset.kind === 'villa' );
 	const roads = [ ...map.querySelectorAll( '.am-road-on' ) ];
 
-	// Camera views: focus point (% of the map) and zoom; a phone looks closer and a little higher.
-	const VIEWS = [ { fx: 44, fy: 52, z: 1.18 }, { fx: 25.73, fy: 33.62, z: 7 }, { fx: 26.0, fy: 32.95, z: 7 }, { fx: 35, fy: 36, z: 2.1 } ];
-	const VIEWS_PHONE = [ { fx: 33, fy: 38, z: 2.1 }, { fx: 25.8, fy: 33.4, z: 16 }, { fx: 25.95, fy: 33.1, z: 16 }, { fx: 29, fy: 36, z: 3.3 } ];
-	// Opening photos: left, top, width, shape, and where they fly (x in 60vw, y in 50vh).
+	// Camera views: focus point (% of the map) and zoom. The hotel and the villa views look at their own pins,
+	// wherever the admin puts them (the places are where Google Maps has them: bin/map-places.py); a phone looks
+	// closer and a little off the pin, so the label and the card both fit.
+	const spot = ( pin, or ) => ( pin ? { x: parseFloat( pin.style.left ), y: parseFloat( pin.style.top ) } : or );
+	const hotelAt = spot( pins.find( ( pin ) => pin.dataset.kind === 'hotel' ), { x: 26.35, y: 33.51 } );
+	const villaAt = spot( villa, hotelAt );
+	const VIEWS = [ { fx: 44, fy: 52, z: 1.18 }, { fx: hotelAt.x, fy: hotelAt.y, z: 7 }, { fx: villaAt.x, fy: villaAt.y, z: 7 }, { fx: 35, fy: 36, z: 2.1 } ];
+	const VIEWS_PHONE = [ { fx: 33, fy: 38, z: 2.1 }, { fx: hotelAt.x + 0.07, fy: hotelAt.y - 0.22, z: 16 }, { fx: villaAt.x - 0.05, fy: villaAt.y + 0.15, z: 16 }, { fx: 29, fy: 36, z: 3.3 } ];
+	// The opening runs between these two points of the pinned scroll, in px.
+	const INTRO = [ 20, 440 ];
+	// Opening photos: left, top, width, shape (board Main-v2-b).
 	const FIGS = [
-		[ '16%', '32%', 'min(19vw, 280px)', '4 / 5', -1, -0.7 ],
-		[ '85%', '27%', 'min(15vw, 220px)', '3 / 4', 1, -0.8 ],
-		[ '84%', '77%', 'min(16vw, 240px)', '4 / 5', 1, 0.8 ],
-		[ '18%', '78%', 'min(18vw, 260px)', '4 / 3', -1, 0.9 ],
-		[ '62%', '89%', 'min(11vw, 160px)', '1 / 1', 0, 1.2 ],
-		[ '38%', '13%', 'min(10vw, 150px)', '1 / 1', 0, -1.2 ],
+		[ '16%', '32%', 'min(19vw, 280px)', '4 / 5' ],
+		[ '85%', '27%', 'min(15vw, 220px)', '3 / 4' ],
+		[ '84%', '77%', 'min(16vw, 240px)', '4 / 5' ],
+		[ '18%', '78%', 'min(18vw, 260px)', '4 / 3' ],
+		[ '62%', '89%', 'min(11vw, 160px)', '1 / 1' ],
+		[ '38%', '13%', 'min(10vw, 150px)', '1 / 1' ],
 	];
 	const FIGS_PHONE = [
-		[ '27%', '22%', '42vw', '4 / 5', -1, -0.7 ],
-		[ '73%', '24%', '38vw', '3 / 4', 1, -0.8 ],
-		[ '27%', '78%', '40vw', '4 / 5', -1, 0.9 ],
-		[ '73%', '76%', '42vw', '4 / 5', 1, 0.8 ],
+		[ '27%', '22%', '42vw', '4 / 5' ],
+		[ '73%', '24%', '38vw', '3 / 4' ],
+		[ '27%', '78%', '40vw', '4 / 5' ],
+		[ '73%', '76%', '42vw', '4 / 5' ],
 	];
 	const TAB_AT = [ 0, 880, 1380, 1880 ]; // where each view opens, in px of the pinned scroll
 	const RANGE = [ [ 0.3, 0.52 ], [ 0.52, 0.72 ], [ 0.72, 1 ] ];
@@ -112,8 +119,6 @@ if ( map ) {
 	let step = 0;
 	let trip = -1;
 	let gp = 0;
-	let lastFlight = null;
-	let flights = 0;
 	let cardKey = null;
 
 	const setCard = () => {
@@ -177,45 +182,31 @@ if ( map ) {
 	};
 
 	let placedTable = null;
-	const setIntro = ( ix, isIntro ) => {
+	/*
+	 * The opening. The photos are placed once per layout (phone or not) with the way to the middle of the screen
+	 * (--gx, --gy); CSS moves them, thins the paper and draws the camera back, all from --mi.
+	 */
+	const setIntro = ( mi, isIntro ) => {
 		map.classList.toggle( 'is-intro', isIntro );
-		if ( ! isIntro ) {
-			return;
-		}
-		const k = smooth( clamp( ix / 0.4 ) );
-		const a = 0.96 * ( 1 - smooth( clamp( ( ix - 0.35 ) / 0.5 ) ) );
-		intro.style.background = `color-mix(in srgb, color-mix(in srgb, var(--c-sky) ${ ( k * 100 ).toFixed( 1 ) }%, var(--c-limestone)) ${ ( a * 100 ).toFixed( 1 ) }%, transparent)`;
-		introText.style.opacity = ( 1 - smooth( clamp( ix * 2 ) ) ).toFixed( 3 );
 		const table = phone ? FIGS_PHONE : FIGS;
-		// Place and size change only with the layout (phone or not): written then, not on every frame.
-		const placeNow = table !== placedTable;
-		placedTable = table;
-		figs.forEach( ( fig, i ) => {
-			const q = table[ i ];
-			if ( ! q ) {
-				if ( placeNow ) {
-					fig.style.display = 'none';
+		if ( table !== placedTable ) {
+			placedTable = table;
+			figs.forEach( ( fig, i ) => {
+				const q = table[ i ];
+				fig.style.display = q ? '' : 'none';
+				if ( q ) {
+					fig.style.left = q[ 0 ];
+					fig.style.top = q[ 1 ];
+					fig.style.width = q[ 2 ];
+					fig.firstElementChild.style.aspectRatio = q[ 3 ];
+					fig.style.setProperty( '--gx', ( 50 - parseFloat( q[ 0 ] ) ).toFixed( 1 ) );
+					fig.style.setProperty( '--gy', ( 50 - parseFloat( q[ 1 ] ) ).toFixed( 1 ) );
 				}
-				return;
-			}
-			if ( placeNow ) {
-				fig.style.display = '';
-				fig.style.left = q[ 0 ];
-				fig.style.top = q[ 1 ];
-				fig.style.width = q[ 2 ];
-				fig.firstElementChild.style.aspectRatio = q[ 3 ];
-			}
-			fig.style.transform = `translate(-50%, -50%) translate(${ ( q[ 4 ] * 60 * ix ).toFixed( 1 ) }vw, ${ ( q[ 5 ] * 50 * ix ).toFixed( 1 ) }vh) scale(${ ( 1 + 1.4 * ix ).toFixed( 3 ) })`;
-			fig.style.opacity = ( 1 - smooth( clamp( ( ix - 0.25 ) / 0.6 ) ) ).toFixed( 3 );
-		} );
-		const cw = Math.sin( Math.PI * clamp( ( ix - 0.15 ) / 0.85 ) );
-		const [ c1, c2, c3 ] = introClouds;
-		c1.style.opacity = ( 0.6 * cw ).toFixed( 3 );
-		c1.style.transform = `translateX(${ ( -40 * ix ).toFixed( 1 ) }%) scale(${ ( 0.8 + 1.7 * ix ).toFixed( 3 ) })`;
-		c2.style.opacity = ( 0.6 * cw ).toFixed( 3 );
-		c2.style.transform = `translateX(${ ( 40 * ix ).toFixed( 1 ) }%) scale(${ ( 0.9 + 1.6 * ix ).toFixed( 3 ) })`;
-		c3.style.opacity = ( 0.5 * cw ).toFixed( 3 );
-		c3.style.transform = `scale(${ ( 0.7 + 2.2 * ix ).toFixed( 3 ) })`;
+			} );
+		}
+		if ( ! scrollDriven ) {
+			map.style.setProperty( '--mi', mi.toFixed( 4 ) );
+		}
 	};
 
 	const update = ( { vh, vw } ) => {
@@ -228,21 +219,20 @@ if ( map ) {
 		compact = vw < 1100;
 
 		let gk = 1;
-		let ix = 1;
+		let mi = 1;
 		let isIntro = false;
 		if ( pinned ) {
 			const top = map.getBoundingClientRect().top;
 			gk = smooth( clamp( ( vh - top ) / vh ) );
 			gp = clamp( -top / 2300 );
 			step = gp < 0.3 ? 0 : gp < 0.52 ? 1 : gp < 0.72 ? 2 : 3;
-			isIntro = gp < 0.14;
-			ix = smooth( clamp( ( gp - 0.05 ) / 0.11 ) );
+			isIntro = -top < INTRO[ 1 ];
+			mi = smooth( clamp( ( -top - INTRO[ 0 ] ) / ( INTRO[ 1 ] - INTRO[ 0 ] ) ) );
 		} else {
 			step = manualStep;
 		}
 
 		frame.style.setProperty( '--gk', gk.toFixed( 4 ) );
-		frame.style.setProperty( '--map-o', pinned ? smooth( clamp( ( ix - 0.4 ) / 0.4 ) ).toFixed( 3 ) : '1' );
 		const view = compact && ! phone && step > 0 ? fitView( step, vw, vh ) : ( phone ? VIEWS_PHONE : VIEWS )[ step ];
 		canvas.style.setProperty( '--fx', view.fx );
 		canvas.style.setProperty( '--fy', view.fy );
@@ -251,18 +241,7 @@ if ( map ) {
 
 		map.classList.toggle( 'is-trips', step === 3 );
 		map.classList.toggle( 'is-hint', pinned && step === 0 && ! isIntro && ! phone );
-		setIntro( ix, isIntro );
-
-		// Through the clouds whenever the camera jumps between the whole island and a place.
-		const kind = isIntro || step === 1 || step === 2 ? 'a' : 'b';
-		if ( kind !== lastFlight ) {
-			lastFlight = kind;
-			flights += 1;
-			if ( pinned && flights > 1 ) {
-				flight.classList.toggle( 'is-a', flights % 2 === 1 );
-				flight.classList.toggle( 'is-b', flights % 2 === 0 );
-			}
-		}
+		setIntro( mi, isIntro );
 
 		setPins();
 		setCard();

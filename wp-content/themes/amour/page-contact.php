@@ -40,13 +40,14 @@ $amour_rows = array_filter(
 );
 
 // The Apokoronas map: a window on the relief of Crete (2400 × 1029) from 368, 176.4, 448 × 313.6 wide.
+// Points where Google Maps has them (11.12; the same as bin/map-places.py).
 $amour_pin  = static fn( $lon, $lat ) => sprintf( 'left: %.2f%%; top: %.2f%%', ( $lon - 23.86 ) / 0.56 * 100, ( 35.62 - $lat ) / 0.32 * 100 );
 $amour_pins = array(
-	array( __( 'Amour Relax Hotel', 'amour' ), 24.172, 35.447, 'row-reverse', 'main' ),
+	array( __( 'Amour Relax Hotel', 'amour' ), 24.19044, 35.44816, 'row-reverse', 'main' ),
 	/* translators: the villa is about 4 minutes by car from the hotel. */
-	array( __( 'Villa Eudora · 4 min', 'amour' ), 24.180, 35.454, 'row', 'villa' ),
-	array( __( 'Chania', 'amour' ), 24.018, 35.513, 'row-reverse', 'town' ),
-	array( __( 'Chania airport', 'amour' ), 24.149, 35.532, 'row', 'town' ),
+	array( __( 'Villa Eudora · 4 min', 'amour' ), 24.19966, 35.44698, 'row', 'villa' ),
+	array( __( 'Chania', 'amour' ), 24.01757, 35.51717, 'row-reverse', 'town' ),
+	array( __( 'Chania airport', 'amour' ), 24.14040, 35.53981, 'row', 'town' ),
 );
 ?>
 <main id="main" tabindex="-1" class="am-contact">

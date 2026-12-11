@@ -5,8 +5,8 @@
  *
  * 1. Opening: "Your home base for Crete".
  * 2. The map: the whole island in a frame; a click or tap opens it on the whole screen, where it zooms with the
- *    wheel or two fingers (up to 3×, on a phone 6×) and moves with a drag. A place flies the map to it (through
- *    clouds from the whole island) and opens its card; pointing at a place draws the road there.
+ *    wheel or two fingers (up to 3×, on a phone 6×) and moves with a drag. A place flies the map to it (no
+ *    clouds: Kostiantyn, 11.12) and opens its card; pointing at a place draws the road there.
  * 3. Almyrida bay: on foot from the hotel. On a phone the photo in our arch and two figures.
  * 4. Days out: a band, then the places as cards: the road from the hotel draws itself in, then the card turns
  *    to the photo and the drive time; pointing at it or focusing it turns it back to the road.
@@ -60,20 +60,25 @@ $amour_photos = array_values( array_unique( array_filter( wp_list_pluck( $amour_
 								<?php endif; ?>
 							<?php endforeach; ?>
 						</svg>
-						<?php foreach ( $amour_guide['pins'] as $amour_i => $amour_pin ) : ?>
+						<?php
+						// The first place is chosen from the start (guide.js): marked here, so its label does not
+						// change colour while the page opens.
+						$amour_on = true;
+						foreach ( $amour_guide['pins'] as $amour_i => $amour_pin ) :
+							?>
 							<?php if ( 'far' === $amour_pin['kind'] ) : ?>
 								<span class="am-gd-far" style="left: <?php echo esc_attr( $amour_pin['x'] ); ?>%; top: <?php echo esc_attr( $amour_pin['y'] ); ?>%" aria-hidden="true"><span class="am-gd-far__dot"></span><span class="am-gd-far__label"><?php echo esc_html( $amour_pin['label'] ); ?></span></span>
 							<?php else : ?>
-								<button type="button" class="am-gd-pin<?php echo 'hotel' === $amour_pin['kind'] ? ' am-gd-pin--hotel' : ''; ?>" data-i="<?php echo (int) $amour_i; ?>"
+								<button type="button" class="am-gd-pin<?php echo ( 'hotel' === $amour_pin['kind'] ? ' am-gd-pin--hotel' : '' ) . ( $amour_on ? ' is-on' : '' ); ?>" data-i="<?php echo (int) $amour_i; ?>"
 									data-x="<?php echo esc_attr( $amour_pin['x'] ); ?>" data-y="<?php echo esc_attr( $amour_pin['y'] ); ?>"
 									data-side="<?php echo esc_attr( $amour_pin['guide_dir'] ? $amour_pin['guide_dir'] : $amour_pin['dir'] ); ?>" data-side-phone="<?php echo esc_attr( $amour_pin['guide_dir_phone'] ? $amour_pin['guide_dir_phone'] : $amour_pin['dir_phone'] ); ?>"
 									style="left: <?php echo esc_attr( $amour_pin['x'] ); ?>%; top: <?php echo esc_attr( $amour_pin['y'] ); ?>%">
 									<span class="am-gd-pin__dot" aria-hidden="true"></span><span class="am-gd-pin__label"><span class="am-gd-pin__long"><?php echo esc_html( $amour_pin['label'] ); ?></span><span class="am-gd-pin__short"><?php echo esc_html( $amour_pin['short'] ? $amour_pin['short'] : $amour_pin['label'] ); ?></span></span>
 								</button>
+								<?php $amour_on = false; ?>
 							<?php endif; ?>
 						<?php endforeach; ?>
 					</div>
-					<div class="am-gd-clouds" data-gd-clouds aria-hidden="true"><span></span><span></span><span></span></div>
 				</div>
 
 				<div class="am-gd-card" data-gd-card aria-hidden="true">
