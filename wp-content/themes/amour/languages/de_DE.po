@@ -6,7 +6,7 @@ msgstr ""
 "Language-Team: \n"
 "Last-Translator: \n"
 "MIME-Version: 1.0\n"
-"PO-Revision-Date: 2026-12-11T15:54:36+00:00\n"
+"PO-Revision-Date: 2026-12-11T18:59:08+00:00\n"
 "POT-Creation-Date: 2026-11-25T11:16:59+00:00\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Project-Id-Version: Amour 0.1.0\n"
@@ -34,19 +34,19 @@ msgstr ""
 
 #: inc/contact-form.php:57
 #: page-contact.php:35
-#: page-contact.php:162
+#: page-contact.php:163
 msgid "Email"
 msgstr "E-Mail"
 
 #: inc/contact-form.php:58
 #: page-book.php:19
-#: page-contact.php:167
+#: page-contact.php:168
 msgid "Dates"
 msgstr "Reisedaten"
 
 #: inc/contact-form.php:59
 #: page-book.php:56
-#: page-contact.php:171
+#: page-contact.php:172
 #: page-thanks.php:21
 #: template-parts/date-search.php:27
 msgid "Guests"
@@ -100,7 +100,7 @@ msgid "Rooms"
 msgstr "Zimmer"
 
 #: 404.php:29
-#: page-estate.php:171
+#: page-estate.php:177
 #: page-rooms.php:123
 msgid "Villa Eudora"
 msgstr ""
@@ -335,8 +335,8 @@ msgstr "Mit KI verändertes Foto"
 
 #: page-about.php:22
 #: page-book.php:26
-#: page-contact.php:57
-#: page-estate.php:70
+#: page-contact.php:58
+#: page-estate.php:72
 #: page-faq.php:23
 #: page-guide.php:33
 #: page-legal.php:64
@@ -346,8 +346,8 @@ msgstr "Brotkrümelnavigation"
 
 #: page-about.php:23
 #: page-book.php:27
-#: page-contact.php:58
-#: page-estate.php:71
+#: page-contact.php:59
+#: page-estate.php:73
 #: page-faq.php:24
 #: page-guide.php:34
 #: page-legal.php:65
@@ -364,7 +364,7 @@ msgid "Book your stay"
 msgstr "Ihren Aufenthalt buchen"
 
 #: page-about.php:94
-#: page-estate.php:170
+#: page-estate.php:176
 msgid "See the rooms"
 msgstr "Zimmer ansehen"
 
@@ -440,7 +440,7 @@ msgstr "Fragen?"
 
 #: page-book.php:135
 #: page-book.php:137
-#: page-contact.php:108
+#: page-contact.php:109
 #: page-faq.php:68
 #: page-faq.php:70
 #: page-thanks.php:88
@@ -479,90 +479,90 @@ msgstr "Adresse"
 msgid "Hosts on site"
 msgstr "Gastgeber vor Ort"
 
-#: page-contact.php:45
+#: page-contact.php:46
 msgid "Amour Relax Hotel"
 msgstr ""
 
 #. translators: the villa is about 4 minutes by car from the hotel.
-#: page-contact.php:47
+#: page-contact.php:48
 msgid "Villa Eudora · 4 min"
 msgstr "Villa Eudora · 4 Min."
 
-#: page-contact.php:48
+#: page-contact.php:49
 msgid "Chania"
 msgstr ""
 
-#: page-contact.php:49
+#: page-contact.php:50
 msgid "Chania airport"
 msgstr "Flughafen Chania"
 
 #. translators: 1: first host, 2: second host.
-#: page-contact.php:79
+#: page-contact.php:80
 #, php-format
 msgid "%1$s and %2$s, your hosts"
 msgstr "%1$s und %2$s, Ihre Gastgeber"
 
-#: page-contact.php:111
+#: page-contact.php:112
 #: template-parts/location.php:71
 #: template-parts/location.php:73
 msgid "Open in Google Maps"
 msgstr "In Google Maps öffnen"
 
-#: page-contact.php:117
+#: page-contact.php:118
 msgid "Relief map of Apokoronas: the hotel and the villa in Almyrida, Chania and the airport to the north-west"
 msgstr "Reliefkarte von Apokoronas: das Hotel und die Villa in Almyrida, Chania und der Flughafen im Nordwesten"
 
-#: page-contact.php:157
+#: page-contact.php:158
 msgid "Your name"
 msgstr "Ihr Name"
 
-#: page-contact.php:159
+#: page-contact.php:160
 msgid "Please add your name."
 msgstr "Bitte geben Sie Ihren Namen an."
 
-#: page-contact.php:164
+#: page-contact.php:165
 msgid "Please add an email like name@example.com, so we can reply."
 msgstr "Bitte geben Sie eine E-Mail-Adresse wie name@example.com an, damit wir antworten können."
 
-#: page-contact.php:168
+#: page-contact.php:169
 msgid "e.g. 14 – 21 May"
 msgstr "z. B. 14.–21. Mai"
 
-#: page-contact.php:172
+#: page-contact.php:173
 msgid "e.g. 2 adults"
 msgstr "z. B. 2 Erwachsene"
 
-#: page-contact.php:175
+#: page-contact.php:176
 msgid "Message"
 msgstr "Nachricht"
 
-#: page-contact.php:177
+#: page-contact.php:178
 msgid "Please write a few words."
 msgstr "Bitte schreiben Sie ein paar Worte."
 
-#: page-contact.php:184
+#: page-contact.php:185
 msgid "The message did not go through. Please check the fields, or write to us on WhatsApp."
 msgstr "Die Nachricht wurde nicht gesendet. Bitte prüfen Sie die Felder oder schreiben Sie uns auf WhatsApp."
 
-#: page-contact.php:187
+#: page-contact.php:188
 msgid "The message did not go through. Please write to us on WhatsApp."
 msgstr "Die Nachricht wurde nicht gesendet. Bitte schreiben Sie uns auf WhatsApp."
 
-#: page-contact.php:187
+#: page-contact.php:188
 msgid "Send"
 msgstr "Senden"
 
 #. translators: %s: link to the privacy policy.
-#: page-contact.php:191
+#: page-contact.php:192
 #, php-format
 msgid "We use your details only to answer you. %s"
 msgstr "Wir verwenden Ihre Angaben nur, um Ihnen zu antworten. %s"
 
-#: page-contact.php:191
+#: page-contact.php:192
 msgid "Privacy policy"
 msgstr "Datenschutzerklärung"
 
-#: page-estate.php:83
+#: page-estate.php:85
 #: page-room.php:142
 #: page-rooms.php:80
 #: template-parts/date-search.php:29
@@ -570,21 +570,29 @@ msgstr "Datenschutzerklärung"
 msgid "Check dates"
 msgstr "Verfügbarkeit prüfen"
 
-#: page-estate.php:89
+#: page-estate.php:92
 #: template-parts/home/hero.php:59
 msgid "Pause video"
 msgstr "Video pausieren"
 
-#: page-estate.php:89
+#: page-estate.php:92
+msgid "Pause animation"
+msgstr "Animation anhalten"
+
+#: page-estate.php:93
 #: template-parts/home/hero.php:59
 msgid "Play video"
 msgstr "Video abspielen"
 
-#: page-estate.php:116
+#: page-estate.php:93
+msgid "Play animation"
+msgstr "Animation fortsetzen"
+
+#: page-estate.php:122
 msgid "Day"
 msgstr "Tag"
 
-#: page-estate.php:116
+#: page-estate.php:122
 msgid "Night"
 msgstr "Nacht"
 
@@ -609,29 +617,29 @@ msgstr "Karte von Kreta mit Ausflugszielen rund um das Hotel"
 msgid "Relief map of Crete with the hotel in Almyrida and day trips around it"
 msgstr "Reliefkarte von Kreta mit dem Hotel in Almyrida und Ausflugszielen in der Umgebung"
 
-#: page-guide.php:104
+#: page-guide.php:109
 msgid "Open the map"
 msgstr "Karte öffnen"
 
-#: page-guide.php:105
+#: page-guide.php:110
 msgid "Close the map"
 msgstr "Karte schließen"
 
-#: page-guide.php:107
+#: page-guide.php:112
 msgid "Scroll to zoom, drag to move"
 msgstr "Scrollen zum Zoomen, ziehen zum Verschieben"
 
-#: page-guide.php:108
+#: page-guide.php:113
 msgid "Pinch to zoom, tap a place"
 msgstr "Mit zwei Fingern zoomen, auf einen Ort tippen"
 
 #. translators: 1: place, 2: drive time, 3: distance.
-#: page-guide.php:201
+#: page-guide.php:206
 #, php-format
 msgid "%1$s: %2$s, %3$s. Point at it or focus it to see the road from the hotel."
 msgstr "%1$s: %2$s, %3$s. Zeigen Sie darauf oder wählen Sie es aus, um die Route ab dem Hotel zu sehen."
 
-#: page-guide.php:214
+#: page-guide.php:219
 msgid "The road from the hotel"
 msgstr "Die Route ab dem Hotel"
 
@@ -829,27 +837,27 @@ msgstr "Das Hotel von oben: der Tennisplatz in der Mitte, darüber Pool und Sonn
 msgid "Places on the photo"
 msgstr "Orte auf dem Foto"
 
-#: template-parts/home/map.php:54
+#: template-parts/home/map.php:55
 msgid "Day trip"
 msgstr "Tagesausflug"
 
-#: template-parts/home/map.php:55
+#: template-parts/home/map.php:56
 msgid "Open the Crete guide"
 msgstr "Den Kreta-Reiseführer öffnen"
 
-#: template-parts/home/map.php:62
+#: template-parts/home/map.php:63
 msgid "Relief map of Crete with Amour Relax Hotel and Villa Eudora in Almyrida and day trips around them"
 msgstr "Reliefkarte von Kreta mit dem Amour Relax Hotel und der Villa Eudora in Almyrida und Ausflugszielen in der Umgebung"
 
-#: template-parts/home/map.php:65
+#: template-parts/home/map.php:66
 msgid "Where we are: the hotel, the villa and day trips on a map of Crete"
 msgstr "Wo wir sind: das Hotel, die Villa und Ausflugsziele auf einer Karte von Kreta"
 
-#: template-parts/home/map.php:172
+#: template-parts/home/map.php:170
 msgid "Map views"
 msgstr "Kartenansichten"
 
-#: template-parts/home/map.php:179
+#: template-parts/home/map.php:177
 #: template-parts/location.php:52
 msgid "Scroll to come closer"
 msgstr "Scrollen Sie, um näher heranzukommen"

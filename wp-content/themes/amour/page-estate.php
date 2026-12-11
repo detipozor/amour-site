@@ -4,8 +4,9 @@
  * language (amour_room_template()).
  *
  * 1. First screen: the court video, "Game, set, sunset", the facts and Check dates (the WhatsApp court slot button
- *    is gone: Kostiantyn, 11.12; docs/edits-11-12.md).
- *    It stays while the court rises over it and darkens under it.
+ *    is gone: Kostiantyn, 11.12; docs/edits-11-12.md). Without a video the photo moves slowly, like a camera
+ *    drawing in (since 11.12: the two players on the court, the serve went to the court block), with the same
+ *    pause button. It stays while the court rises over it and darkens under it.
  * 2. The court, pinned for 1000 px: the serve in the low sun turns into the lit court at night.
  * 3. The pool: three points, pinned for 3 × 460 px; each brings its photo up from the bottom.
  * 4. The estate from above: six places on the aerial photo (template-parts/estate-plan.php).
@@ -21,6 +22,7 @@ get_header();
 $amour_f      = static fn( $name ) => amour_page_field( 'estate_' . $name );
 $amour_video  = (int) $amour_f( 'video' );
 $amour_poster = (int) $amour_f( 'poster' );
+$amour_still  = ! $amour_video && $amour_poster; // the photo moves instead of a video
 $amour_court  = array_pad( preg_split( '/\R/', trim( (string) $amour_f( 'court_title' ) ) ), 2, '' );
 $amour_points = array_values( array_filter( (array) $amour_f( 'pool_points' ), static fn( $p ) => ! empty( $p['title'] ) ) );
 $amour_img    = static fn( $id, $classes, $sizes = '100vw', $alt = null ) => $id ? wp_get_attachment_image(
@@ -41,7 +43,7 @@ $amour_img    = static fn( $id, $classes, $sizes = '100vw', $alt = null ) => $id
 <main id="main" tabindex="-1" class="am-estate" data-estate>
 
 	<div class="am-es-stack">
-		<section class="am-es-hero" data-es-hero data-tone="dark" aria-labelledby="am-es-title">
+		<section class="am-es-hero<?php echo $amour_still ? ' am-es-hero--still' : ''; ?>" data-es-hero data-tone="dark" aria-labelledby="am-es-title">
 			<div class="am-es-hero__frame">
 				<?php
 				if ( $amour_poster ) {
@@ -85,8 +87,12 @@ $amour_img    = static fn( $id, $classes, $sizes = '100vw', $alt = null ) => $id
 					</div>
 				</div>
 			</div>
-			<?php if ( $amour_video ) : ?>
-				<button type="button" class="am-es-hero__pause" data-es-pause aria-label="<?php esc_attr_e( 'Pause video', 'amour' ); ?>" data-label-play="<?php esc_attr_e( 'Play video', 'amour' ); ?>" data-label-pause="<?php esc_attr_e( 'Pause video', 'amour' ); ?>" hidden>
+			<?php
+			if ( $amour_video || $amour_still ) :
+				$amour_pause_label = $amour_video ? __( 'Pause video', 'amour' ) : __( 'Pause animation', 'amour' );
+				$amour_play_label  = $amour_video ? __( 'Play video', 'amour' ) : __( 'Play animation', 'amour' );
+				?>
+				<button type="button" class="am-es-hero__pause" data-es-pause aria-label="<?php echo esc_attr( $amour_pause_label ); ?>" data-label-play="<?php echo esc_attr( $amour_play_label ); ?>" data-label-pause="<?php echo esc_attr( $amour_pause_label ); ?>" hidden>
 					<svg class="am-es-hero__pause-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg>
 					<svg class="am-es-hero__play-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
 				</button>

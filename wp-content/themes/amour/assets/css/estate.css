@@ -52,6 +52,24 @@
 	opacity: 1;
 }
 
+/* Without a video the photo moves slowly, like a camera drawing in and back (transform only: no layout, no paint);
+   the pause button stops it (WCAG 2.2.2), and reduced motion leaves it still */
+@media (prefers-reduced-motion: no-preference) {
+
+	.am-es-hero--still .am-es-hero__poster {
+		animation: am-es-drift 22s cubic-bezier(0.45, 0, 0.55, 1) infinite alternate;
+	}
+
+	.am-es-hero--still.is-paused .am-es-hero__poster {
+		animation-play-state: paused;
+	}
+}
+
+@keyframes am-es-drift {
+	from { transform: scale(1.02) translate3d(0, 0, 0); }
+	to { transform: scale(1.12) translate3d(-1.5%, -1%, 0); }
+}
+
 /* Flat shades (no gradients: brand rule): the text reads on the sunset; the court darkens the screen as it rises */
 .am-es-hero__shade {
 	position: absolute;
@@ -238,6 +256,8 @@
 	opacity: calc(0.38 + 0.62 * var(--night));
 }
 
+/* The court's note: a light card like the places on the plan below and the map card on the home page (Kostiantyn,
+   11.12: the dark "glass" was the only one of its kind on the site) */
 .am-es-court__card {
 	position: absolute;
 	top: 104px;
@@ -247,13 +267,14 @@
 	max-height: calc(100% - 200px);
 	overflow: auto;
 	padding: 24px 28px;
-	border: 1px solid color-mix(in srgb, var(--c-limestone) 18%, transparent);
 	border-radius: 20px;
-	background: color-mix(in srgb, var(--c-dark) 40%, transparent);
+	background: color-mix(in srgb, var(--c-paper) 90%, transparent);
+	box-shadow: 0 18px 40px color-mix(in srgb, var(--c-dark) 18%, transparent);
+	color: var(--text);
 	font-size: 17px;
 	line-height: 1.55;
-	-webkit-backdrop-filter: blur(16px);
-	backdrop-filter: blur(16px);
+	-webkit-backdrop-filter: blur(14px) saturate(1.1);
+	backdrop-filter: blur(14px) saturate(1.1);
 }
 
 .am-es-court__bar {
@@ -1045,7 +1066,7 @@
 
 	/* These were lighter, the blur carried the text: without it a denser background does */
 	.am-es-court__card {
-		background: color-mix(in srgb, var(--c-dark) 72%, transparent);
+		background: color-mix(in srgb, var(--c-paper) 94%, transparent);
 	}
 
 	.am-es-plan__rooms {

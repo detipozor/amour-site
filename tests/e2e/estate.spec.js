@@ -19,19 +19,27 @@ const axe = async ( page ) => {
 };
 
 test.describe( 'Court and pool (board Estate)', () => {
-	test( 'the first screen from the admin, with the court video and its Pause button (WCAG 2.2.2)', async ( { page } ) => {
+	test( 'the first screen from the admin: the two players on the court, moving slowly, with a Pause button (WCAG 2.2.2)', async ( { page } ) => {
 		await page.goto( ESTATE );
 		await expect( page.locator( 'h1' ) ).toHaveText( 'Game, set, sunset' );
 		await expect( page.locator( '.am-es-hero__facts' ) ).toHaveText( 'Free · floodlit · rackets to borrow · 07:00–23:00 · hard court' );
 		await expect( page.locator( '.am-es-hero' ).getByRole( 'link', { name: 'Check dates' } ) ).toHaveAttribute( 'href', /\/book\/$/ );
 		// No court slot on WhatsApp on the first screen (Kostiantyn, 11.12).
 		await expect( page.locator( '.am-es-hero__actions a' ) ).toHaveCount( 1 );
-		await expect( page.locator( '.am-es-hero__video' ) ).toHaveAttribute( 'src', /court-video.*\.mp4$/ );
+		// Instead of the video of the serve, the photo of the two players moves like a camera (Kostiantyn, 11.12).
+		await expect( page.locator( '.am-es-hero__video' ) ).toHaveCount( 0 );
+		const poster = page.locator( '.am-es-hero__poster' );
+		await expect( poster ).toHaveAttribute( 'src', /a-serve-on-the-court-at-sunset/ );
+		await expect( poster ).toHaveAttribute( 'alt', 'A game on the hotel court in the evening light, seen through the fence (AI-modified photo)' );
+		expect( await poster.evaluate( ( el ) => getComputedStyle( el ).animationName ) ).toBe( 'am-es-drift' );
 		const pause = page.locator( '[data-es-pause]' );
-		await expect( pause ).toHaveAccessibleName( 'Pause video' );
+		await expect( pause ).toHaveAccessibleName( 'Pause animation' );
 		await pause.click();
-		await expect( pause ).toHaveAccessibleName( 'Play video' );
-		expect( await page.locator( '.am-es-hero__video' ).evaluate( ( v ) => v.paused ) ).toBe( true );
+		await expect( pause ).toHaveAccessibleName( 'Play animation' );
+		expect( await poster.evaluate( ( el ) => getComputedStyle( el ).animationPlayState ) ).toBe( 'paused' );
+		// The serve moved to the court below, as its day photo.
+		await expect( page.locator( '.am-es-court__img--day' ) ).toHaveAttribute( 'src', /court-video-poster/ );
+		await expect( page.locator( '.am-es-court__img--day' ) ).toHaveAttribute( 'alt', 'A serve on the hotel court at sunset' );
 	} );
 
 	test( 'the court turns from day to night as the page scrolls', async ( { page } ) => {
@@ -137,13 +145,13 @@ test.describe( 'Court and pool (board Estate)', () => {
 		expect( await axe( page ) ).toEqual( [] );
 	} );
 
-	test( 'reduced motion: nothing pinned, the poster instead of the video, the places still open', async ( { page } ) => {
+	test( 'reduced motion: nothing pinned, the photo stands still, the places still open', async ( { page } ) => {
 		await page.emulateMedia( { reducedMotion: 'reduce' } );
 		await page.goto( ESTATE );
 		await expect( page.locator( '[data-estate]' ) ).not.toHaveClass( /is-pinned/ );
-		await expect( page.locator( '.am-es-hero__video' ) ).not.toHaveAttribute( 'src', /.+/ );
 		await expect( page.locator( '[data-es-pause]' ) ).toBeHidden();
 		await expect( page.locator( '.am-es-hero__poster' ) ).toBeVisible();
+		expect( await page.locator( '.am-es-hero__poster' ).evaluate( ( el ) => getComputedStyle( el ).animationName ) ).toBe( 'none' );
 		await page.locator( '.am-es-point' ).nth( 2 ).hover();
 		await expect( page.locator( '[data-es-pool-pin]' ) ).toHaveAttribute( 'data-step', '2' );
 		await page.locator( '.am-es-spot[data-place="4"]' ).click();

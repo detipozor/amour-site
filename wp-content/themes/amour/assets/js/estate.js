@@ -2,7 +2,7 @@
  * Court and pool (board Estate, renderVals: cd, ps, pl, places, card).
  *
  * 1. First screen: the court video loads after the page, plays muted, can be paused (WCAG 2.2.2) and rests off
- *    screen. As the court rises over it (ce = (screen − court top) / screen) it darkens and the court's corners
+ *    screen. Without a video the photo moves slowly (estate.css), with the same pause button. As the court rises over it (ce = (screen − court top) / screen) it darkens and the court's corners
  *    straighten.
  * 2. The court, pinned for 1000 px (ck): the serve in the low sun turns into the lit court at night from 30% to
  *    70% of the way (night, eased); the day line fades back, the night line comes up; the dot runs Day → Night.
@@ -30,9 +30,17 @@ if ( page ) {
 	const count = page.querySelector( '[data-es-count]' );
 	const box = page.querySelector( '[data-es-plan-box]' );
 
-	/* 1. The video */
+	/* 1. The video, or the moving photo */
 	const video = hero?.querySelector( 'video' );
 	const pause = hero?.querySelector( '[data-es-pause]' );
+	if ( ! video && pause && motion && hero.classList.contains( 'am-es-hero--still' ) ) {
+		pause.hidden = false;
+		pause.addEventListener( 'click', () => {
+			const paused = ! hero.classList.contains( 'is-paused' );
+			hero.classList.toggle( 'is-paused', paused );
+			pause.setAttribute( 'aria-label', paused ? pause.dataset.labelPlay : pause.dataset.labelPause );
+		} );
+	}
 	if ( video && pause && motion ) {
 		let userPaused = false;
 		const setPaused = ( paused ) => {
