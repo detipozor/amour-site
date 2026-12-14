@@ -43,7 +43,10 @@ for ( const size of [ { width: 768, height: 1024 }, { width: 1024, height: 768 }
 			await twoInARow( page, '.am-room__facts .am-room__fact' );
 			await twoInARow( page, '.am-others__grid > li' );
 			await page.goto( '/villa-eudora/' );
-			await stacked( page, '.am-villa-events__text', '.am-villa-events__fig' );
+			// The gatherings: the arch on top, over the panel's edge, the text under it (11.12).
+			await page.locator( '#gatherings' ).scrollIntoViewIfNeeded(); // the arch has risen into place
+			await page.waitForTimeout( 300 );
+			await stacked( page, '#gatherings .am-ap__fig', '.am-villa-events__text' );
 		} );
 
 		test( 'contact: the text, the map and the form in one column, the routes two in a row', async ( { page } ) => {

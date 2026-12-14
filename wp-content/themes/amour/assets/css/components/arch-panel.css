@@ -1,0 +1,306 @@
+/**
+ * The arch on a panel (Kostiantyn, 11.12; docs/edits-11-12.md, items 10 and 15): the villa's blocks for families
+ * (the Rooms page) and for gatherings (the villa page). A flat panel in the villa's deep sea (no photo under a
+ * shade: it looked weak), the text on the left and a photo in an arch on the right. The arch stands taller than the
+ * panel and steps over its top edge, onto the limestone page, so the block sits among the light blocks around it
+ * instead of cutting the page in two. Both carry a row of figures, a button and "Write on WhatsApp".
+ * Motion: as the panel comes up, the arch rises into place and its photo settles (transform only, the browser
+ * runs it with the scroll; see home.css for the pattern). Without scroll timelines or with reduced motion it
+ * simply stands.
+ *
+ * Markup: section.am-ap > .am-ap__panel[data-tone="dark"] > .am-ap__text (title, line, dl.am-ap__facts[data-n],
+ * .am-ap__offer, .am-ap__actions) + figure.am-ap__fig > .am-ap__arch > img
+ */
+
+.am-ap {
+	--ap-over: 88px; /* how far the arch steps over the top of the panel */
+	padding: var(--ap-over) var(--gutter) 0;
+}
+
+.am-ap__panel {
+	position: relative;
+	display: grid;
+	grid-template-columns: repeat(12, minmax(0, 1fr));
+	gap: 32px;
+	align-items: start;
+	box-sizing: border-box;
+	max-width: var(--container);
+	margin: 0 auto;
+	padding: 0 clamp(32px, 6vw, 96px);
+	border-radius: 40px;
+	background: var(--deep);
+	color: var(--c-limestone);
+}
+
+.am-ap__text {
+	display: flex;
+	flex-direction: column;
+	grid-column: 1 / span 6;
+	align-self: center;
+	align-items: flex-start;
+	gap: 24px;
+	padding: 80px 0;
+}
+
+.am-ap__title {
+	margin: 0;
+	font-family: var(--font-head);
+	font-size: clamp(40px, 4.4vw, 64px);
+	font-weight: 400;
+	line-height: 1.04;
+	letter-spacing: -0.03em;
+}
+
+.am-ap__line {
+	max-width: 500px;
+	margin: 0;
+	color: color-mix(in srgb, var(--c-limestone) 88%, transparent);
+	font-size: 18px;
+}
+
+.am-ap .am-eyebrow {
+	color: var(--c-foam);
+}
+
+/* The figures: a thin rule over each, the label in capitals, the figure large; all in one row */
+.am-ap__facts {
+	display: grid;
+	align-self: stretch; /* the full text width, also where the text is a flex column (the gatherings) */
+	grid-template-columns: repeat(3, auto);
+	gap: 0 24px;
+	margin: 4px 0 0;
+}
+
+.am-ap__facts[data-n="4"] {
+	grid-template-columns: repeat(4, auto);
+}
+
+.am-ap__facts > div {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between; /* a label in two lines keeps the figures in one row */
+	gap: 6px;
+	padding-top: 14px;
+	border-top: 1px solid color-mix(in srgb, var(--c-limestone) 24%, transparent);
+}
+
+.am-ap__facts dt {
+	color: var(--c-foam);
+	font-family: var(--font-label);
+	font-size: 13px;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+}
+
+.am-ap__facts dd {
+	margin: 0;
+	font-family: var(--font-head);
+	font-size: 36px;
+	line-height: 1;
+	letter-spacing: -0.025em;
+	white-space: nowrap;
+}
+
+/* The price (what a guest compares first, so in full colour) and under it the score, linked to Booking.com:
+   the same two lines in both blocks at every size */
+.am-ap__offer {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 4px;
+	margin: 0;
+	color: color-mix(in srgb, var(--c-limestone) 88%, transparent);
+	font-size: 15px;
+}
+
+.am-ap__price {
+	text-wrap: balance;
+	color: var(--c-limestone);
+	font-size: 17px;
+	font-weight: 500;
+}
+
+.am-ap__offer a {
+	color: inherit;
+	text-decoration: underline;
+	text-decoration-color: color-mix(in srgb, var(--c-limestone) 45%, transparent);
+	text-underline-offset: 3px;
+}
+
+.am-ap__offer a:hover {
+	color: var(--c-foam);
+}
+
+.am-ap__actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 16px 28px;
+	margin-top: 8px;
+}
+
+/* The main button: light on the deep panel */
+.am-ap .am-ap__go {
+	border-color: var(--c-limestone);
+	background: var(--c-limestone);
+	color: var(--c-depth);
+}
+
+.am-ap .am-ap__go:hover {
+	border-color: var(--c-foam);
+	background: var(--c-foam);
+	color: var(--c-depth);
+}
+
+.am-ap__wa {
+	color: var(--c-limestone);
+	font-size: 15px;
+	font-weight: 500;
+}
+
+a.am-ap__wa:hover {
+	color: var(--c-foam);
+}
+
+.am-ap__fig {
+	display: flex;
+	flex-direction: column;
+	grid-column: 7 / span 6;
+	gap: 14px;
+	margin: calc(-1 * var(--ap-over)) 0 56px;
+}
+
+.am-ap__arch {
+	display: block;
+	overflow: hidden;
+	aspect-ratio: 3 / 4;
+	border-radius: 999px 999px var(--r-media) var(--r-media);
+	background: color-mix(in srgb, var(--c-limestone) 12%, var(--deep));
+	/* A hairline keeps the arch's edge where a night photo meets the deep panel */
+	box-shadow:
+		0 0 0 1px color-mix(in srgb, var(--c-limestone) 18%, transparent),
+		0 10px 24px color-mix(in srgb, var(--c-ink) 14%, transparent);
+}
+
+.am-ap__arch img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	scale: var(--ap-zoom, 1); /* a block can hold its photo a little closer (villa.css) */
+}
+
+.am-ap__fig figcaption {
+	color: color-mix(in srgb, var(--c-limestone) 85%, transparent);
+	font-size: 14px;
+	text-wrap: balance;
+}
+
+/* ---------- Tablet and phone: the arch on top, over the panel's edge and in the middle, the text under it ---------- */
+@media (max-width: 1100px) {
+
+	.am-ap__panel {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 0;
+	}
+
+	.am-ap__fig {
+		grid-row: 1;
+		grid-column: 1;
+		justify-self: center;
+		width: min(56%, 380px);
+		margin-bottom: 0;
+	}
+
+	.am-ap__text {
+		grid-column: 1;
+		padding: 48px 0 64px;
+	}
+
+	.am-ap__line {
+		max-width: 560px;
+	}
+
+	.am-ap__title {
+		font-size: clamp(36px, 5.4vw, 52px);
+	}
+}
+
+@media (max-width: 760px) {
+
+	.am-ap {
+		--ap-over: 56px;
+	}
+
+	.am-ap__panel {
+		padding: 0 20px;
+		border-radius: 28px;
+	}
+
+	.am-ap__fig {
+		width: min(72%, 300px);
+	}
+
+	.am-ap__text {
+		gap: 20px;
+		padding: 32px 0 40px;
+	}
+
+	.am-ap__title {
+		font-size: 36px;
+	}
+
+	.am-ap__line {
+		font-size: 16px;
+	}
+
+	/* Two equal columns: four figures in two rows, a third one starts the second row */
+	.am-ap__facts,
+	.am-ap__facts[data-n="4"] {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 16px 24px;
+	}
+
+	.am-ap__facts dt {
+		font-size: 12px;
+		letter-spacing: 0.14em;
+	}
+
+	.am-ap__facts dd {
+		font-size: 30px;
+	}
+}
+
+/* ---------- With the scroll: the arch (with its caption) rises into place, its photo settles ---------- */
+@supports (animation-timeline: view()) and (animation-range: entry 0% entry 10vh) {
+	@media (prefers-reduced-motion: no-preference) {
+
+		/* Done when the top of the arch is about half way up the screen: it then steps over the panel's edge */
+		.am-ap__fig {
+			animation: am-ap-rise cubic-bezier(0.3333, 0, 0.6667, 1) both;
+			animation-timeline: view(block 0px);
+			animation-range: entry 0% entry 50vh;
+		}
+
+		/* Clip, not hidden: a hidden box would be the photo's own scroll box, and its timeline would never move */
+		.am-ap__arch {
+			overflow: clip;
+		}
+
+		.am-ap__arch img {
+			animation: am-ap-settle cubic-bezier(0.3333, 0, 0.6667, 1) both;
+			animation-timeline: view(block 0px);
+			animation-range: entry 0% cover 50%;
+		}
+	}
+}
+
+@keyframes am-ap-rise {
+	from { translate: 0 72px; }
+	to { translate: 0 0; }
+}
+
+@keyframes am-ap-settle {
+	from { scale: calc(var(--ap-zoom, 1) * 1.16); }
+	to { scale: var(--ap-zoom, 1); }
+}

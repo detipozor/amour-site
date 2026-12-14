@@ -399,7 +399,7 @@
   ],
   "family": {
    "title": "Travelling as a family or a group?",
-   "text": "Take the whole villa: five bedrooms, its own pool and a long table on the terrace, four minutes from the hotel. Villa guests use our court and pool too.",
+   "text": "Take the whole villa: five bedrooms, each with its own bathroom, a private pool and a long table on the terrace. Families with younger children are welcome here, and villa guests use our court and pool too.",
    "facts": [
     {
      "label": "Bedrooms",
@@ -410,13 +410,16 @@
      "value": "11"
     },
     {
-     "label": "To the hotel",
+     "label": "To the sea",
+     "value": "≈250 m"
+    },
+    {
+     "label": "Hotel by car",
      "value": "4 min"
     }
    ],
-   "bg": "0ea0b22b4b66cdb9570c69b36d15f3c2",
-   "photo": "2aac80822b69d3836096e30d8c7de6da",
-   "caption": "The private pool at dusk"
+   "photo": "0ea0b22b4b66cdb9570c69b36d15f3c2",
+   "caption": "Dinner at the long table on the terrace"
   },
   "know_title": "Good to know",
   "know": [

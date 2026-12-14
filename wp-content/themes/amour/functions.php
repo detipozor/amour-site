@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'AMOUR_VERSION', '0.21.0' );
+define( 'AMOUR_VERSION', '0.22.3' );
 
 require_once get_theme_file_path( 'inc/icons.php' );
 require_once get_theme_file_path( 'inc/brand.php' );
@@ -141,7 +141,8 @@ function amour_assets() {
 
 	// The Rooms page.
 	if ( amour_is_page( 'rooms' ) ) {
-		wp_enqueue_style( 'amour-rooms', get_theme_file_uri( 'assets/css/rooms.css' ), array( 'amour-footer' ), AMOUR_VERSION );
+		wp_enqueue_style( 'amour-arch-panel', get_theme_file_uri( 'assets/css/components/arch-panel.css' ), array( 'amour-button' ), AMOUR_VERSION );
+		wp_enqueue_style( 'amour-rooms', get_theme_file_uri( 'assets/css/rooms.css' ), array( 'amour-footer', 'amour-arch-panel' ), AMOUR_VERSION );
 	}
 
 	// Room pages (the pages under /rooms/) and the villa, which is built the same way.
@@ -150,7 +151,8 @@ function amour_assets() {
 		array_push( $enqueue, '@amour/room', '@amour/location' );
 	}
 	if ( amour_is_villa() ) {
-		wp_enqueue_style( 'amour-villa', get_theme_file_uri( 'assets/css/villa.css' ), array( 'amour-room' ), AMOUR_VERSION );
+		wp_enqueue_style( 'amour-arch-panel', get_theme_file_uri( 'assets/css/components/arch-panel.css' ), array( 'amour-button' ), AMOUR_VERSION );
+		wp_enqueue_style( 'amour-villa', get_theme_file_uri( 'assets/css/villa.css' ), array( 'amour-room', 'amour-arch-panel' ), AMOUR_VERSION );
 		$enqueue[] = '@amour/villa-page';
 	}
 

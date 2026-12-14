@@ -6,7 +6,7 @@ msgstr ""
 "Language-Team: \n"
 "Last-Translator: \n"
 "MIME-Version: 1.0\n"
-"PO-Revision-Date: 2026-12-11T18:59:08+00:00\n"
+"PO-Revision-Date: 2026-12-11T19:28:09+00:00\n"
 "POT-Creation-Date: 2026-11-25T11:16:59+00:00\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Project-Id-Version: Amour 0.1.0\n"
@@ -101,7 +101,7 @@ msgstr "Zimmer"
 
 #: 404.php:29
 #: page-estate.php:177
-#: page-rooms.php:123
+#: page-rooms.php:109
 msgid "Villa Eudora"
 msgstr ""
 
@@ -277,59 +277,59 @@ msgstr "Lizenznummer der Villa Eudora"
 
 #. translators: %s: price, e.g. 95
 #. translators: %s: price in euros.
-#: inc/content.php:354
-#: page-rooms.php:73
+#: inc/content.php:375
+#: page-rooms.php:74
 #, php-format
 msgid "from €%s a night"
 msgstr "ab %s € pro Nacht"
 
 #. translators: %s: time, for example 14:00.
-#: inc/content.php:553
+#: inc/content.php:574
 msgid "Check-in"
 msgstr "Check-in"
 
-#: inc/content.php:553
+#: inc/content.php:574
 #, php-format
 msgid "From %s"
 msgstr "Ab %s Uhr"
 
 #. translators: %s: time, for example 11:00.
-#: inc/content.php:555
+#: inc/content.php:576
 msgid "Check-out"
 msgstr "Check-out"
 
-#: inc/content.php:555
+#: inc/content.php:576
 #, php-format
 msgid "By %s"
 msgstr "Bis %s Uhr"
 
-#: inc/content.php:627
+#: inc/content.php:648
 msgid "Relief map of Apokoronas: the villa and the hotel above Almyrida bay, Chania and the airport to the north-west"
 msgstr "Reliefkarte von Apokoronas: die Villa und das Hotel über der Bucht von Almyrida, Chania und der Flughafen im Nordwesten"
 
-#: inc/content.php:628
+#: inc/content.php:649
 msgid "Relief map of Apokoronas: the hotel above Almyrida bay, Chania and the airport to the north-west"
 msgstr "Reliefkarte von Apokoronas: das Hotel über der Bucht von Almyrida, Chania und der Flughafen im Nordwesten"
 
-#: inc/content.php:704
+#: inc/content.php:725
 msgid "Amour · Villa Eudora"
 msgstr ""
 
-#: inc/content.php:713
+#: inc/content.php:734
 msgid "to Xyloskalo"
 msgstr "bis Xyloskalo"
 
-#: inc/content.php:713
+#: inc/content.php:734
 msgid "by car"
 msgstr "mit dem Auto"
 
 #. translators: 1: description of the picture, 2: "AI-modified photo".
-#: inc/content.php:831
+#: inc/content.php:852
 #, php-format
 msgid "%1$s (%2$s)"
 msgstr "%1$s (%2$s)"
 
-#: inc/content.php:831
+#: inc/content.php:852
 msgid "AI-modified photo"
 msgstr "Mit KI verändertes Foto"
 
@@ -340,7 +340,7 @@ msgstr "Mit KI verändertes Foto"
 #: page-faq.php:23
 #: page-guide.php:33
 #: page-legal.php:64
-#: page-rooms.php:24
+#: page-rooms.php:25
 msgid "Breadcrumb"
 msgstr "Brotkrümelnavigation"
 
@@ -351,7 +351,7 @@ msgstr "Brotkrümelnavigation"
 #: page-faq.php:24
 #: page-guide.php:34
 #: page-legal.php:65
-#: page-rooms.php:25
+#: page-rooms.php:26
 msgid "Home"
 msgstr "Startseite"
 
@@ -443,9 +443,10 @@ msgstr "Fragen?"
 #: page-contact.php:109
 #: page-faq.php:68
 #: page-faq.php:70
+#: page-rooms.php:128
 #: page-thanks.php:88
-#: template-parts/villa-events.php:60
-#: template-parts/villa-events.php:62
+#: template-parts/villa-events.php:57
+#: template-parts/villa-events.php:59
 msgid "Write on WhatsApp"
 msgstr "Auf WhatsApp schreiben"
 
@@ -564,7 +565,7 @@ msgstr "Datenschutzerklärung"
 
 #: page-estate.php:85
 #: page-room.php:142
-#: page-rooms.php:80
+#: page-rooms.php:81
 #: template-parts/date-search.php:29
 #: template-parts/home/hero.php:28
 msgid "Check dates"
@@ -710,6 +711,7 @@ msgstr "Alle Zimmer im Hotel"
 
 #. translators: %s: price in euros.
 #: page-room.php:140
+#: template-parts/villa-offer.php:28
 #, php-format
 msgid "From €%s a night for the whole villa"
 msgstr "Ab %s € pro Nacht für die ganze Villa"
@@ -720,26 +722,25 @@ msgstr "Ab %s € pro Nacht für die ganze Villa"
 msgid "From €%s a night"
 msgstr "Ab %s € pro Nacht"
 
-#: page-rooms.php:37
+#: page-rooms.php:38
 msgid "The rooms"
 msgstr "Die Zimmer"
 
 #. translators: %s: number of the room kind, 01, 02…
-#: page-rooms.php:57
+#: page-rooms.php:58
 #, php-format
 msgid "Room %s"
 msgstr "Zimmer %s"
 
-#: page-rooms.php:77
+#: page-rooms.php:78
 msgid "View room"
 msgstr "Zimmer ansehen"
 
-#: page-rooms.php:138
-#: template-parts/home/villa.php:56
-msgid "Discover the villa"
-msgstr "Die Villa entdecken"
+#: page-rooms.php:126
+msgid "See the villa and dates"
+msgstr "Villa und Termine ansehen"
 
-#: page-rooms.php:170
+#: page-rooms.php:162
 msgid "All questions and house rules"
 msgstr "Alle Fragen und Hausregeln"
 
@@ -899,6 +900,10 @@ msgstr "Villa"
 msgid "from €%s"
 msgstr "ab %s €"
 
+#: template-parts/home/villa.php:56
+msgid "Discover the villa"
+msgstr "Die Villa entdecken"
+
 #: template-parts/location.php:55
 msgid "Location"
 msgstr "Lage"
@@ -926,3 +931,14 @@ msgstr "Alle Zimmer und die Villa"
 #: template-parts/villa-house.php:25
 msgid "Bedrooms"
 msgstr "Schlafzimmer"
+
+#: template-parts/villa-offer.php:26
+#, php-format
+msgid "Stay from €%s a night for the whole villa"
+msgstr "Aufenthalt ab %s € pro Nacht für die ganze Villa"
+
+#. translators: %s: score out of 10, e.g. 9.5
+#: template-parts/villa-offer.php:38
+#, php-format
+msgid "%s out of 10 on Booking.com"
+msgstr "%s von 10 auf Booking.com"

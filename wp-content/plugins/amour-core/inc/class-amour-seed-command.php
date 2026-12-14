@@ -1165,7 +1165,6 @@ class Amour_Seed_Command {
 			'field_amour_rooms_family_title'   => $page['family']['title'],
 			'field_amour_rooms_family_text'    => $page['family']['text'],
 			'field_amour_rooms_family_facts'   => $pairs( $page['family']['facts'], 'field_amour_rooms_family_fact' ),
-			'field_amour_rooms_family_bg'      => $this->attachment_by_blob( $page['family']['bg'] ),
 			'field_amour_rooms_family_photo'   => $this->attachment_by_blob( $page['family']['photo'] ),
 			'field_amour_rooms_family_caption' => $page['family']['caption'],
 			'field_amour_rooms_know_title'     => $page['know_title'],
@@ -1249,11 +1248,17 @@ class Amour_Seed_Command {
 			'field_amour_villa_events_title'   => $v['events_title'],
 			'field_amour_villa_events_text'    => $v['events_text'],
 			'field_amour_villa_events_button'  => array(
-				'title'  => 'Plan a gathering',
+				'title'  => 'Ask about your date',
 				'url'    => get_permalink( get_page_by_path( 'contacts' ) ),
 				'target' => '',
 			),
-			'field_amour_villa_events_bg'      => $this->attachment_by_blob( $v['events_bg'] ),
+			'field_amour_villa_events_facts'   => $rows(
+				$v['events_facts'],
+				array(
+					'field_amour_villa_events_fact_label' => 'label',
+					'field_amour_villa_events_fact_value' => 'value',
+				)
+			),
 			'field_amour_villa_events_photo'   => $this->attachment_by_blob( $v['events_photo'] ),
 			'field_amour_villa_events_caption' => $v['events_caption'],
 			'field_amour_villa_near'           => $rows(

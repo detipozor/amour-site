@@ -440,20 +440,12 @@ function amour_register_rooms_page_fields() {
 				array(
 					'key'          => 'field_amour_rooms_family_facts',
 					'name'         => 'family_facts',
-					'label'        => __( 'Three figures', 'amour' ),
+					'label'        => __( 'Up to four figures', 'amour' ),
 					'type'         => 'repeater',
 					'layout'       => 'table',
-					'max'          => 3,
+					'max'          => 4,
 					'button_label' => __( 'Add a figure', 'amour' ),
 					'sub_fields'   => $pair( 'field_amour_rooms_family_fact', __( 'What (capitals)', 'amour' ), __( 'Figure', 'amour' ) ),
-				),
-				array(
-					'key'           => 'field_amour_rooms_family_bg',
-					'name'          => 'family_bg',
-					'label'         => __( 'Photo behind', 'amour' ),
-					'type'          => 'image',
-					'return_format' => 'id',
-					'preview_size'  => 'thumbnail',
 				),
 				array(
 					'key'           => 'field_amour_rooms_family_photo',

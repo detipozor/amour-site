@@ -14,6 +14,7 @@ $amour_f      = static fn( $name ) => amour_page_field( $name );
 $amour_rooms  = amour_rooms_list();
 $amour_every  = array_filter( wp_list_pluck( (array) $amour_f( 'rooms_every' ), 'text' ) );
 $amour_family = array_filter( (array) $amour_f( 'family_facts' ), static fn( $row ) => ! empty( $row['label'] ) );
+$amour_wa     = amour_contacts()['whatsapp'];
 $amour_know   = array_filter( (array) $amour_f( 'know' ), static fn( $row ) => ! empty( $row['label'] ) );
 $amour_paw    = 'M14 34a6 8 0 1 0 0-16 6 8 0 0 0 0 16zM26 22.5a6 8.5 0 1 0 0-17 6 8.5 0 0 0 0 17zM40 22.5a6 8.5 0 1 0 0-17 6 8.5 0 0 0 0 17zM51 34a6 8 0 1 0 0-16 6 8 0 0 0 0 16zM32 30c-9 0-17 11-17 19 0 6 5 9 10 8 3-.5 4.5-2 7-2s4 1.5 7 2c5 1 10-2 10-8 0-8-8-19-17-19z';
 ?>
@@ -101,32 +102,17 @@ $amour_paw    = 'M14 34a6 8 0 1 0 0-16 6 8 0 0 0 0 16zM26 22.5a6 8.5 0 1 0 0-17 
 	<?php endif; ?>
 
 	<?php if ( $amour_f( 'family_title' ) ) : ?>
-		<section class="am-rl-family" data-theme="eudora" data-tone="dark" aria-labelledby="am-rl-family">
-			<?php
-			if ( $amour_f( 'family_bg' ) ) {
-				echo wp_get_attachment_image( // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- core function escapes.
-					(int) $amour_f( 'family_bg' ),
-					'full',
-					false,
-					array(
-						'class'    => 'am-rl-family__bg',
-						'alt'      => '',
-						'sizes'    => '100vw',
-						'loading'  => 'lazy',
-						'decoding' => 'async',
-					)
-				);
-			}
-			?>
-			<div class="am-rl-in am-rl-family__in">
-				<div class="am-rl-family__text">
+		<?php /* The villa on a flat panel with the photo in an arch (components/arch-panel.css; Kostiantyn, 11.12). */ ?>
+		<section class="am-ap am-rl-family" data-theme="eudora" aria-labelledby="am-rl-family">
+			<div class="am-ap__panel" data-tone="dark">
+				<div class="am-ap__text">
 					<?php echo amour_logo( 'eudora-horizontal', __( 'Villa Eudora', 'amour' ), 'am-rl-family__logo', true ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped inside. ?>
-					<h2 id="am-rl-family" class="am-rl-family__title"><?php echo esc_html( $amour_f( 'family_title' ) ); ?></h2>
+					<h2 id="am-rl-family" class="am-ap__title"><?php echo esc_html( $amour_f( 'family_title' ) ); ?></h2>
 					<?php if ( $amour_f( 'family_text' ) ) : ?>
-						<p class="am-rl-family__line"><?php echo esc_html( $amour_f( 'family_text' ) ); ?></p>
+						<p class="am-ap__line"><?php echo esc_html( $amour_f( 'family_text' ) ); ?></p>
 					<?php endif; ?>
 					<?php if ( $amour_family ) : ?>
-						<dl class="am-rl-family__facts">
+						<dl class="am-ap__facts" data-n="<?php echo (int) count( $amour_family ); ?>">
 							<?php foreach ( $amour_family as $amour_fact ) : ?>
 								<div>
 									<dt><?php echo esc_html( $amour_fact['label'] ); ?></dt>
@@ -135,18 +121,24 @@ $amour_paw    = 'M14 34a6 8 0 1 0 0-16 6 8 0 0 0 0 16zM26 22.5a6 8.5 0 1 0 0-17 
 							<?php endforeach; ?>
 						</dl>
 					<?php endif; ?>
-					<a class="am-btn am-btn--on-photo" href="<?php echo esc_url( amour_page_url( 'villa-eudora' ) ); ?>"><?php esc_html_e( 'Discover the villa', 'amour' ); ?></a>
+					<?php get_template_part( 'template-parts/villa-offer' ); ?>
+					<div class="am-ap__actions">
+						<a class="am-btn am-ap__go" href="<?php echo esc_url( amour_page_url( 'villa-eudora' ) ); ?>"><?php esc_html_e( 'See the villa and dates', 'amour' ); ?></a>
+						<?php if ( $amour_wa['url'] ) : ?>
+							<a class="am-ap__wa" href="<?php echo esc_url( $amour_wa['url'] ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Write on WhatsApp', 'amour' ); ?></a>
+						<?php endif; ?>
+					</div>
 				</div>
 				<?php if ( $amour_f( 'family_photo' ) ) : ?>
-					<figure class="am-rl-family__fig">
-						<span class="am-rl-family__arch">
+					<figure class="am-ap__fig">
+						<span class="am-ap__arch">
 							<?php
 							echo wp_get_attachment_image( // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- core function escapes.
 								(int) $amour_f( 'family_photo' ),
 								'large',
 								false,
 								array(
-									'sizes'    => '(max-width: 760px) 92vw, 400px',
+									'sizes'    => '(max-width: 760px) 300px, (max-width: 1100px) 380px, 520px',
 									'loading'  => 'lazy',
 									'decoding' => 'async',
 								)
